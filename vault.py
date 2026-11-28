@@ -17,7 +17,7 @@ PLAIN, ENC, KEYFILE = BASE / ".tokens.json", BASE / "tokens.enc", BASE / ".vault
 
 
 def key() -> bytes:
-    k = os.getenv("TOKENS_KEY") or (KEYFILE.read_text().strip() if KEYFILE.exists() else "")
+    k = os.getenv("TOKENS_KEY") or os.getenv("TOKEN_KEY") or (KEYFILE.read_text().strip() if KEYFILE.exists() else "")
     if not k:
         sys.exit("Falta TOKENS_KEY")
     return k.encode()
