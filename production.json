@@ -58,10 +58,16 @@
           "at": "2026-11-28T18:14:05+00:00",
           "caption_to_paste": "Antes de comprar algo que no planeaste, haz esto 👇\nLa regla de las 48 horas para dejar de comprar por impulso y ahorrar sin sufrir.\n1️⃣ No lo compres hoy: anótalo con su precio\n2️⃣ Espera 2 días\n3️⃣ Pregúntate si aún lo quieres y si lo pagarías en efectivo\n💬 Comenta \"48\" si alguna vez compraste algo que nunca usaste.\n📌 Guárdalo para tu próxima tentación.\n\n#ahorro #finanzaspersonales #comprasimpulsivas #educacionfinanciera #dinero"
         },
-        "tiktok": {
+        "tiktok_direct_err": {
           "status": "ERROR",
           "error": "TikTok /v2/post/publish/video/init/: unaudited_client_can_only_post_to_private_accounts — Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/ (log_id 2026112902224284D2E6337A801D0F119E)",
           "at": "2026-11-28T18:22:43+00:00"
+        },
+        "tiktok": {
+          "status": "PUBLISH_COMPLETE",
+          "publish_id": "v_pub_file~v2-1.7713289536243075093",
+          "mode": "direct",
+          "at": "2026-11-28T18:24:24+00:00"
         }
       }
     },
