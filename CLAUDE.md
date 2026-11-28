@@ -1,5 +1,7 @@
 # Un Truco Diario — agencia de contenido automatizada
 
+**Idioma: responder SIEMPRE al dueño en español** (todos los mensajes, sin excepción).
+
 Canal de Instagram/TikTok **@untrucodiario** ("Un Truco Diario | Dinero y Productividad"): un video corto diario (40-55 s) con un truco práctico de dinero o productividad para profesionales de LATAM. Monetización futura: afiliados y curso propio. Zona horaria del dueño: Ecuador (America/Guayaquil).
 
 ## Flujo (agencia)
