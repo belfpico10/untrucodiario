@@ -1,0 +1,82 @@
+{
+  "videos": [
+    {
+      "topic_id": "t-50-30-20",
+      "title": "Regla 50/30/20 + el prompt para aplicarla",
+      "audio": "audio/t-50-30-20_v2.mp3",
+      "duration_s": 49.6,
+      "caption": "Si ganas $1.000, $200 no deberías tocarlos 🔒\nLa regla 50/30/20 explicada en menos de un minuto + el prompt para que ChatGPT clasifique tus gastos por ti.\n50% necesidades · 30% deseos · 20% ahorro o deudas\n📌 Guárdalo: el prompt completo está al final del video.\n💬 ¿Tus necesidades pasan del 50%? Cuéntame.",
+      "hashtags": [
+        "regla503020",
+        "presupuesto",
+        "finanzaspersonales",
+        "ahorro",
+        "chatgpt"
+      ],
+      "affiliate": {
+        "id": "none",
+        "name": "Sin afiliado",
+        "link": ""
+      },
+      "status": "edited",
+      "video_file": "videos/t-50-30-20_claro_v2.mp4",
+      "warnings": [],
+      "publish": {}
+    },
+    {
+      "topic_id": "t-48h",
+      "title": "La regla de las 48 horas",
+      "audio": "audio/t-48h.mp3",
+      "duration_s": 40.5,
+      "caption": "Antes de comprar algo que no planeaste, haz esto 👇\nLa regla de las 48 horas para dejar de comprar por impulso y ahorrar sin sufrir.\n1️⃣ No lo compres hoy: anótalo con su precio\n2️⃣ Espera 2 días\n3️⃣ Pregúntate si aún lo quieres y si lo pagarías en efectivo\n💬 Comenta \"48\" si alguna vez compraste algo que nunca usaste.\n📌 Guárdalo para tu próxima tentación.",
+      "hashtags": [
+        "ahorro",
+        "finanzaspersonales",
+        "comprasimpulsivas",
+        "educacionfinanciera",
+        "dinero"
+      ],
+      "affiliate": {
+        "id": "none",
+        "name": "Sin afiliado",
+        "link": ""
+      },
+      "status": "published",
+      "video_file": "videos/t-48h.mp4",
+      "warnings": [],
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "container_id": "18009517097795103",
+          "at": "2026-11-28T14:55:55+00:00",
+          "media_id": "18419056117095302"
+        }
+      }
+    },
+    {
+      "topic_id": "t-fondo",
+      "title": "Fondo de emergencia: cuánto y cómo empezar",
+      "audio": "audio/t-fondo.mp3",
+      "duration_s": 49.1,
+      "caption": "Si mañana te quedas sin ingresos, ¿cuántos meses aguantas? 🤔\nAsí armas tu fondo de emergencia en 3 pasos (la guía más usada: 3 a 6 meses de gastos esenciales).\n1️⃣ Suma tus gastos esenciales de un mes\n2️⃣ Multiplícalo por 3: esa es tu primera meta\n3️⃣ Cuenta aparte + transferencia apenas cobras\n💬 ¿Cuántos meses tienes hoy? Responde con un número.\n📌 Guárdalo y compártelo con quien lo necesite.",
+      "hashtags": [
+        "fondodeemergencia",
+        "ahorro",
+        "finanzaspersonales",
+        "educacionfinanciera",
+        "dinero"
+      ],
+      "affiliate": {
+        "id": "none",
+        "name": "Sin afiliado",
+        "link": ""
+      },
+      "status": "edited",
+      "video_file": "videos/t-fondo.mp4",
+      "claims_verified": [
+        "3 a 6 meses de gastos esenciales: Fidelity, Chase"
+      ],
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-11-25T14:32:51+00:00",
+  "geo": "worldwide",
+  "sources": {
+    "google_trends": "fallback",
+    "reddit": "fallback"
+  },
+  "weights": {
+    "trend": 0.45,
+    "volume": 0.3,
+    "reddit": 0.15,
+    "novelty": 0.1
+  },
+  "topics": [
+    {
+      "id": "t1-gemini",
+      "rank": 1,
+      "keyword": "Gemini",
+      "angle": "3 cosas que Gemini hace mejor que ChatGPT para tu trabajo diario",
+      "score": 0.775,
+      "score_breakdown": {
+        "trend": 0.8,
+        "volume": 0.8,
+        "reddit": 0.5,
+        "novelty": 1.0
+      },
+      "related_queries": [],
+      "reddit_examples": []
+    },
+    {
+      "id": "t2-chatgpt-excel",
+      "rank": 2,
+      "keyword": "ChatGPT Excel",
+      "angle": "Cómo usar ChatGPT para hacer fórmulas y limpiar datos en Excel en minutos",
+      "score": 0.745,
+      "score_breakdown": {
+        "trend": 0.7,
+        "volume": 0.8,
+        "reddit": 0.6,
+        "novelty": 1.0
+      },
+      "related_queries": [],
+      "reddit_examples": []
+    },
+    {
+      "id": "t3-prompts-chatgpt",
+      "rank": 3,
+      "keyword": "prompts ChatGPT",
+      "angle": "La estructura de prompt que hace que ChatGPT deje de dar respuestas genéricas",
+      "score": 0.745,
+      "score_breakdown": {
+        "trend": 0.6,
+        "volume": 0.9,
+        "reddit": 0.7,
+        "novelty": 1.0
+      },
+      "related_queries": [],
+      "reddit_examples": []
+    },
+    {
+      "id": "t4-agentes-de-ia",
+      "rank": 4,
+      "keyword": "agentes de IA",
+      "angle": "Qué es un agente de IA y una tarea de tu trabajo que ya puedes delegarle",
+      "score": 0.745,
+      "score_breakdown": {
+        "trend": 0.9,
+        "volume": 0.5,
+        "reddit": 0.6,
+        "novelty": 1.0
+      },
+      "related_queries": [],
+      "reddit_examples": []
+    },
+    {
+      "id": "t5-notebooklm",
+      "rank": 5,
+      "keyword": "NotebookLM",
+      "angle": "Convierte tus PDFs en un asistente que responde preguntas con NotebookLM",
+      "score": 0.655,
+      "score_breakdown": {
+        "trend": 0.8,
+        "volume": 0.4,
+        "reddit": 0.5,
+        "novelty": 1.0
+      },
+      "related_queries": [],
+      "reddit_examples": []
+    }
+  ]
+}

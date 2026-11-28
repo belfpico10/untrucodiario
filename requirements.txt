@@ -1,0 +1,6 @@
+anthropic>=2.14
+pydantic>=2
+pytrends
+praw
+elevenlabs>=2.80
+requests>=2.31

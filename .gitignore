@@ -1,0 +1,6 @@
+.tokens.json
+.env
+__pycache__/
+*.pyc
+videos/stills*/
+videos/contact*.png

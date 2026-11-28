@@ -1,0 +1,20 @@
+{
+  "snapshots": [
+    {
+      "at": "2026-11-28T15:17:34+00:00",
+      "followers": 1,
+      "videos": [
+        {
+          "topic_id": "t-48h",
+          "title": "La regla de las 48 horas",
+          "hours": 0.4,
+          "likes": 1,
+          "comments": 0,
+          "duration_s": 40.5,
+          "hook": "Antes de comprar algo que no planeaste, haz esto 👇",
+          "permalink": "https://www.instagram.com/reel/DgShEEsOXiH/"
+        }
+      ]
+    }
+  ]
+}

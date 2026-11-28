@@ -1,0 +1,29 @@
+{
+  "_nota": "Rellena 'link' cuando tengas el programa aprobado. Solo se ofrecen al Guionista las entradas con active=true. 'fits' describe para qué temas encaja; el modelo lo usa para elegir.",
+  "affiliates": [
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "fits": "voz con IA, locuciones, doblaje, podcasts, contenido en video, narración de cursos",
+      "benefit": "crear locuciones naturales sin grabar tu voz",
+      "link": "",
+      "active": true
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "fits": "redacción de marketing, copys, correos comerciales, contenido para redes, plantillas de texto",
+      "benefit": "escribir copys y correos de marketing con plantillas listas",
+      "link": "",
+      "active": true
+    },
+    {
+      "id": "none",
+      "name": "Sin afiliado (seguir la cuenta)",
+      "fits": "usar cuando ninguna herramienta afiliada encaja de forma honesta con el tema",
+      "benefit": "más tips prácticos de IA cada semana",
+      "link": "",
+      "active": true
+    }
+  ]
+}
