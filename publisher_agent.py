@@ -138,7 +138,9 @@ def tiktok_token() -> str:
         sys.exit("Sin tokens de TikTok. Corre: python publisher_agent.py --auth-tiktok")
     if time.time() < t["expires_at"] - 300:
         return t["access_token"]
-    key, secret = os.getenv("TIKTOK_CLIENT_KEY"), os.getenv("TIKTOK_CLIENT_SECRET")
+    app = load_tokens().get("tiktok_app", {})
+    key = os.getenv("TIKTOK_CLIENT_KEY") or app.get("client_key")
+    secret = os.getenv("TIKTOK_CLIENT_SECRET") or app.get("client_secret")
     if not (key and secret):
         sys.exit("El token de TikTok expiró y faltan TIKTOK_CLIENT_KEY/SECRET para refrescarlo.")
     log("refrescando token de TikTok")
