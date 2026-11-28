@@ -366,11 +366,12 @@ def main() -> int:
 
     platforms = ["tiktok", "instagram"] if args.platform == "all" else [args.platform]
     done_states = {"tiktok": {"PUBLISH_COMPLETE", "SEND_TO_USER_INBOX"}, "instagram": {"PUBLISHED"}}
+    # regla de la agencia: nada sale sin "approved": true puesto por el dueño
     queue = [v for v in manifest.get("videos", [])
-             if v.get("status") in ("edited", "published") and v.get("video_file")
+             if v.get("status") in ("edited", "published") and v.get("video_file") and v.get("approved") is True
              and (not args.only or v["topic_id"] == args.only)]
     if not queue:
-        log('nada que publicar: marca el video con "status": "edited" y "video_file": "ruta.mp4" en production.json')
+        log('nada que publicar: hace falta "status": "edited", "video_file" y "approved": true (aprobación del dueño)')
         return 1
 
     for v in queue:

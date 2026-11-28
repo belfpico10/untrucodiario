@@ -33,3 +33,7 @@ Flow de trabajo: `ZgXwE4YkOMFGTB9mk1QX`. Personaje maestro: generación `3VoTpWO
 - Subida resumible a la `uri` que devuelve el contenedor, con `Authorization: Bearer <token>` (con "OAuth" falla).
 - IG user id: `17841453853061751`. Token: variable `IG_ACCESS_TOKEN` (o `.tokens.json` local, nunca en git).
 - El token actual NO tiene `instagram_manage_insights`: el Analista solo ve me gusta/comentarios/seguidores.
+
+## Automatización diaria
+- `run_daily.sh`: descifra tokens (`vault.py unpack`, clave en la variable `TOKENS_KEY`), publica en Instagram solo videos con `"approved": true`, renueva el token de TikTok (rota el refresh_token), corre el Analista, vuelve a cifrar (`tokens.enc`, sí va a git) y hace push.
+- TikTok: app sin auditar → solo puede publicar en cuentas privadas (`unaudited_client_can_only_post_to_private_accounts`). Hasta la auditoría, TikTok se sube a mano. Entorno cloud: `untrucodiario`.

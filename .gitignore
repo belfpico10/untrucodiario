@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 videos/stills*/
 videos/contact*.png
+.vault_key
