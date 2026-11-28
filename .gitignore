@@ -5,3 +5,4 @@ __pycache__/
 videos/stills*/
 videos/contact*.png
 .vault_key
+TOKENS_KEY
