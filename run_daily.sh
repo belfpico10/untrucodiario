@@ -3,7 +3,7 @@
 # mide resultados y guarda todo (tokens cifrados incluidos) en git.
 set -uo pipefail
 cd "$(dirname "$0")"
-pip install -q -r requirements.txt cryptography >/dev/null 2>&1 || true
+pip install -q requests >/dev/null 2>&1 || true
 python vault.py unpack || exit 1
 python publisher_agent.py --platform instagram || echo "publisher: nada aprobado o error"
 python -c "import publisher_agent as p; p.tiktok_token(); print('token de TikTok vigente')" || echo "AVISO: no se pudo renovar TikTok"

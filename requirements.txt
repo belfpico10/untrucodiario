@@ -4,4 +4,3 @@ pytrends
 praw
 elevenlabs>=2.80
 requests>=2.31
-cryptography
