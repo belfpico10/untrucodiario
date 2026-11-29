@@ -23,9 +23,9 @@
       "warnings": [],
       "publish": {
         "instagram": {
-          "status": "ERROR",
-          "error": "Instagram subir video: 400 {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
-          "at": "2026-11-29T16:39:14+00:00"
+          "status": "MANUAL",
+          "note": "Subida por API falla (ProcessingFailedError de Meta); el dueño lo sube a mano",
+          "at": "2026-11-29"
         }
       },
       "approved": true

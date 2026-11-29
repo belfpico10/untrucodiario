@@ -365,7 +365,7 @@ def main() -> int:
         sys.exit(f"No existe {args.production}. Corre primero productor_agent.py.")
 
     platforms = ["tiktok", "instagram"] if args.platform == "all" else [args.platform]
-    done_states = {"tiktok": {"PUBLISH_COMPLETE", "SEND_TO_USER_INBOX"}, "instagram": {"PUBLISHED"}}
+    done_states = {"tiktok": {"PUBLISH_COMPLETE", "SEND_TO_USER_INBOX"}, "instagram": {"PUBLISHED", "MANUAL"}}
     # regla de la agencia: nada sale sin "approved": true puesto por el dueño
     queue = [v for v in manifest.get("videos", [])
              if v.get("status") in ("edited", "published") and v.get("video_file") and v.get("approved") is True
