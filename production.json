@@ -21,7 +21,13 @@
       "status": "edited",
       "video_file": "videos/t-50-30-20_claro_v2.mp4",
       "warnings": [],
-      "publish": {},
+      "publish": {
+        "instagram": {
+          "status": "ERROR",
+          "error": "Instagram subir video: 400 {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}",
+          "at": "2026-11-29T16:39:14+00:00"
+        }
+      },
       "approved": true
     },
     {
