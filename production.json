@@ -23,9 +23,16 @@
       "warnings": [],
       "publish": {
         "instagram": {
-          "status": "MANUAL",
-          "note": "Subida por API falla (ProcessingFailedError de Meta); el dueño lo sube a mano",
-          "at": "2026-11-29"
+          "status": "PUBLISHED",
+          "manual": true,
+          "media_id": "18101972381438648",
+          "permalink": "https://www.instagram.com/reel/DgX4ipEvqXz/",
+          "at": "2026-11-30T16:56:34+00:00"
+        },
+        "tiktok": {
+          "status": "PUBLISH_COMPLETE",
+          "manual": true,
+          "post_id": "7714009584297364757"
         }
       },
       "approved": true
