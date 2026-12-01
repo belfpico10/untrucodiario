@@ -20,7 +20,7 @@ def s1():
     pill(d, M, 90, "DINERO", 30, WHITE, BLUE)
     y = text(d, (M, 170), "¿Tienes varias deudas?", 74)
     y = text(d, (M, y + 10), "Así decides cuál pagar primero", 54, BLUE)
-    scene(im, "s_promise", (M, y + 50, W - M, H - 150), focus_y=0.42)
+    scene(im, "s_promise", (M, y + 50, W - M, H - 150), top=0.24)
     pill(d, W - M - 300, H - 230, "DESLIZA  →", 34, WHITE, INK)
     footer(d, 0, TOTAL); return im
 
@@ -44,12 +44,12 @@ def s2():
     footer(d, 1, TOTAL); return im
 
 
-def method_slide(n, tag, color, title, rule, scene_name, focus):
+def method_slide(n, tag, color, title, rule, scene_name, top):
     im, d = canvas()
     pill(d, M, 90, tag, 30, WHITE, color)
     y = text(d, (M, 170), title, 72)
     y = text(d, (M, y + 10), rule, 46, INK, bold=False)
-    scene(im, scene_name, (M, y + 40, W - M, H - 150), focus_y=focus)
+    scene(im, scene_name, (M, y + 40, W - M, H - 150), top=top)
     footer(d, n, TOTAL); return im
 
 
@@ -93,15 +93,15 @@ def s8():
     pill(d, M, y + 40, "📌 GUÁRDALO", 40, INK, AMBER) if False else pill(d, M, y + 40, "GUÁRDALO", 40, INK, AMBER)
     y = text(d, (M, y + 180), "Cada día te dejo un truco nuevo para tu trabajo y tu dinero.", 46, INK, bold=False)
     pill(d, M, y + 40, "SÍGUEME  " + HANDLE, 40, WHITE, (254, 44, 85))
-    scene(im, "s_cta", (W // 2 - 10, y + 160, W - M, H - 150), focus_y=0.45)
+    scene(im, "s_cta", (M, y + 130, W - M, H - 150), top=0.22)
     footer(d, 7, TOTAL); return im
 
 
 slides = [
     s1(), s2(),
-    method_slide(2, "MÉTODO 1", BLUE, "Bola de nieve", "Todo tu dinero extra va a la deuda MÁS PEQUEÑA. Al terminarla, ese pago se suma a la siguiente.", "s_snowball", 0.62),
+    method_slide(2, "MÉTODO 1", BLUE, "Bola de nieve", "Todo tu dinero extra va a la deuda MÁS PEQUEÑA. Al terminarla, ese pago se suma a la siguiente.", "s_snowball", 0.28),
     order_slide(3, BLUE, "Bola de nieve: de menor a mayor saldo", lambda x: x[1], "Ves avances rápido: la primera deuda desaparece pronto."),
-    method_slide(4, "MÉTODO 2", GREEN, "Avalancha", "El extra va a la deuda con el INTERÉS MÁS ALTO. Luego a la siguiente.", "s_avalanche", 0.6),
+    method_slide(4, "MÉTODO 2", GREEN, "Avalancha", "El extra va a la deuda con el INTERÉS MÁS ALTO. Luego a la siguiente.", "s_avalanche", 0.25),
     order_slide(5, GREEN, "Avalancha: de mayor a menor interés", lambda x: -x[2], "Tardas más en cerrar la primera, pero pagas menos intereses en total."),
     s7(), s8(),
 ]

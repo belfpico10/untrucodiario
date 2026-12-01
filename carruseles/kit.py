@@ -69,13 +69,15 @@ def card(d, box, fill=WHITE, r=36, shadow_im=None):
     d.rounded_rectangle(box, radius=r, fill=fill)
 
 
-def scene(im, name, box, focus_y=0.55):
-    """Pega una escena del banco recortada (cover) dentro de box, con esquinas redondeadas."""
+def scene(im, name, box, focus_y=0.55, top=None):
+    """Pega una escena del banco recortada (cover) dentro de box, con esquinas redondeadas.
+    top: fracción de la imagen donde empieza el recorte (p. ej. 0.24 = un poco sobre la cabeza)."""
     src = Image.open(BASE / "assets" / f"{name}.png").convert("RGB")
     bw, bh = box[2] - box[0], box[3] - box[1]
     s = max(bw / src.width, bh / src.height)
     src = src.resize((int(src.width * s), int(src.height * s)), Image.LANCZOS)
-    top = int(max(0, min(src.height - bh, src.height * focus_y - bh / 2)))
+    y0 = src.height * top if top is not None else src.height * focus_y - bh / 2
+    top = int(max(0, min(src.height - bh, y0)))
     left = (src.width - bw) // 2
     crop = src.crop((left, top, left + bw, top + bh))
     mask = Image.new("L", (bw, bh), 0)
