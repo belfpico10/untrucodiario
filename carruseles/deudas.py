@@ -99,7 +99,7 @@ def s8():
 
 slides = [
     s1(), s2(),
-    method_slide(2, "MÉTODO 1", BLUE, "Bola de nieve", "Todo tu dinero extra va a la deuda MÁS PEQUEÑA. Al terminarla, ese pago se suma a la siguiente.", "s_snowball", 0.28),
+    method_slide(2, "MÉTODO 1", BLUE, "Bola de nieve", "Todo tu dinero extra va a la deuda MÁS PEQUEÑA. Al terminarla, ese pago se suma a la siguiente.", "s_snowball", 0.25),
     order_slide(3, BLUE, "Bola de nieve: de menor a mayor saldo", lambda x: x[1], "Ves avances rápido: la primera deuda desaparece pronto."),
     method_slide(4, "MÉTODO 2", GREEN, "Avalancha", "El extra va a la deuda con el INTERÉS MÁS ALTO. Luego a la siguiente.", "s_avalanche", 0.25),
     order_slide(5, GREEN, "Avalancha: de mayor a menor interés", lambda x: -x[2], "Tardas más en cerrar la primera, pero pagas menos intereses en total."),
