@@ -89,11 +89,11 @@ def s7():
 
 def s8():
     im, d = canvas()
-    y = text(d, (M, 200), "Guárdalo para cuando armes tu plan", 70)
-    pill(d, M, y + 40, "📌 GUÁRDALO", 40, INK, AMBER) if False else pill(d, M, y + 40, "GUÁRDALO", 40, INK, AMBER)
-    y = text(d, (M, y + 180), "Cada día te dejo un truco nuevo para tu trabajo y tu dinero.", 46, INK, bold=False)
-    pill(d, M, y + 40, "SÍGUEME  " + HANDLE, 40, WHITE, (254, 44, 85))
-    scene(im, "s_cta", (M, y + 130, W - M, H - 150), top=0.22)
+    y = text(d, (M, 110), "Guárdalo para cuando armes tu plan", 62)
+    scene(im, "s_cta", (M, y + 30, W - M, 1010), top=0.19)
+    x = pill(d, M, 1040, "GUÁRDALO", 38, INK, AMBER)
+    pill(d, x + 20, 1040, "SÍGUEME", 38, WHITE, (254, 44, 85))
+    text(d, (M, 1130), "Cada día te dejo un truco nuevo para tu trabajo y tu dinero.", 36, INK, bold=False)
     footer(d, 7, TOTAL); return im
 
 
