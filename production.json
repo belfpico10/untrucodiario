@@ -111,6 +111,36 @@
       ],
       "warnings": [],
       "approved": false
+    },
+    {
+      "topic_id": "c-deudas",
+      "title": "Carrusel: bola de nieve vs avalancha",
+      "format": "carrusel",
+      "status": "published",
+      "approved": true,
+      "video_file": null,
+      "slides": [
+        "carruseles/out/deudas_1.png",
+        "carruseles/out/deudas_2.png",
+        "carruseles/out/deudas_3.png",
+        "carruseles/out/deudas_4.png",
+        "carruseles/out/deudas_5.png",
+        "carruseles/out/deudas_6.png",
+        "carruseles/out/deudas_7.png",
+        "carruseles/out/deudas_8.png"
+      ],
+      "caption": "¿Varias deudas y no sabes cuál pagar primero? 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "manual": true,
+          "at": "2026-12-01T17:26:06+00:00"
+        },
+        "tiktok": {
+          "status": "PUBLISH_COMPLETE",
+          "manual": true
+        }
+      }
     }
   ]
 }
