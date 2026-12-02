@@ -91,3 +91,58 @@ def footer(d, n, total):
     x = W - M - total * 26
     for i in range(total):
         d.ellipse((x + i * 26, H - 80, x + i * 26 + 14, H - 66), fill=INK if i == n else (200, 204, 212))
+
+
+# ---------------------------------------------------------------- plantillas reutilizables
+CTA_RED = (254, 44, 85)
+
+
+def cover(tag, tag_color, title, sub, scene_name, top, total):
+    im, d = canvas()
+    pill(d, M, 90, tag, 30, WHITE, tag_color)
+    y = text(d, (M, 170), title, 74)
+    y = text(d, (M, y + 10), sub, 50, tag_color)
+    scene(im, scene_name, (M, y + 50, W - M, H - 150), top=top)
+    d = ImageDraw.Draw(im)
+    pill(d, W - M - 300, H - 230, "DESLIZA  →", 34, WHITE, INK)
+    footer(d, 0, total); return im
+
+
+def cta(title, n, total):
+    im, d = canvas()
+    y = text(d, (M, 110), title, 62)
+    scene(im, "s_cta", (M, y + 30, W - M, 1010), top=0.19)
+    d = ImageDraw.Draw(im)
+    x = pill(d, M, 1040, "GUÁRDALO", 38, INK, AMBER)
+    pill(d, x + 20, 1040, "SÍGUEME", 38, WHITE, CTA_RED)
+    text(d, (M, 1130), "Cada día te dejo un truco nuevo para tu trabajo y tu dinero.", 36, INK, bold=False)
+    footer(d, n, total); return im
+
+
+def bullets(tag, tag_color, title, items, n, total, note=None):
+    """items: lista de (encabezado, texto)."""
+    im, d = canvas()
+    pill(d, M, 90, tag, 30, WHITE, tag_color)
+    y = text(d, (M, 170), title, 60) + 30
+    hgt = (H - 200 - y - (90 if note else 0)) // len(items) - 24
+    for i, (head, body) in enumerate(items):
+        top = y + i * (hgt + 24)
+        card(d, (M, top, W - M, top + hgt), shadow_im=im); d = ImageDraw.Draw(im)
+        d.rectangle((M, top + 24, M + 12, top + hgt - 24), fill=tag_color)
+        yy = text(d, (M + 44, top + 34), head, 46, tag_color, width=W - 2 * M - 80)
+        text(d, (M + 44, yy + 10), body, 40, INK, width=W - 2 * M - 80, bold=False)
+    if note:
+        text(d, (M, H - 250), note, 28, MUTED, bold=False)
+    footer(d, n, total); return im
+
+
+def save(slides, name):
+    out = BASE / "carruseles" / "out"
+    out.mkdir(parents=True, exist_ok=True)
+    for i, s in enumerate(slides, 1):
+        s.save(out / f"{name}_{i}.png", optimize=True)
+    prev = Image.new("RGB", (4 * 270, ((len(slides) + 3) // 4) * 338), WHITE)
+    for i, s in enumerate(slides):
+        prev.paste(s.resize((270, 338)), ((i % 4) * 270, (i // 4) * 338))
+    prev.save(out / f"{name}_preview.png")
+    return out / f"{name}_preview.png"
