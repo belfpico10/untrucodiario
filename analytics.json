@@ -73,6 +73,32 @@
           "permalink": "https://www.instagram.com/reel/DgShEEsOXiH/"
         }
       ]
+    },
+    {
+      "at": "2026-12-02T16:39:22+00:00",
+      "followers": 50,
+      "videos": [
+        {
+          "topic_id": "t-50-30-20",
+          "title": "Regla 50/30/20 + el prompt para aplicarla",
+          "hours": 47.7,
+          "likes": 11,
+          "comments": 0,
+          "duration_s": 49.6,
+          "hook": "Si ganas $1.000, $200 no deberías tocarlos 🔒",
+          "permalink": "https://www.instagram.com/reel/DgX4ipEvqXz/"
+        },
+        {
+          "topic_id": "t-48h",
+          "title": "La regla de las 48 horas",
+          "hours": 97.7,
+          "likes": 7,
+          "comments": 0,
+          "duration_s": 40.5,
+          "hook": "Antes de comprar algo que no planeaste, haz esto 👇",
+          "permalink": "https://www.instagram.com/reel/DgShEEsOXiH/"
+        }
+      ]
     }
   ]
 }
