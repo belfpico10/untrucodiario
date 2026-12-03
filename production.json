@@ -134,11 +134,41 @@
         "instagram": {
           "status": "PUBLISHED",
           "manual": true,
-          "at": "2026-12-01T17:26:06+00:00"
+          "at": "2026-12-01T17:26:06+00:00",
+          "media_id": "18118664927125457",
+          "permalink": "https://www.instagram.com/p/DgagypIGP8q/"
         },
         "tiktok": {
           "status": "PUBLISH_COMPLETE",
           "manual": true
+        }
+      }
+    },
+    {
+      "topic_id": "c-tarjeta",
+      "title": "Carrusel: tarjeta de crédito sin intereses",
+      "format": "carrusel",
+      "status": "published",
+      "approved": true,
+      "video_file": null,
+      "slides": [
+        "carruseles/out/tarjeta_1.png",
+        "carruseles/out/tarjeta_2.png",
+        "carruseles/out/tarjeta_3.png",
+        "carruseles/out/tarjeta_4.png",
+        "carruseles/out/tarjeta_5.png",
+        "carruseles/out/tarjeta_6.png",
+        "carruseles/out/tarjeta_7.png",
+        "carruseles/out/tarjeta_8.png"
+      ],
+      "caption": "Tu tarjeta no te cobra intereses si haces esto 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "manual": true,
+          "media_id": "17999038053063903",
+          "permalink": "https://www.instagram.com/p/Dgfc5F3nNxK/",
+          "at": "2026-12-03T15:28:14+0000"
         }
       }
     }
