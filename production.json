@@ -171,6 +171,34 @@
           "at": "2026-12-03T15:28:14+0000"
         }
       }
+    },
+    {
+      "topic_id": "c-interes",
+      "title": "Carrusel: interés compuesto",
+      "format": "carrusel",
+      "status": "published",
+      "approved": true,
+      "video_file": null,
+      "slides": [
+        "carruseles/out/interes_1.png",
+        "carruseles/out/interes_2.png",
+        "carruseles/out/interes_3.png",
+        "carruseles/out/interes_4.png",
+        "carruseles/out/interes_5.png",
+        "carruseles/out/interes_6.png",
+        "carruseles/out/interes_7.png",
+        "carruseles/out/interes_8.png"
+      ],
+      "caption": "$50 al mes durante 20 años: ¿cuánto tendrías? 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "manual": true,
+          "media_id": "18223139038354965",
+          "permalink": "https://www.instagram.com/p/Dgguh4EDZVn/",
+          "at": "2026-12-04T03:21:35+0000"
+        }
+      }
     }
   ]
 }
