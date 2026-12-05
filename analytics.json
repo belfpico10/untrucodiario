@@ -171,6 +171,62 @@
           "permalink": "https://www.instagram.com/p/Dgfc5F3nNxK/"
         }
       ]
+    },
+    {
+      "at": "2026-12-05T16:39:08+00:00",
+      "followers": 57,
+      "videos": [
+        {
+          "topic_id": "t-50-30-20",
+          "title": "Regla 50/30/20 + el prompt para aplicarla",
+          "hours": 119.7,
+          "likes": 11,
+          "comments": 0,
+          "duration_s": 49.6,
+          "hook": "Si ganas $1.000, $200 no deberías tocarlos 🔒",
+          "permalink": "https://www.instagram.com/reel/DgX4ipEvqXz/"
+        },
+        {
+          "topic_id": "t-48h",
+          "title": "La regla de las 48 horas",
+          "hours": 169.7,
+          "likes": 7,
+          "comments": 0,
+          "duration_s": 40.5,
+          "hook": "Antes de comprar algo que no planeaste, haz esto 👇",
+          "permalink": "https://www.instagram.com/reel/DgShEEsOXiH/"
+        },
+        {
+          "topic_id": "c-deudas",
+          "title": "Carrusel: bola de nieve vs avalancha",
+          "hours": 95.2,
+          "likes": 3,
+          "comments": 0,
+          "duration_s": null,
+          "hook": "¿Varias deudas y no sabes cuál pagar primero? 👇",
+          "permalink": "https://www.instagram.com/p/DgagypIGP8q/"
+        },
+        {
+          "topic_id": "c-tarjeta",
+          "title": "Carrusel: tarjeta de crédito sin intereses",
+          "hours": 49.2,
+          "likes": 2,
+          "comments": 0,
+          "duration_s": null,
+          "hook": "Tu tarjeta no te cobra intereses si haces esto 👇",
+          "permalink": "https://www.instagram.com/p/Dgfc5F3nNxK/"
+        },
+        {
+          "topic_id": "c-interes",
+          "title": "Carrusel: interés compuesto",
+          "hours": 37.3,
+          "likes": 3,
+          "comments": 0,
+          "duration_s": null,
+          "hook": "$50 al mes durante 20 años: ¿cuánto tendrías? 👇",
+          "permalink": "https://www.instagram.com/p/Dgguh4EDZVn/"
+        }
+      ]
     }
   ]
 }
