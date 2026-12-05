@@ -199,6 +199,35 @@
           "at": "2026-12-04T03:21:35+0000"
         }
       }
+    },
+    {
+      "topic_id": "c-eisenhower",
+      "title": "Carrusel: matriz de Eisenhower",
+      "format": "carrusel",
+      "status": "published",
+      "approved": true,
+      "video_file": null,
+      "slides": [
+        "carruseles/out/eisenhower_1.png",
+        "carruseles/out/eisenhower_2.png",
+        "carruseles/out/eisenhower_3.png",
+        "carruseles/out/eisenhower_4.png",
+        "carruseles/out/eisenhower_5.png",
+        "carruseles/out/eisenhower_6.png",
+        "carruseles/out/eisenhower_7.png",
+        "carruseles/out/eisenhower_8.png"
+      ],
+      "caption": "4 cajas para decidir qué hacer primero 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "manual": false,
+          "via": "API (imágenes públicas en Google Drive)",
+          "media_id": "18133844942298767",
+          "permalink": "https://www.instagram.com/p/DgkxBJqjO4T/",
+          "at": "2026-12-05T17:00:21+0000"
+        }
+      }
     }
   ]
 }
