@@ -1,6 +1,6 @@
 """Publica en Instagram un carrusel de la cola usando imágenes ya subidas a Google Drive (públicas).
 Uso:
-  python carruseles/publicar_ig.py next            -> imprime el siguiente slug aprobado y pendiente (o NADA)
+  python carruseles/publicar_ig.py next [mediodia|noche] -> siguiente slug aprobado y pendiente de ese horario (o NADA)
   python carruseles/publicar_ig.py jpg <slug>      -> genera carruseles/out/jpg/<slug>_N.jpg e imprime sha256:...:ruta (para el conector de Drive)
   python carruseles/publicar_ig.py publish <slug> <id1,id2,...>  -> crea el carrusel con los IDs de Drive y lo publica
 """
@@ -31,7 +31,9 @@ def main():
     cmd = sys.argv[1]
     c = cola()
     if cmd == "next":
-        nxt = next((i["slug"] for i in c["items"] if i.get("approved") and i["status"] != "publicado"), None)
+        slot = sys.argv[2] if len(sys.argv) > 2 else None
+        nxt = next((i["slug"] for i in c["items"] if i.get("approved") and i["status"] == "listo"
+                    and (slot is None or i.get("slot") == slot)), None)
         print(nxt or "NADA"); return
     slug = sys.argv[2]; it = item(c, slug)
     if cmd == "jpg":

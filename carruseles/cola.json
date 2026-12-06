@@ -15,6 +15,126 @@
         "carruseles/out/cuotas_6.png",
         "carruseles/out/cuotas_7.png",
         "carruseles/out/cuotas_8.png"
+      ],
+      "slot": "mediodia"
+    },
+    {
+      "slug": "serie_dia1",
+      "slot": "mediodia",
+      "approved": false,
+      "status": "listo",
+      "caption": "Día 1 de 7 para ordenar tu dinero: la radiografía de tus gastos 👇\nEsta semana anota TODO lo que gastas, hasta el café.\nOrdénalo en 5 sobres: vivienda, comida, transporte, gustos y ahorro.\n📥 Plantilla gratis en el enlace de mi perfil.\n💬 Escribe \"DÍA 1\" si te unes al reto.\n📌 Guárdalo: mañana, el día 2.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
+      "slides": [
+        "carruseles/out/serie_dia1_1.png",
+        "carruseles/out/serie_dia1_2.png",
+        "carruseles/out/serie_dia1_3.png",
+        "carruseles/out/serie_dia1_4.png",
+        "carruseles/out/serie_dia1_5.png",
+        "carruseles/out/serie_dia1_6.png",
+        "carruseles/out/serie_dia1_7.png",
+        "carruseles/out/serie_dia1_8.png"
+      ]
+    },
+    {
+      "slug": "serie_dia2",
+      "slot": "mediodia",
+      "approved": false,
+      "status": "listo",
+      "caption": "Día 2 de 7: estás pagando por algo que no usas 👇\nRevisa hoy estos 5 cobros: streaming, apps, gimnasio, nube y seguros duplicados.\n💬 ¿Cuántas suscripciones encontraste? Responde con un número.\n📌 Guárdalo: mañana, el día 3.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
+      "slides": [
+        "carruseles/out/serie_dia2_1.png",
+        "carruseles/out/serie_dia2_2.png",
+        "carruseles/out/serie_dia2_3.png",
+        "carruseles/out/serie_dia2_4.png",
+        "carruseles/out/serie_dia2_5.png",
+        "carruseles/out/serie_dia2_6.png",
+        "carruseles/out/serie_dia2_7.png",
+        "carruseles/out/serie_dia2_8.png"
+      ]
+    },
+    {
+      "slug": "serie_dia3",
+      "slot": "mediodia",
+      "approved": false,
+      "status": "listo",
+      "caption": "Día 3 de 7: tu sueldo en 5 sobres 👇\nVivienda · Comida · Transporte · Gustos · Ahorro.\nCuando un sobre se vacía, ese gasto se acaba hasta el próximo mes.\n📥 La plantilla gratis ya trae los 5 sobres (enlace en mi perfil).\n💬 ¿Qué sobre se te vacía primero?\n📌 Guárdalo: mañana, el día 4.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
+      "slides": [
+        "carruseles/out/serie_dia3_1.png",
+        "carruseles/out/serie_dia3_2.png",
+        "carruseles/out/serie_dia3_3.png",
+        "carruseles/out/serie_dia3_4.png",
+        "carruseles/out/serie_dia3_5.png",
+        "carruseles/out/serie_dia3_6.png",
+        "carruseles/out/serie_dia3_7.png",
+        "carruseles/out/serie_dia3_8.png"
+      ]
+    },
+    {
+      "slug": "serie_dia4",
+      "slot": "mediodia",
+      "approved": false,
+      "status": "listo",
+      "caption": "Día 4 de 7: si ahorras lo que te sobra, nunca vas a ahorrar 👇\nPágate primero: separa tu ahorro el día de cobro y vive con el resto.\n💬 ¿Ya ahorras automático? Responde: SÍ o AÚN NO.\n📌 Guárdalo: mañana, el día 5.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
+      "slides": [
+        "carruseles/out/serie_dia4_1.png",
+        "carruseles/out/serie_dia4_2.png",
+        "carruseles/out/serie_dia4_3.png",
+        "carruseles/out/serie_dia4_4.png",
+        "carruseles/out/serie_dia4_5.png",
+        "carruseles/out/serie_dia4_6.png",
+        "carruseles/out/serie_dia4_7.png",
+        "carruseles/out/serie_dia4_8.png"
+      ]
+    },
+    {
+      "slug": "serie_dia5",
+      "slot": "mediodia",
+      "approved": false,
+      "status": "listo",
+      "caption": "Día 5 de 7: ¿cuántos meses aguantarías sin sueldo? 👇\nTu fondo de emergencia: de 3 a 6 meses de gastos esenciales.\nEjemplo: si tus esenciales son $600 al mes, tu meta va de $1.800 a $3.600.\n💬 ¿Cuántos meses tienes hoy? Responde con un número.\n📌 Guárdalo: mañana, el día 6.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
+      "slides": [
+        "carruseles/out/serie_dia5_1.png",
+        "carruseles/out/serie_dia5_2.png",
+        "carruseles/out/serie_dia5_3.png",
+        "carruseles/out/serie_dia5_4.png",
+        "carruseles/out/serie_dia5_5.png",
+        "carruseles/out/serie_dia5_6.png",
+        "carruseles/out/serie_dia5_7.png",
+        "carruseles/out/serie_dia5_8.png"
+      ]
+    },
+    {
+      "slug": "serie_dia6",
+      "slot": "mediodia",
+      "approved": false,
+      "status": "listo",
+      "caption": "Día 6 de 7: deudas, ¿cuál pagas primero? 👇\n❄️ Bola de nieve: el extra a la más pequeña.\n🏔️ Avalancha: el extra a la de mayor interés.\n💬 ¿Cuál vas a usar? Responde: BOLA o AVALANCHA.\n📌 Guárdalo: mañana, el último día.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
+      "slides": [
+        "carruseles/out/serie_dia6_1.png",
+        "carruseles/out/serie_dia6_2.png",
+        "carruseles/out/serie_dia6_3.png",
+        "carruseles/out/serie_dia6_4.png",
+        "carruseles/out/serie_dia6_5.png",
+        "carruseles/out/serie_dia6_6.png",
+        "carruseles/out/serie_dia6_7.png",
+        "carruseles/out/serie_dia6_8.png"
+      ]
+    },
+    {
+      "slug": "serie_dia7",
+      "slot": "mediodia",
+      "approved": false,
+      "status": "listo",
+      "caption": "Día 7 de 7: metas y revisión mensual 👇\nMetas con número y fecha + 20 minutos al mes para revisar tus sobres.\nResumen de la serie: radiografía, suscripciones, sobres, págate primero, fondo de emergencia, deudas y metas.\n📥 Plantilla gratis en el enlace de mi perfil.\n💬 ¿Completaste los 7 días? Escribe \"LISTO\".\n📌 Guarda la serie completa.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
+      "slides": [
+        "carruseles/out/serie_dia7_1.png",
+        "carruseles/out/serie_dia7_2.png",
+        "carruseles/out/serie_dia7_3.png",
+        "carruseles/out/serie_dia7_4.png",
+        "carruseles/out/serie_dia7_5.png",
+        "carruseles/out/serie_dia7_6.png",
+        "carruseles/out/serie_dia7_7.png",
+        "carruseles/out/serie_dia7_8.png"
       ]
     },
     {
@@ -31,7 +151,8 @@
         "carruseles/out/dos_min_6.png",
         "carruseles/out/dos_min_7.png",
         "carruseles/out/dos_min_8.png"
-      ]
+      ],
+      "slot": "noche"
     },
     {
       "slug": "unidad",
@@ -47,7 +168,8 @@
         "carruseles/out/unidad_6.png",
         "carruseles/out/unidad_7.png",
         "carruseles/out/unidad_8.png"
-      ]
+      ],
+      "slot": "noche"
     },
     {
       "slug": "pomodoro",
@@ -63,7 +185,8 @@
         "carruseles/out/pomodoro_6.png",
         "carruseles/out/pomodoro_7.png",
         "carruseles/out/pomodoro_8.png"
-      ]
+      ],
+      "slot": "noche"
     },
     {
       "slug": "decir_no",
@@ -79,7 +202,8 @@
         "carruseles/out/decir_no_6.png",
         "carruseles/out/decir_no_7.png",
         "carruseles/out/decir_no_8.png"
-      ]
+      ],
+      "slot": "noche"
     },
     {
       "slug": "aumento",
@@ -95,7 +219,8 @@
         "carruseles/out/aumento_6.png",
         "carruseles/out/aumento_7.png",
         "carruseles/out/aumento_8.png"
-      ]
+      ],
+      "slot": "noche"
     },
     {
       "slug": "noche",
@@ -111,12 +236,30 @@
         "carruseles/out/noche_6.png",
         "carruseles/out/noche_7.png",
         "carruseles/out/noche_8.png"
+      ],
+      "slot": "noche"
+    },
+    {
+      "slug": "parkinson",
+      "slot": "noche",
+      "approved": false,
+      "status": "listo",
+      "caption": "La ley que explica por qué nunca terminas a tiempo 👇\n\"El trabajo se expande hasta llenar el tiempo disponible\" (C. Northcote Parkinson, The Economist, 1955).\n✅ Plazos más cortos\n✅ Bloques con hora de fin\n✅ Temporizador\n💬 ¿Te pasa? Responde: SIEMPRE o A VECES.\n📌 Guárdalo y ponle hora de fin a tu próxima tarea.\n\n#productividad #gestiondeltiempo #leydeparkinson #trabajo #habitos",
+      "slides": [
+        "carruseles/out/parkinson_1.png",
+        "carruseles/out/parkinson_2.png",
+        "carruseles/out/parkinson_3.png",
+        "carruseles/out/parkinson_4.png",
+        "carruseles/out/parkinson_5.png",
+        "carruseles/out/parkinson_6.png",
+        "carruseles/out/parkinson_7.png",
+        "carruseles/out/parkinson_8.png"
       ]
     },
     {
       "slug": "suscripciones",
       "approved": false,
-      "status": "listo",
+      "status": "reemplazado",
       "caption": "Estás pagando por algo que no usas 👇\nRevisa estos 5 cobros hoy en tu estado de cuenta:\n1️⃣ Streaming\n2️⃣ Apps y juegos\n3️⃣ Gimnasio o clases\n4️⃣ Almacenamiento en la nube\n5️⃣ Seguros y servicios duplicados\n💬 ¿Cuántas suscripciones tienes? Responde con un número.\n📌 Guárdalo y revisa tu cuenta hoy.\n\n#ahorro #finanzaspersonales #suscripciones #gastoshormiga #dinero",
       "slides": [
         "carruseles/out/suscripciones_1.png",
@@ -128,12 +271,13 @@
         "carruseles/out/suscripciones_7.png",
         "carruseles/out/suscripciones_8.png"
       ],
-      "nota": "pasa a la serie '7 días para ordenar tu dinero' (pendiente de rehacer y aprobar)"
+      "nota": "pasa a la serie '7 días para ordenar tu dinero' (pendiente de rehacer y aprobar)",
+      "slot": "-"
     },
     {
       "slug": "sobres",
       "approved": false,
-      "status": "listo",
+      "status": "reemplazado",
       "caption": "Tu sueldo en 5 sobres: así no se te va 👇\nVivienda · Comida · Transporte · Gustos · Ahorro\nCuando un sobre se vacía, ese gasto se acaba hasta el próximo mes.\n💬 ¿Qué sobre se te vacía primero? Responde con una palabra.\n📌 Guárdalo y arma tus sobres este mes.\n\n#presupuesto #ahorro #finanzaspersonales #metododelossobres #dinero",
       "slides": [
         "carruseles/out/sobres_1.png",
@@ -145,12 +289,13 @@
         "carruseles/out/sobres_7.png",
         "carruseles/out/sobres_8.png"
       ],
-      "nota": "pasa a la serie '7 días para ordenar tu dinero' (pendiente de rehacer y aprobar)"
+      "nota": "pasa a la serie '7 días para ordenar tu dinero' (pendiente de rehacer y aprobar)",
+      "slot": "-"
     },
     {
       "slug": "pagate",
       "approved": false,
-      "status": "listo",
+      "status": "reemplazado",
       "caption": "Si ahorras lo que te sobra, nunca vas a ahorrar 👇\nPágate primero: separa tu ahorro el día de cobro y vive con el resto.\n1️⃣ Monto fijo\n2️⃣ Automático\n3️⃣ En otra cuenta\n💬 ¿Ya ahorras automático? Responde: SÍ o AÚN NO.\n📌 Guárdalo y prográmalo este mes.\n\n#ahorro #finanzaspersonales #habitos #educacionfinanciera #dinero",
       "slides": [
         "carruseles/out/pagate_1.png",
@@ -162,7 +307,9 @@
         "carruseles/out/pagate_7.png",
         "carruseles/out/pagate_8.png"
       ],
-      "nota": "pasa a la serie '7 días para ordenar tu dinero' (pendiente de rehacer y aprobar)"
+      "nota": "pasa a la serie '7 días para ordenar tu dinero' (pendiente de rehacer y aprobar)",
+      "slot": "-"
     }
-  ]
+  ],
+  "plantilla": "https://docs.google.com/spreadsheets/d/1yrihp_bX5CXS4TCUPYKjnyawnf3cH4PwQOoYV7QcrGM/copy"
 }

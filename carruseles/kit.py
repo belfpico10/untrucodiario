@@ -119,10 +119,10 @@ def cta(title, n, total):
     footer(d, n, total); return im
 
 
-FILL = [("s_promise", 0.22), ("s_hook", 0.18), ("s_wait", 0.27), ("s_umbrella", 0.17), ("s_cta", 0.19)]
+FILL = [("s_promise", 0.22), ("s_hook", 0.18), ("s_wait", 0.27), ("s_umbrella", 0.26), ("s_cta", 0.19)]
 
 
-def bullets(tag, tag_color, title, items, n, total, note=None):
+def bullets(tag, tag_color, title, items, n, total, note=None, fill=None, min_fill=360):
     """items: lista de (encabezado, texto). Las tarjetas se ajustan al contenido."""
     im, d = canvas()
     pill(d, M, 90, tag, 30, WHITE, tag_color)
@@ -137,8 +137,8 @@ def bullets(tag, tag_color, title, items, n, total, note=None):
         text(d, (M + 44, yy + 10), body, 40, INK, width=inner, bold=False)
         y += hgt + 28
     bottom = H - 150 - (90 if note else 0)
-    if bottom - y > 360:  # mucho espacio libre: rellena con el personaje
-        name, top = FILL[(n + len(title)) % len(FILL)]
+    if bottom - y > min_fill:  # mucho espacio libre: rellena con el personaje
+        name, top = fill or FILL[(n + len(title)) % len(FILL)]
         scene(im, name, (M, y + 10, W - M, bottom), top=top); d = ImageDraw.Draw(im)
     if note:
         text(d, (M, H - 250), note, 28, MUTED, bold=False)
