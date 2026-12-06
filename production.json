@@ -228,6 +228,33 @@
           "at": "2026-12-05T17:00:21+0000"
         }
       }
+    },
+    {
+      "topic_id": "c-cuotas",
+      "title": "Carrusel: cuotas",
+      "format": "carrusel",
+      "status": "published",
+      "approved": true,
+      "video_file": null,
+      "slides": [
+        "carruseles/out/cuotas_1.png",
+        "carruseles/out/cuotas_2.png",
+        "carruseles/out/cuotas_3.png",
+        "carruseles/out/cuotas_4.png",
+        "carruseles/out/cuotas_5.png",
+        "carruseles/out/cuotas_6.png",
+        "carruseles/out/cuotas_7.png",
+        "carruseles/out/cuotas_8.png"
+      ],
+      "caption": "$500 en 12 cuotas no siempre cuestan $500 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18122740673326699",
+          "permalink": "https://www.instagram.com/p/DgnW7qoiRMk/",
+          "at": "2026-12-06T17:10:09+0000"
+        }
+      }
     }
   ]
 }

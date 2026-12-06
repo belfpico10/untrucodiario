@@ -4,7 +4,7 @@
     {
       "slug": "cuotas",
       "approved": true,
-      "status": "listo",
+      "status": "publicado",
       "caption": "$500 en 12 cuotas no siempre cuestan $500 👇\nAntes de aceptar cuotas, pregunta la tasa y el total a pagar.\n✅ Contado: $500\n✅ Sin interés: $500\n⚠️ Al 2% mensual: $567 (ejemplo ilustrativo)\n💬 ¿Compras más en cuotas o al contado? Responde: CUOTAS o CONTADO.\n📌 Guárdalo para tu próxima compra.\n\n#finanzaspersonales #cuotas #tarjetadecredito #ahorro #educacionfinanciera",
       "slides": [
         "carruseles/out/cuotas_1.png",
@@ -16,7 +16,20 @@
         "carruseles/out/cuotas_7.png",
         "carruseles/out/cuotas_8.png"
       ],
-      "slot": "mediodia"
+      "slot": "mediodia",
+      "media_id": "18122740673326699",
+      "permalink": "https://www.instagram.com/p/DgnW7qoiRMk/",
+      "at": "2026-12-06T17:10:09+0000",
+      "drive_ids": [
+        "1L0VqVV91TD8zui7hGO9UgNiHl_7tqTMz",
+        "1mZ6oTpFNVZ_HBFlVMZYWNw734GaBTXRM",
+        "18Y1Kw0mjTVg_NMPwjos9FjO1ePYFj0yI",
+        "1T9Hc_37lTq7kcBuLD_QGDJnoDYb9ys5H",
+        "1geKxo2XQOR4AwQ1HXUMiy1-_QZWfbtx5",
+        "171oXZXz2dngCO7Y3a5IazrrE6EXAaCoB",
+        "1ExUbFpJto32bHbsQRr6gNefWa6wvU34C",
+        "1Nsi9wzPtYK6uVnISWU7PMqYKUnBGW5Wc"
+      ]
     },
     {
       "slug": "serie_dia1",
