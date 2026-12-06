@@ -119,18 +119,27 @@ def cta(title, n, total):
     footer(d, n, total); return im
 
 
+FILL = [("s_promise", 0.22), ("s_hook", 0.18), ("s_wait", 0.27), ("s_umbrella", 0.17), ("s_cta", 0.19)]
+
+
 def bullets(tag, tag_color, title, items, n, total, note=None):
-    """items: lista de (encabezado, texto)."""
+    """items: lista de (encabezado, texto). Las tarjetas se ajustan al contenido."""
     im, d = canvas()
     pill(d, M, 90, tag, 30, WHITE, tag_color)
-    y = text(d, (M, 170), title, 60) + 30
-    hgt = (H - 200 - y - (90 if note else 0)) // len(items) - 24
-    for i, (head, body) in enumerate(items):
-        top = y + i * (hgt + 24)
-        card(d, (M, top, W - M, top + hgt), shadow_im=im); d = ImageDraw.Draw(im)
-        d.rectangle((M, top + 24, M + 12, top + hgt - 24), fill=tag_color)
-        yy = text(d, (M + 44, top + 34), head, 46, tag_color, width=W - 2 * M - 80)
-        text(d, (M + 44, yy + 10), body, 40, INK, width=W - 2 * M - 80, bold=False)
+    y = text(d, (M, 170), title, 60) + 40
+    inner = W - 2 * M - 80
+    for head, body in items:
+        nh = len(wrap(d, head, f(46), inner)); nb = len(wrap(d, body, f(40, False), inner))
+        hgt = 34 + int(nh * 46 * 1.18) + 10 + int(nb * 40 * 1.18) + 40
+        card(d, (M, y, W - M, y + hgt), shadow_im=im); d = ImageDraw.Draw(im)
+        d.rectangle((M, y + 24, M + 12, y + hgt - 24), fill=tag_color)
+        yy = text(d, (M + 44, y + 34), head, 46, tag_color, width=inner)
+        text(d, (M + 44, yy + 10), body, 40, INK, width=inner, bold=False)
+        y += hgt + 28
+    bottom = H - 150 - (90 if note else 0)
+    if bottom - y > 360:  # mucho espacio libre: rellena con el personaje
+        name, top = FILL[(n + len(title)) % len(FILL)]
+        scene(im, name, (M, y + 10, W - M, bottom), top=top); d = ImageDraw.Draw(im)
     if note:
         text(d, (M, H - 250), note, 28, MUTED, bold=False)
     footer(d, n, total); return im
@@ -146,3 +155,41 @@ def save(slides, name):
         prev.paste(s.resize((270, 338)), ((i % 4) * 270, (i // 4) * 338))
     prev.save(out / f"{name}_preview.png")
     return out / f"{name}_preview.png"
+
+
+def cover_big(tag, color, big, title, sub, total, big_size=200):
+    """Portada sin personaje: cifra o palabra grande + título."""
+    im, d = canvas()
+    pill(d, M, 90, tag, 30, WHITE, color)
+    card(d, (M, 200, W - M, 640), fill=WHITE, shadow_im=im); d = ImageDraw.Draw(im)
+    fo = f(big_size)
+    while d.textlength(big, font=fo) > W - 2 * M - 80:
+        big_size -= 10; fo = f(big_size)
+    d.text((W // 2, 420), big, font=fo, fill=color, anchor="mm")
+    y = text(d, (M, 700), title, 66)
+    text(d, (M, y + 10), sub, 44, color)
+    pill(d, W - M - 300, H - 230, "DESLIZA  →", 34, WHITE, INK)
+    footer(d, 0, total); return im
+
+
+def table(tag, color, title, head, rows, n, total, note=None, highlight=None, widths=None):
+    """Tabla simple: head = (col1, col2, ...); rows = listas de strings."""
+    im, d = canvas()
+    pill(d, M, 90, tag, 30, WHITE, color)
+    y = text(d, (M, 170), title, 56) + 30
+    rh = 100
+    card(d, (M, y, W - M, y + 90 + rh * len(rows)), shadow_im=im); d = ImageDraw.Draw(im)
+    tw = W - 2 * M - 80
+    widths = widths or [1 / len(head)] * len(head)
+    xs = [M + 40 + int(tw * sum(widths[:j])) for j in range(len(head))]
+    for j, h in enumerate(head):
+        d.text((xs[j], y + 30), h, font=f(30), fill=MUTED)
+    for i, r in enumerate(rows):
+        yy = y + 90 + i * rh
+        d.line((M + 30, yy, W - M - 30, yy), fill=(232, 234, 240), width=3)
+        for j, c in enumerate(r):
+            col = color if (highlight is not None and i == highlight) else INK
+            d.text((xs[j], yy + 28), c, font=f(34), fill=col)
+    if note:
+        text(d, (M, y + 130 + rh * len(rows)), note, 40, INK)
+    footer(d, n, total); return im

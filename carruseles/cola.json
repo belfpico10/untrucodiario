@@ -1,0 +1,165 @@
+{
+  "nota": "Cola de carruseles para Instagram. Solo se publican los que tengan approved=true.",
+  "items": [
+    {
+      "slug": "cuotas",
+      "approved": false,
+      "status": "listo",
+      "caption": "$500 en 12 cuotas no siempre cuestan $500 👇\nAntes de aceptar cuotas, pregunta la tasa y el total a pagar.\n✅ Contado: $500\n✅ Sin interés: $500\n⚠️ Al 2% mensual: $567 (ejemplo ilustrativo)\n💬 ¿Compras más en cuotas o al contado? Responde: CUOTAS o CONTADO.\n📌 Guárdalo para tu próxima compra.\n\n#finanzaspersonales #cuotas #tarjetadecredito #ahorro #educacionfinanciera",
+      "slides": [
+        "carruseles/out/cuotas_1.png",
+        "carruseles/out/cuotas_2.png",
+        "carruseles/out/cuotas_3.png",
+        "carruseles/out/cuotas_4.png",
+        "carruseles/out/cuotas_5.png",
+        "carruseles/out/cuotas_6.png",
+        "carruseles/out/cuotas_7.png",
+        "carruseles/out/cuotas_8.png"
+      ]
+    },
+    {
+      "slug": "suscripciones",
+      "approved": false,
+      "status": "listo",
+      "caption": "Estás pagando por algo que no usas 👇\nRevisa estos 5 cobros hoy en tu estado de cuenta:\n1️⃣ Streaming\n2️⃣ Apps y juegos\n3️⃣ Gimnasio o clases\n4️⃣ Almacenamiento en la nube\n5️⃣ Seguros y servicios duplicados\n💬 ¿Cuántas suscripciones tienes? Responde con un número.\n📌 Guárdalo y revisa tu cuenta hoy.\n\n#ahorro #finanzaspersonales #suscripciones #gastoshormiga #dinero",
+      "slides": [
+        "carruseles/out/suscripciones_1.png",
+        "carruseles/out/suscripciones_2.png",
+        "carruseles/out/suscripciones_3.png",
+        "carruseles/out/suscripciones_4.png",
+        "carruseles/out/suscripciones_5.png",
+        "carruseles/out/suscripciones_6.png",
+        "carruseles/out/suscripciones_7.png",
+        "carruseles/out/suscripciones_8.png"
+      ]
+    },
+    {
+      "slug": "dos_min",
+      "approved": false,
+      "status": "listo",
+      "caption": "Si toma menos de 2 minutos, no lo anotes: hazlo 👇\nLa regla de los 2 minutos de David Allen (Getting Things Done).\n✅ Correos cortos, archivar, agendar, pagar una factura.\n⚠️ No la uses para interrumpir tu foco.\n💬 ¿Cuántos pendientes de 2 minutos tienes hoy? Responde con un número.\n📌 Guárdalo y pruébalo mañana.\n\n#productividad #gestiondeltiempo #habitos #trabajo #organizacion",
+      "slides": [
+        "carruseles/out/dos_min_1.png",
+        "carruseles/out/dos_min_2.png",
+        "carruseles/out/dos_min_3.png",
+        "carruseles/out/dos_min_4.png",
+        "carruseles/out/dos_min_5.png",
+        "carruseles/out/dos_min_6.png",
+        "carruseles/out/dos_min_7.png",
+        "carruseles/out/dos_min_8.png"
+      ]
+    },
+    {
+      "slug": "unidad",
+      "approved": false,
+      "status": "listo",
+      "caption": "El paquete grande no siempre es más barato 👇\nCompara el precio por unidad: precio ÷ cantidad.\nEn el ejemplo, el de 1 kg sale más caro por cada 100 g.\n💬 ¿Revisas el precio por unidad? Responde: SÍ o NUNCA.\n📌 Guárdalo para tu próxima compra.\n\n#ahorro #finanzaspersonales #supermercado #consejos #dinero",
+      "slides": [
+        "carruseles/out/unidad_1.png",
+        "carruseles/out/unidad_2.png",
+        "carruseles/out/unidad_3.png",
+        "carruseles/out/unidad_4.png",
+        "carruseles/out/unidad_5.png",
+        "carruseles/out/unidad_6.png",
+        "carruseles/out/unidad_7.png",
+        "carruseles/out/unidad_8.png"
+      ]
+    },
+    {
+      "slug": "pagate",
+      "approved": false,
+      "status": "listo",
+      "caption": "Si ahorras lo que te sobra, nunca vas a ahorrar 👇\nPágate primero: separa tu ahorro el día de cobro y vive con el resto.\n1️⃣ Monto fijo\n2️⃣ Automático\n3️⃣ En otra cuenta\n💬 ¿Ya ahorras automático? Responde: SÍ o AÚN NO.\n📌 Guárdalo y prográmalo este mes.\n\n#ahorro #finanzaspersonales #habitos #educacionfinanciera #dinero",
+      "slides": [
+        "carruseles/out/pagate_1.png",
+        "carruseles/out/pagate_2.png",
+        "carruseles/out/pagate_3.png",
+        "carruseles/out/pagate_4.png",
+        "carruseles/out/pagate_5.png",
+        "carruseles/out/pagate_6.png",
+        "carruseles/out/pagate_7.png",
+        "carruseles/out/pagate_8.png"
+      ]
+    },
+    {
+      "slug": "pomodoro",
+      "approved": false,
+      "status": "listo",
+      "caption": "25 minutos de foco: la técnica Pomodoro 👇\nCreada por Francesco Cirillo a fines de los 80.\n1️⃣ Una tarea\n2️⃣ 25 minutos sin interrupciones\n3️⃣ Pausa corta\n4️⃣ Repite\n💬 ¿Cuántos pomodoros aguantas seguidos? Responde con un número.\n📌 Guárdalo y haz tu primer pomodoro hoy.\n\n#productividad #pomodoro #gestiondeltiempo #enfoque #habitos",
+      "slides": [
+        "carruseles/out/pomodoro_1.png",
+        "carruseles/out/pomodoro_2.png",
+        "carruseles/out/pomodoro_3.png",
+        "carruseles/out/pomodoro_4.png",
+        "carruseles/out/pomodoro_5.png",
+        "carruseles/out/pomodoro_6.png",
+        "carruseles/out/pomodoro_7.png",
+        "carruseles/out/pomodoro_8.png"
+      ]
+    },
+    {
+      "slug": "sobres",
+      "approved": false,
+      "status": "listo",
+      "caption": "Tu sueldo en 5 sobres: así no se te va 👇\nVivienda · Comida · Transporte · Gustos · Ahorro\nCuando un sobre se vacía, ese gasto se acaba hasta el próximo mes.\n💬 ¿Qué sobre se te vacía primero? Responde con una palabra.\n📌 Guárdalo y arma tus sobres este mes.\n\n#presupuesto #ahorro #finanzaspersonales #metododelossobres #dinero",
+      "slides": [
+        "carruseles/out/sobres_1.png",
+        "carruseles/out/sobres_2.png",
+        "carruseles/out/sobres_3.png",
+        "carruseles/out/sobres_4.png",
+        "carruseles/out/sobres_5.png",
+        "carruseles/out/sobres_6.png",
+        "carruseles/out/sobres_7.png",
+        "carruseles/out/sobres_8.png"
+      ]
+    },
+    {
+      "slug": "decir_no",
+      "approved": false,
+      "status": "listo",
+      "caption": "3 frases para decir que no sin quedar mal 👇\n1️⃣ \"Hoy no puedo, ¿te sirve el jueves?\"\n2️⃣ \"Puedo hacerlo. ¿Qué dejo de lado para entregarlo?\"\n3️⃣ \"No es mi fuerte, pero te recomiendo a…\"\n💬 ¿Cuál vas a usar? Responde 1, 2 o 3.\n📌 Guárdalo para la próxima vez.\n\n#productividad #trabajo #comunicacion #limites #habitos",
+      "slides": [
+        "carruseles/out/decir_no_1.png",
+        "carruseles/out/decir_no_2.png",
+        "carruseles/out/decir_no_3.png",
+        "carruseles/out/decir_no_4.png",
+        "carruseles/out/decir_no_5.png",
+        "carruseles/out/decir_no_6.png",
+        "carruseles/out/decir_no_7.png",
+        "carruseles/out/decir_no_8.png"
+      ]
+    },
+    {
+      "slug": "aumento",
+      "approved": false,
+      "status": "listo",
+      "caption": "No pidas un aumento sin estos 3 datos 👇\n1️⃣ Tus resultados en números\n2️⃣ Cuánto paga el mercado por tu puesto\n3️⃣ Tus nuevas responsabilidades\n💬 ¿Alguna vez pediste un aumento? Responde: SÍ o NUNCA.\n📌 Guárdalo para tu próxima conversación.\n\n#trabajo #carrera #negociacion #finanzaspersonales #productividad",
+      "slides": [
+        "carruseles/out/aumento_1.png",
+        "carruseles/out/aumento_2.png",
+        "carruseles/out/aumento_3.png",
+        "carruseles/out/aumento_4.png",
+        "carruseles/out/aumento_5.png",
+        "carruseles/out/aumento_6.png",
+        "carruseles/out/aumento_7.png",
+        "carruseles/out/aumento_8.png"
+      ]
+    },
+    {
+      "slug": "noche",
+      "approved": false,
+      "status": "listo",
+      "caption": "5 minutos en la noche para un mañana sin caos 👇\n1️⃣ Elige tus 3 prioridades\n2️⃣ Revisa tu agenda\n3️⃣ Deja todo listo\n4️⃣ Anota lo que quedó en tu cabeza\n💬 ¿Planificas tu día la noche anterior? Responde: SÍ o NO.\n📌 Guárdalo y pruébalo esta noche.\n\n#productividad #organizacion #habitos #rutina #trabajo",
+      "slides": [
+        "carruseles/out/noche_1.png",
+        "carruseles/out/noche_2.png",
+        "carruseles/out/noche_3.png",
+        "carruseles/out/noche_4.png",
+        "carruseles/out/noche_5.png",
+        "carruseles/out/noche_6.png",
+        "carruseles/out/noche_7.png",
+        "carruseles/out/noche_8.png"
+      ]
+    }
+  ]
+}
