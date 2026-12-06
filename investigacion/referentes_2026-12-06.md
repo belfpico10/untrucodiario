@@ -14,3 +14,13 @@ Fuente: índice de publicaciones de TikTok (Oriane, vía Firecrawl), búsquedas 
 | @digittmx (537k) | 567k | 0,24 % | 385 | "Top 5 tarjetas digitales del 2026" — ranking |
 | @digittmx (539k) | 532k | 0,05 % | 374 | "Acompáñame a organizar mi primera quincena" — en primera persona |
 | @capital_inteligente (8,4 M) | 1,4 M | 0,05 % | 127 | "El que trabaja todo el día no tiene tiempo para hacer dinero" — frase contraintuitiva |
+
+## @finanzasconandi (Instagram, 8.799 seguidores, cuenta nueva) — revisado 2026-12-06
+| Fecha | Vistas | Me gusta | Coment. | Gancho |
+|---|---|---|---|---|
+| 02/12 | 1.314.223 | 65.726 | 256 | "Ellos usan la tarjeta gratis y a ti te cobran 😤" (fecha de corte vs. fecha de pago) |
+| 04/12 | 566.613 | 35.153 | 50 | "La frase que tu banco no quiere que digas 🤫" (adelantar cuotas) |
+| 02/12 | 207.956 | 8.770 | 14 | "El error que te deja hundido en deudas 🕳️" |
+| 05/12 | 85.629 | 3.018 | 9 | "Nunca le digas al banco «quiero adelantar cuotas»" |
+| 26-30/11 | 1.800–16.500 | 58–788 | 0–1 | Curiosidades: Buffett, Powerball, inflación, encaje bancario, billete robado |
+Patrón: lo viral pone al banco o a "ellos" como antagonista y da una acción concreta (una frase que decir, una fecha que mirar). Las curiosidades sin acción no despegan. CTA de compartir dirigido: "Envíaselo a ese amigo que paga intereses todos los meses".
