@@ -255,6 +255,23 @@
           "at": "2026-12-06T17:10:09+0000"
         }
       }
+    },
+    {
+      "topic_id": "r-dos_min",
+      "title": "Reel: regla de los 2 minutos",
+      "format": "reel-carrusel",
+      "status": "published",
+      "approved": true,
+      "video_file": "carruseles/reels/dos_min.mp4",
+      "caption": "Si toma menos de 2 minutos, no lo anotes: hazlo 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18101835233444133",
+          "permalink": "https://www.instagram.com/reel/Dgn_UahhRVe/",
+          "at": "2026-12-06T23:03:30+0000"
+        }
+      }
     }
   ]
 }

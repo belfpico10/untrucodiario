@@ -153,7 +153,7 @@
     {
       "slug": "dos_min",
       "approved": true,
-      "status": "listo",
+      "status": "publicado",
       "caption": "Si toma menos de 2 minutos, no lo anotes: hazlo 👇\nLa regla de los 2 minutos de David Allen (Getting Things Done).\n✅ Correos cortos, archivar, agendar, pagar una factura.\n⚠️ No la uses para interrumpir tu foco.\n💬 ¿Cuántos pendientes de 2 minutos tienes hoy? Responde con un número.\n📌 Guárdalo y pruébalo mañana.\n\n#productividad #gestiondeltiempo #habitos #trabajo #organizacion",
       "slides": [
         "carruseles/out/dos_min_1.png",
@@ -165,7 +165,11 @@
         "carruseles/out/dos_min_7.png",
         "carruseles/out/dos_min_8.png"
       ],
-      "slot": "noche"
+      "slot": "noche",
+      "formato": "reel",
+      "media_id": "18101835233444133",
+      "permalink": "https://www.instagram.com/reel/Dgn_UahhRVe/",
+      "at": "2026-12-06T23:03:30+0000"
     },
     {
       "slug": "unidad",
@@ -255,7 +259,7 @@
     {
       "slug": "parkinson",
       "slot": "noche",
-      "approved": false,
+      "approved": true,
       "status": "listo",
       "caption": "La ley que explica por qué nunca terminas a tiempo 👇\n\"El trabajo se expande hasta llenar el tiempo disponible\" (C. Northcote Parkinson, The Economist, 1955).\n✅ Plazos más cortos\n✅ Bloques con hora de fin\n✅ Temporizador\n💬 ¿Te pasa? Responde: SIEMPRE o A VECES.\n📌 Guárdalo y ponle hora de fin a tu próxima tarea.\n\n#productividad #gestiondeltiempo #leydeparkinson #trabajo #habitos",
       "slides": [
