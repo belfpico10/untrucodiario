@@ -1,0 +1,76 @@
+"""Publica en Instagram un carrusel de la cola usando imágenes ya subidas a Google Drive (públicas).
+Uso:
+  python carruseles/publicar_ig.py next            -> imprime el siguiente slug aprobado y pendiente (o NADA)
+  python carruseles/publicar_ig.py jpg <slug>      -> genera carruseles/out/jpg/<slug>_N.jpg e imprime sha256:...:ruta (para el conector de Drive)
+  python carruseles/publicar_ig.py publish <slug> <id1,id2,...>  -> crea el carrusel con los IDs de Drive y lo publica
+"""
+import hashlib, json, sys, time
+from datetime import datetime, timezone
+from pathlib import Path
+import requests
+from PIL import Image
+
+BASE = Path(__file__).resolve().parent.parent
+COLA = BASE / "carruseles" / "cola.json"
+G = "https://graph.facebook.com/v21.0"
+
+
+def cola():
+    return json.loads(COLA.read_text())
+
+
+def save(c):
+    COLA.write_text(json.dumps(c, ensure_ascii=False, indent=2))
+
+
+def item(c, slug):
+    return next(i for i in c["items"] if i["slug"] == slug)
+
+
+def main():
+    cmd = sys.argv[1]
+    c = cola()
+    if cmd == "next":
+        nxt = next((i["slug"] for i in c["items"] if i.get("approved") and i["status"] != "publicado"), None)
+        print(nxt or "NADA"); return
+    slug = sys.argv[2]; it = item(c, slug)
+    if cmd == "jpg":
+        out = BASE / "carruseles" / "out" / "jpg"; out.mkdir(parents=True, exist_ok=True)
+        for k, s in enumerate(it["slides"], 1):
+            p = out / f"{slug}_{k}.jpg"
+            Image.open(BASE / s).convert("RGB").save(p, quality=92)
+            print(f"{k} sha256:{hashlib.sha256(p.read_bytes()).hexdigest()}:{p}")
+        return
+    if cmd == "publish":
+        assert it.get("approved"), "no aprobado"
+        ids = sys.argv[3].split(",")
+        t = json.loads((BASE / ".tokens.json").read_text())["instagram"]; A = {"access_token": t["access_token"]}
+        kids = []
+        for fid in ids:
+            r = requests.post(f"{G}/{t['user_id']}/media", params=A, timeout=60, json={
+                "image_url": f"https://drive.usercontent.google.com/download?id={fid}&export=download", "is_carousel_item": True}).json()
+            if "id" not in r: sys.exit(f"ítem {fid}: {r}")
+            kids.append(r["id"])
+        cid = requests.post(f"{G}/{t['user_id']}/media", params=A, timeout=60, json={
+            "media_type": "CAROUSEL", "children": ",".join(kids), "caption": it["caption"]}).json()
+        if "id" not in cid: sys.exit(f"carrusel: {cid}")
+        for _ in range(18):
+            st = requests.get(f"{G}/{cid['id']}", params={**A, "fields": "status_code"}, timeout=30).json().get("status_code")
+            if st in ("FINISHED", "ERROR"): break
+            time.sleep(10)
+        if st != "FINISHED": sys.exit(f"estado {st}")
+        pub = requests.post(f"{G}/{t['user_id']}/media_publish", params=A, timeout=60, json={"creation_id": cid["id"]}).json()
+        if "id" not in pub: sys.exit(f"publicar: {pub}")
+        m = requests.get(f"{G}/{pub['id']}", params={**A, "fields": "permalink,timestamp"}, timeout=30).json()
+        it.update(status="publicado", media_id=pub["id"], permalink=m.get("permalink"), at=m.get("timestamp"), drive_ids=ids)
+        save(c)
+        prod = json.loads((BASE / "production.json").read_text())
+        prod["videos"].append({"topic_id": f"c-{slug}", "title": f"Carrusel: {slug}", "format": "carrusel", "status": "published",
+                               "approved": True, "video_file": None, "slides": it["slides"], "caption": it["caption"].split("\n")[0],
+                               "publish": {"instagram": {"status": "PUBLISHED", "media_id": pub["id"], "permalink": m.get("permalink"), "at": m.get("timestamp")}}})
+        (BASE / "production.json").write_text(json.dumps(prod, ensure_ascii=False, indent=2))
+        print("PUBLICADO", m.get("permalink"))
+
+
+if __name__ == "__main__":
+    main()
