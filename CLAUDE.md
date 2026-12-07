@@ -18,6 +18,9 @@ Nada se publica sin aprobación explícita del dueño.
 | Publisher | `publisher_agent.py` (Instagram listo; TikTok pendiente de credenciales) |
 | Cola de videos | `production.json` (`status: edited` + `video_file` = listo; `publish.instagram.status: PUBLISHED`) |
 
+## Antes de generar
+Validar cada guion/carrusel contra `GUIA_GANCHOS.md` (checklist de 10 puntos). Máximo 60 videos con voz al mes.
+
 ## Reglas de estilo (detalle en `ESTILO.md`)
 - Fondo claro, personaje caricatura basado en la foto del dueño; tarjeta blanca arriba con textos animados; subtítulos con palabra activa.
 - Poses sobrias y profesionales; evitar dedo índice junto a la cara, guiños, cabeza inclinada.

@@ -1,0 +1,15 @@
+# Guía de ganchos y estructura (obligatoria antes de generar cualquier video o carrusel)
+
+Fuentes: datos propios (Analista) + referentes (investigacion/referentes_2026-12-06.md, @finanzasconandi).
+
+## Checklist de validación (todas deben cumplirse)
+1. **Gancho con antagonista o error común** en la primera frase (voz y tarjeta): el banco, la tienda, la app, "nadie te dice", "lo estás haciendo mal". Nunca una pregunta neutra ("¿Tienes deudas…?").
+2. **Cifra o dato concreto** en los primeros 3 segundos cuando el tema lo permita (verificado o marcado como ejemplo).
+3. **Una acción concreta y aplicable hoy** (una frase que decir, una fecha que mirar, un paso). Nada de curiosidades sin acción.
+4. **Formato Reel/video** en Instagram (los carruseles rinden menos ahí); carrusel solo para series/guías de guardar.
+5. **Texto de la publicación**: gancho + 2-3 líneas + "📲 Envíaselo a ese amigo que…" (persona concreta) + pregunta de una palabra/número.
+6. **Datos verificados** con fuente o marcados "ejemplo ilustrativo"; nada de promesas de rendimiento.
+7. **Sin repetir**: revisar production.json y carruseles/cola.json; mismo tema solo si cambia el ángulo y el formato.
+8. **Cierre**: "Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero." (sin mencionar IA).
+9. Duración 40-55 s; voz Google Chirp 3 HD Orus; escenas del banco (cabeza recta, poses sobrias).
+10. Límite: máximo 60 videos con voz al mes (transcripción gratis: 60 min/mes).
