@@ -1,5 +1,5 @@
 {
- "script": "Nunca terminas a tiempo, y no es tu culpa: es una ley de mil novecientos cincuenta y cinco. Cyril Northcote Parkinson la escribió en The Economist: el trabajo se expande hasta llenar el tiempo disponible. Si te das tres días para un informe, tardas tres días. Si te das una tarde, lo terminas en una tarde. ¿Cómo usarla a tu favor? Ponle hora de fin a cada tarea. Bloquea tiempo en tu calendario con inicio y final. Y usa un temporizador: veinticinco minutos de foco, sin celular. Plazos cortos, pero realistas: la idea es enfocarte, no estresarte. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Nunca terminas a tiempo, y no es tu culpa: es una ley de mil novecientos cincuenta y cinco. Cyril Northcote Parkinson la escribió en The Economist: el trabajo se expande hasta llenar el tiempo disponible. Si te das tres días para un informe, tardas tres días. Si te das una tarde, lo terminas en una tarde. ¿Cómo usarla a tu favor? Ponle hora de fin a cada tarea. Bloquea tiempo en tu calendario con inicio y final. Y usa un temporizador: veinticinco minutos de foco, sin celular. Plazos cortos, pero realistas: la idea es enfocarte, no estresarte. Envíaselo a ese amigo que siempre entrega todo a última hora. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
  "scenes": [
   {
    "name": "hook",
@@ -182,6 +182,44 @@
      "color": "GREEN",
      "at": [
       "realistas:"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "y": 190,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "y": 290,
+     "size": 60,
+     "at": [
+      "amigo"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "QUE ENTREGA TODO A ÚLTIMA HORA",
+     "y": 380,
+     "size": 48,
+     "color": "BLUE",
+     "at": [
+      "siempre"
      ]
     }
    ]

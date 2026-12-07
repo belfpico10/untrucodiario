@@ -1,5 +1,5 @@
 {
- "script": "Tu jefe no sabe que estás lleno, y por eso te sigue pasando tareas. Aquí tienes tres frases para decir que no sin quedar mal. Uno: hoy no puedo, ¿te sirve el jueves? Dices que no ahora, pero ofreces otra opción. Dos: puedo hacerlo, ¿qué dejo de lado para entregarlo? Así haces visible la prioridad sin negarte. Tres: no es mi fuerte, pero te recomiendo a alguien que sí sabe. Agradece primero y no te justifiques de más. Cada sí que das es un no a otra cosa. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Tu jefe no sabe que estás lleno, y por eso te sigue pasando tareas. Aquí tienes tres frases para decir que no sin quedar mal. Uno: hoy no puedo, ¿te sirve el jueves? Dices que no ahora, pero ofreces otra opción. Dos: puedo hacerlo, ¿qué dejo de lado para entregarlo? Así haces visible la prioridad sin negarte. Tres: no es mi fuerte, pero te recomiendo a alguien que sí sabe. Agradece primero y no te justifiques de más. Cada sí que das es un no a otra cosa. Envíaselo a ese compañero que le dice sí a todo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
  "scenes": [
   {
    "name": "hook",
@@ -188,6 +188,44 @@
      "size": 44,
      "at": [
       "Cada"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "y": 190,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "A ESE COMPAÑERO",
+     "y": 290,
+     "size": 60,
+     "at": [
+      "compañero"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "QUE LE DICE SÍ A TODO",
+     "y": 380,
+     "size": 48,
+     "color": "BLUE",
+     "at": [
+      "le"
      ]
     }
    ]

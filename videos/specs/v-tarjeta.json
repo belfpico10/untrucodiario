@@ -1,5 +1,5 @@
 {
- "script": "Tu banco gana cada vez que pagas solo el mínimo de tu tarjeta. Mira estas dos fechas. La fecha de corte: ahí se cierra tu mes y te llega el estado de cuenta. La fecha de pago: el último día para pagar. Si pagas el total del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras. Si pagas solo el mínimo, te cobran intereses sobre todo lo demás, y la deuda puede durar años. Hoy mismo: busca tus dos fechas en la app del banco y programa el pago del total. Y revisa las condiciones de tu tarjeta, porque cambian según el banco. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Tu banco gana cada vez que pagas solo el mínimo de tu tarjeta. Mira estas dos fechas. La fecha de corte: ahí se cierra tu mes y te llega el estado de cuenta. La fecha de pago: el último día para pagar. Si pagas el total del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras. Si pagas solo el mínimo, te cobran intereses sobre todo lo demás, y la deuda puede durar años. Hoy mismo: busca tus dos fechas en la app del banco y programa el pago del total. Y revisa las condiciones de tu tarjeta, porque cambian según el banco. Envíaselo a ese amigo que siempre paga solo el mínimo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
  "scenes": [
   {
    "name": "hook",
@@ -181,6 +181,44 @@
      "y": 310,
      "size": 40,
      "at": "+0.6"
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "y": 190,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "y": 290,
+     "size": 60,
+     "at": [
+      "amigo"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "QUE PAGA SOLO EL MÍNIMO",
+     "y": 380,
+     "size": 48,
+     "color": "BLUE",
+     "at": [
+      "siempre"
+     ]
     }
    ]
   },

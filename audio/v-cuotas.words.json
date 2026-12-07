@@ -483,24 +483,24 @@
   {
    "text": "Mejor",
    "start": 32.3,
-   "end": 33.6,
+   "end": 33.5,
    "type": "word"
   },
   {
    "text": "ahorra",
-   "start": 33.6,
-   "end": 33.9,
-   "type": "word"
-  },
-  {
-   "text": "la",
-   "start": 33.9,
+   "start": 33.5,
    "end": 34.0,
    "type": "word"
   },
   {
-   "text": "cuota",
+   "text": "la",
    "start": 34.0,
+   "end": 34.1,
+   "type": "word"
+  },
+  {
+   "text": "cuota",
+   "start": 34.1,
    "end": 34.3,
    "type": "word"
   },
@@ -513,163 +513,217 @@
   {
    "text": "mes",
    "start": 34.5,
-   "end": 34.8,
+   "end": 34.7,
    "type": "word"
   },
   {
    "text": "y",
-   "start": 34.8,
-   "end": 34.9,
+   "start": 34.7,
+   "end": 35.0,
    "type": "word"
   },
   {
    "text": "compra",
-   "start": 34.9,
-   "end": 35.2,
-   "type": "word"
-  },
-  {
-   "text": "al",
-   "start": 35.2,
+   "start": 35.0,
    "end": 35.5,
    "type": "word"
   },
   {
-   "text": "contado:",
+   "text": "al",
    "start": 35.5,
-   "end": 35.6,
+   "end": 35.8,
+   "type": "word"
+  },
+  {
+   "text": "contado:",
+   "start": 35.8,
+   "end": 35.9,
    "type": "word"
   },
   {
    "text": "muchas",
-   "start": 35.6,
-   "end": 36.6,
+   "start": 35.9,
+   "end": 37.0,
    "type": "word"
   },
   {
    "text": "tiendas",
-   "start": 36.6,
-   "end": 36.7,
-   "type": "word"
-  },
-  {
-   "text": "tienen",
-   "start": 36.7,
+   "start": 37.0,
    "end": 37.1,
    "type": "word"
   },
   {
-   "text": "descuento",
+   "text": "tienen",
    "start": 37.1,
-   "end": 37.6,
+   "end": 37.4,
+   "type": "word"
+  },
+  {
+   "text": "descuento",
+   "start": 37.4,
+   "end": 38.0,
    "type": "word"
   },
   {
    "text": "por",
-   "start": 37.6,
-   "end": 37.9,
-   "type": "word"
-  },
-  {
-   "text": "pago",
-   "start": 37.9,
+   "start": 38.0,
    "end": 38.2,
    "type": "word"
   },
   {
-   "text": "en",
+   "text": "pago",
    "start": 38.2,
    "end": 38.5,
    "type": "word"
   },
   {
-   "text": "efectivo.",
+   "text": "en",
    "start": 38.5,
-   "end": 38.6,
+   "end": 38.8,
    "type": "word"
   },
   {
-   "text": "Sígueme:",
-   "start": 38.6,
-   "end": 39.6,
+   "text": "efectivo.",
+   "start": 38.8,
+   "end": 39.1,
    "type": "word"
   },
   {
-   "text": "cada",
-   "start": 39.6,
-   "end": 40.3,
+   "text": "Envíaselo",
+   "start": 39.1,
+   "end": 40.4,
    "type": "word"
   },
   {
-   "text": "día",
-   "start": 40.3,
+   "text": "a",
+   "start": 40.4,
    "end": 40.5,
    "type": "word"
   },
   {
-   "text": "te",
+   "text": "ese",
    "start": 40.5,
+   "end": 40.7,
+   "type": "word"
+  },
+  {
+   "text": "amigo",
+   "start": 40.7,
    "end": 40.8,
    "type": "word"
   },
   {
-   "text": "dejo",
+   "text": "que",
    "start": 40.8,
    "end": 41.0,
    "type": "word"
   },
   {
-   "text": "un",
+   "text": "compra",
    "start": 41.0,
-   "end": 41.2,
+   "end": 41.5,
    "type": "word"
   },
   {
-   "text": "truco",
-   "start": 41.2,
-   "end": 41.3,
-   "type": "word"
-  },
-  {
-   "text": "nuevo",
-   "start": 41.3,
-   "end": 41.6,
-   "type": "word"
-  },
-  {
-   "text": "para",
-   "start": 41.6,
+   "text": "todo",
+   "start": 41.5,
    "end": 41.8,
    "type": "word"
   },
   {
-   "text": "tu",
+   "text": "a",
    "start": 41.8,
    "end": 42.1,
    "type": "word"
   },
   {
-   "text": "trabajo",
+   "text": "cuotas.",
    "start": 42.1,
-   "end": 42.2,
+   "end": 42.3,
    "type": "word"
   },
   {
-   "text": "y",
-   "start": 42.2,
-   "end": 42.5,
+   "text": "Sígueme:",
+   "start": 42.3,
+   "end": 43.3,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 43.3,
+   "end": 44.2,
+   "type": "word"
+  },
+  {
+   "text": "día",
+   "start": 44.2,
+   "end": 44.3,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 44.3,
+   "end": 44.7,
+   "type": "word"
+  },
+  {
+   "text": "dejo",
+   "start": 44.7,
+   "end": 44.8,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 44.8,
+   "end": 45.1,
+   "type": "word"
+  },
+  {
+   "text": "truco",
+   "start": 45.1,
+   "end": 45.2,
+   "type": "word"
+  },
+  {
+   "text": "nuevo",
+   "start": 45.2,
+   "end": 45.6,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 45.6,
+   "end": 45.8,
    "type": "word"
   },
   {
    "text": "tu",
-   "start": 42.5,
-   "end": 42.8,
+   "start": 45.8,
+   "end": 46.2,
+   "type": "word"
+  },
+  {
+   "text": "trabajo",
+   "start": 46.2,
+   "end": 46.3,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 46.3,
+   "end": 46.7,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 46.7,
+   "end": 46.9,
    "type": "word"
   },
   {
    "text": "dinero.",
-   "start": 42.8,
-   "end": 42.8,
+   "start": 46.9,
+   "end": 47.0,
    "type": "word"
   }
  ]

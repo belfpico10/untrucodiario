@@ -10,6 +10,12 @@ Fuentes: datos propios (Analista) + referentes (investigacion/referentes_2026-12
 5. **Texto de la publicación**: gancho + 2-3 líneas + "📲 Envíaselo a ese amigo que…" (persona concreta) + pregunta de una palabra/número.
 6. **Datos verificados** con fuente o marcados "ejemplo ilustrativo"; nada de promesas de rendimiento.
 7. **Sin repetir**: revisar production.json y carruseles/cola.json; mismo tema solo si cambia el ángulo y el formato.
-8. **Cierre**: "Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero." (sin mencionar IA).
+8. **Gancho para compartir DENTRO del video** (voz + tarjeta en pantalla, justo antes del cierre): "Envíaselo a ese amigo que…" con una persona concreta. No basta con ponerlo en el texto de la publicación.
+   **Cierre**: "Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero." (sin mencionar IA).
 9. Duración 40-55 s; voz Google Chirp 3 HD Orus; escenas del banco (cabeza recta, poses sobrias).
 10. Límite: máximo 60 videos con voz al mes (transcripción gratis: 60 min/mes).
+
+
+## Revisión visual antes de publicar
+- Ningún texto puede salirse de la tarjeta blanca (`make_video.py` reduce la letra sola; revisar la hoja de contacto).
+- Cada texto debe quedar al menos 1,2 s en pantalla antes del cambio de escena.

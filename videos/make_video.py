@@ -84,8 +84,21 @@ for sc in SPEC["scenes"]:
 DURATION = WORDS[-1]["end"] + 0.9
 
 
-def draw(sc, st):
-    els = [(e, at(e.get("at", "+0"), st)) for e in sc.get("els", [])]
+MAX_W = {"pill": 760, "text": 820, "pop": 800}  # ancho máximo para que nada se salga de la tarjeta (960 px, con rebote)
+
+
+def fit(e):
+    """Reduce el tamaño de letra si el texto no cabe en la tarjeta."""
+    size = e["size"]
+    while K.font(size).getlength(e["txt"]) + (60 if e["k"] == "pill" else 0) > MAX_W[e["k"]] and size > 24:
+        size -= 2
+    return size
+
+
+def draw(sc, st, end=None):
+    """end: inicio de la escena siguiente. Ningún texto aparece a menos de 1,2 s del cambio (si no, no se alcanza a leer)."""
+    lim = (end - 1.2) if end else 1e9
+    els = [(dict(e, size=fit(e)), max(st, min(at(e.get("at", "+0"), st), lim))) for e in sc.get("els", [])]
     def fn(b, L, t):
         panel(b, sc.get("card_y", 470), prog(t, st - 0.15 if st else 0, 0.3))
         for e, ta in els:
@@ -103,7 +116,7 @@ TABLE = []
 for i, (sc, st) in enumerate(SCENES):
     name = f"{args.slug}_{i}"
     K.SCENE_IMG[name] = sc["img"]; K.MOTION[name] = sc.get("motion", "in"); K.YOFF[name] = sc.get("yoff", 0.0 if sc["img"] in ("s_cta", "s_promise") else 0.2)
-    TABLE.append((name, sc["img"], sc.get("motion", "in"), max(0.0, st - 0.15) if i else 0.0, draw(sc, st)))
+    TABLE.append((name, sc["img"], sc.get("motion", "in"), max(0.0, st - 0.15) if i else 0.0, draw(sc, st, SCENES[i + 1][1] if i + 1 < len(SCENES) else None)))
 SCENES = TABLE
 def blocks(max_words=3):
     out, cur = [], []
@@ -160,7 +173,8 @@ def frame(t):
 def main():
     if args.stills:
         from PIL import Image
-        ims = [frame(sc[3] + 1.6).resize((216, 384)) for sc in SCENES]
+        ends = [SCENES[i + 1][3] - 0.25 for i in range(len(SCENES) - 1)] + [DURATION - 0.3]
+        ims = [frame(e).resize((216, 384)) for e in ends]  # final de cada escena: todos los textos visibles
         s = Image.new("RGB", (5 * 216, 2 * 384))
         for i, im in enumerate(ims):
             s.paste(im, ((i % 5) * 216, (i // 5) * 384))

@@ -1,5 +1,5 @@
 {
- "script": "El precio que más importa en el súper está en letra pequeña. Se llama precio por unidad: cuánto pagas por cada cien gramos o por cada litro. Mira este ejemplo: quinientos gramos a tres cincuenta salen setenta centavos por cada cien gramos. El kilo a siete sesenta sale setenta y seis. El paquete grande es más caro. La cuenta es fácil: precio dividido para la cantidad, con la calculadora del celular. Y el grande solo conviene si sale más barato por unidad y lo vas a usar antes de que se dañe. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "El precio que más importa en el súper está en letra pequeña. Se llama precio por unidad: cuánto pagas por cada cien gramos o por cada litro. Mira este ejemplo: quinientos gramos a tres cincuenta salen setenta centavos por cada cien gramos. El kilo a siete sesenta sale setenta y seis. El paquete grande es más caro. La cuenta es fácil: precio dividido para la cantidad, con la calculadora del celular. Y el grande solo conviene si sale más barato por unidad y lo vas a usar antes de que se dañe. Envíaselo a ese amigo que siempre compra el tamaño familiar. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
  "scenes": [
   {
    "name": "hook",
@@ -183,6 +183,44 @@
      "bg": "AMBER",
      "at": [
       "dañe."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "y": 190,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "y": 290,
+     "size": 60,
+     "at": [
+      "amigo"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "QUE COMPRA EL TAMAÑO FAMILIAR",
+     "y": 380,
+     "size": 48,
+     "color": "BLUE",
+     "at": [
+      "siempre"
      ]
     }
    ]

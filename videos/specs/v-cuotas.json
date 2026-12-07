@@ -1,5 +1,5 @@
 {
- "script": "Las cuotas sin intereses no siempre son gratis. Antes de aceptar, pregunta dos cosas: la tasa y el total a pagar. Mira este ejemplo: una compra de quinientos dólares en doce cuotas. Sin interés, pagas quinientos. Con un dos por ciento mensual, terminas pagando unos quinientos sesenta y siete. Sesenta y siete dólares más por lo mismo. Y ojo con las comisiones, los seguros y los cargos por atraso. Si no lo comprarías al contado, probablemente no lo necesitas ahora. Mejor ahorra la cuota cada mes y compra al contado: muchas tiendas tienen descuento por pago en efectivo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Las cuotas sin intereses no siempre son gratis. Antes de aceptar, pregunta dos cosas: la tasa y el total a pagar. Mira este ejemplo: una compra de quinientos dólares en doce cuotas. Sin interés, pagas quinientos. Con un dos por ciento mensual, terminas pagando unos quinientos sesenta y siete. Sesenta y siete dólares más por lo mismo. Y ojo con las comisiones, los seguros y los cargos por atraso. Si no lo comprarías al contado, probablemente no lo necesitas ahora. Mejor ahorra la cuota cada mes y compra al contado: muchas tiendas tienen descuento por pago en efectivo. Envíaselo a ese amigo que compra todo a cuotas. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
  "scenes": [
   {
    "name": "hook",
@@ -181,6 +181,44 @@
      "bg": "GREEN",
      "at": [
       "descuento"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "y": 190,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "y": 290,
+     "size": 60,
+     "at": [
+      "amigo"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "QUE COMPRA TODO A CUOTAS",
+     "y": 380,
+     "size": 48,
+     "color": "BLUE",
+     "at": [
+      "compra"
      ]
     }
    ]

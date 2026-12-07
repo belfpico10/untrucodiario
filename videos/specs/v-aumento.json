@@ -1,5 +1,5 @@
 {
- "script": "Nadie te sube el sueldo por trabajar mucho. Te lo suben cuando llevas datos. Antes de pedir un aumento, prepara tres cosas. Uno: tus resultados en números, por ejemplo, reduje el tiempo de entrega en dos días. Dos: cuánto paga el mercado por tu puesto. Busca en bolsas de empleo y pregunta a colegas del sector. Tres: lo que haces hoy que antes no hacías. Pide una reunión, no lo hagas en un pasillo. Di lo que lograste, el monto que pides y lo que vas a aportar. Y si te dicen que no, pregunta qué falta y acuerda una fecha para volver a hablarlo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Nadie te sube el sueldo por trabajar mucho. Te lo suben cuando llevas datos. Antes de pedir un aumento, prepara tres cosas. Uno: tus resultados en números, por ejemplo, reduje el tiempo de entrega en dos días. Dos: cuánto paga el mercado por tu puesto. Busca en bolsas de empleo y pregunta a colegas del sector. Tres: lo que haces hoy que antes no hacías. Pide una reunión, no lo hagas en un pasillo. Di lo que lograste, el monto que pides y lo que vas a aportar. Y si te dicen que no, pregunta qué falta y acuerda una fecha para volver a hablarlo. Envíaselo a ese amigo que lleva años esperando que se den cuenta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
  "scenes": [
   {
    "name": "hook",
@@ -167,6 +167,44 @@
      "color": "GREEN",
      "at": [
       "falta"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "y": 190,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "y": 290,
+     "size": 60,
+     "at": [
+      "amigo"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "QUE ESPERA QUE “SE DEN CUENTA”",
+     "y": 380,
+     "size": 48,
+     "color": "BLUE",
+     "at": [
+      "lleva"
      ]
     }
    ]

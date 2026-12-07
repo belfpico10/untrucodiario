@@ -1,5 +1,5 @@
 {
- "script": "El banco gana cada mes que no sabes cuál deuda pagar primero. Hay dos métodos, y elegir bien te ahorra dinero. Primero, haz una lista con todas tus deudas: cuánto debes y qué interés te cobran. Paga el mínimo en todas, sin atrasarte. Método bola de nieve: todo tu dinero extra va a la deuda más pequeña. Cuando la terminas, ese pago se suma a la siguiente. Ves avances rápido, y eso te motiva. Método avalancha: el extra va a la deuda con el interés más alto. Tardas más en cerrar la primera, pero pagas menos intereses en total. ¿Cuál elegir? Si necesitas motivación, bola de nieve. Si eres constante, avalancha: es la que más ahorra. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "El banco gana cada mes que no sabes cuál deuda pagar primero. Hay dos métodos, y elegir bien te ahorra dinero. Primero, haz una lista con todas tus deudas: cuánto debes y qué interés te cobran. Paga el mínimo en todas, sin atrasarte. Método bola de nieve: todo tu dinero extra va a la deuda más pequeña. Cuando la terminas, ese pago se suma a la siguiente. Ves avances rápido, y eso te motiva. Método avalancha: el extra va a la deuda con el interés más alto. Tardas más en cerrar la primera, pero pagas menos intereses en total. ¿Cuál elegir? Si necesitas motivación, bola de nieve. Si eres constante, avalancha: es la que más ahorra. Envíaselo a ese amigo que no sabe por cuál deuda empezar. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
  "scenes": [
   {
    "name": "hook",
@@ -264,6 +264,44 @@
      "bg": "GREEN",
      "at": [
       "constante,"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "y": 190,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "y": 290,
+     "size": 60,
+     "at": [
+      "amigo"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "QUE NO SABE CUÁL PAGAR PRIMERO",
+     "y": 380,
+     "size": 48,
+     "color": "BLUE",
+     "at": [
+      "no"
      ]
     }
    ]
