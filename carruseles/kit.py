@@ -157,7 +157,7 @@ def save(slides, name):
     return out / f"{name}_preview.png"
 
 
-def cover_big(tag, color, big, title, sub, total, big_size=200):
+def cover_big(tag, color, big, title, sub, total, big_size=200, swipe=True):
     """Portada sin personaje: cifra o palabra grande + título."""
     im, d = canvas()
     pill(d, M, 90, tag, 30, WHITE, color)
@@ -168,7 +168,8 @@ def cover_big(tag, color, big, title, sub, total, big_size=200):
     d.text((W // 2, 420), big, font=fo, fill=color, anchor="mm")
     y = text(d, (M, 700), title, 66)
     text(d, (M, y + 10), sub, 44, color)
-    pill(d, W - M - 300, H - 230, "DESLIZA  →", 34, WHITE, INK)
+    if swipe:
+        pill(d, W - M - 300, H - 230, "DESLIZA  →", 34, WHITE, INK)
     footer(d, 0, total); return im
 
 
