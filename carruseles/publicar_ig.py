@@ -33,8 +33,12 @@ def main():
     c = cola()
     if cmd == "next":
         slot = sys.argv[2] if len(sys.argv) > 2 else None
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        hoy = datetime.now(ZoneInfo("America/Guayaquil")).strftime("%Y-%m-%d")
+        # "fecha" = día programado: no se publica antes de esa fecha (hora de Ecuador)
         nxt = next((i["slug"] for i in c["items"] if i.get("approved") and i["status"] == "listo"
-                    and (slot is None or i.get("slot") == slot)), None)
+                    and (slot is None or i.get("slot") == slot) and i.get("fecha", hoy) <= hoy), None)
         print(nxt or "NADA"); return
     slug = sys.argv[2]; it = item(c, slug)
     if cmd == "mp4":
@@ -84,7 +88,7 @@ def finish(c, it, slug, cid, ids, t, A):
         prod = json.loads((BASE / "production.json").read_text())
         fmt = it.get("formato", "carrusel")
         prod["videos"].append({"topic_id": f"{'r' if fmt == 'reel' else 'c'}-{slug}", "title": f"{fmt.capitalize()}: {slug}", "format": fmt, "status": "published",
-                               "approved": True, "video_file": None, "slides": it["slides"], "caption": it["caption"].split("\n")[0],
+                               "approved": True, "video_file": it.get("video"), "slides": it.get("slides", []), "caption": it["caption"].split("\n")[0],
                                "publish": {"instagram": {"status": "PUBLISHED", "media_id": pub["id"], "permalink": m.get("permalink"), "at": m.get("timestamp")}}})
         (BASE / "production.json").write_text(json.dumps(prod, ensure_ascii=False, indent=2))
         print("PUBLICADO", m.get("permalink"))

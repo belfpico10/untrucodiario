@@ -317,6 +317,24 @@
         "#ahorro",
         "#dinero"
       ]
+    },
+    {
+      "topic_id": "r-v-serie1",
+      "title": "Reel: v-serie1",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-serie1.mp4",
+      "slides": [],
+      "caption": "Día 1 de 7 · Tu sueldo se va en gastos que ni recuerdas 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18128137783932022",
+          "permalink": "https://www.instagram.com/reel/Dgp9j98MtHG/",
+          "at": "2026-12-07T17:26:56+0000"
+        }
+      }
     }
   ]
 }
