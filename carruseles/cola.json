@@ -206,77 +206,84 @@
    "slot": "noche",
    "formato": "reel",
    "fecha": "2026-12-07",
-   "approved": false,
+   "approved": true,
    "status": "listo",
    "video": "videos/v-aumento.mp4",
    "voz": "Google Chirp3 HD Orus",
-   "caption": "Nadie te sube el sueldo por trabajar mucho 👇\nLleva estos 3 datos: tus resultados en números, cuánto paga el mercado por tu puesto y tus nuevas responsabilidades.\n📲 Envíaselo a ese amigo que lleva años esperando que \"se den cuenta\".\n💬 ¿Alguna vez pediste un aumento? SÍ o NUNCA.\n\n#trabajo #carrera #negociacion #sueldo #finanzaspersonales"
+   "caption": "Nadie te sube el sueldo por trabajar mucho 👇\nLleva estos 3 datos: tus resultados en números, cuánto paga el mercado por tu puesto y tus nuevas responsabilidades.\n📲 Envíaselo a ese amigo que lleva años esperando que \"se den cuenta\".\n💬 ¿Alguna vez pediste un aumento? SÍ o NUNCA.\n\n#trabajo #carrera #negociacion #sueldo #finanzaspersonales",
+   "aprobado_por": "dueño 2026-12-07 (tras revisar textos dentro de la caja y gancho Envíaselo)"
   },
   {
    "slug": "v-decirno",
    "slot": "noche",
    "formato": "reel",
    "fecha": "2026-12-08",
-   "approved": false,
+   "approved": true,
    "status": "listo",
    "video": "videos/v-decirno.mp4",
    "voz": "Google Chirp3 HD Orus",
-   "caption": "Tu jefe no sabe que estás lleno 👇\n3 frases para decir que no sin quedar mal:\n1️⃣ \"Hoy no puedo, ¿te sirve el jueves?\"\n2️⃣ \"Puedo hacerlo. ¿Qué dejo de lado para entregarlo?\"\n3️⃣ \"No es mi fuerte, pero te recomiendo a…\"\n📲 Envíaselo a ese compañero que le dice sí a todo.\n💬 ¿Cuál vas a usar? 1, 2 o 3.\n\n#trabajo #productividad #comunicacion #limites #carrera"
+   "caption": "Tu jefe no sabe que estás lleno 👇\n3 frases para decir que no sin quedar mal:\n1️⃣ \"Hoy no puedo, ¿te sirve el jueves?\"\n2️⃣ \"Puedo hacerlo. ¿Qué dejo de lado para entregarlo?\"\n3️⃣ \"No es mi fuerte, pero te recomiendo a…\"\n📲 Envíaselo a ese compañero que le dice sí a todo.\n💬 ¿Cuál vas a usar? 1, 2 o 3.\n\n#trabajo #productividad #comunicacion #limites #carrera",
+   "aprobado_por": "dueño 2026-12-07 (tras revisar textos dentro de la caja y gancho Envíaselo)"
   },
   {
    "slug": "v-parkinson",
    "slot": "noche",
    "formato": "reel",
    "fecha": "2026-12-09",
-   "approved": false,
+   "approved": true,
    "status": "listo",
    "video": "videos/v-parkinson.mp4",
    "voz": "Google Chirp3 HD Orus",
-   "caption": "Nunca terminas a tiempo y no es tu culpa: es una ley de 1955 👇\n\"El trabajo se expande hasta llenar el tiempo disponible\" (C. Northcote Parkinson, The Economist).\nSolución: plazos más cortos, bloques con hora de fin y temporizador.\n📲 Envíaselo a ese amigo que siempre entrega todo a última hora.\n💬 ¿Te pasa? SIEMPRE o A VECES.\n\n#productividad #leydeparkinson #gestiondeltiempo #trabajo #habitos"
+   "caption": "Nunca terminas a tiempo y no es tu culpa: es una ley de 1955 👇\n\"El trabajo se expande hasta llenar el tiempo disponible\" (C. Northcote Parkinson, The Economist).\nSolución: plazos más cortos, bloques con hora de fin y temporizador.\n📲 Envíaselo a ese amigo que siempre entrega todo a última hora.\n💬 ¿Te pasa? SIEMPRE o A VECES.\n\n#productividad #leydeparkinson #gestiondeltiempo #trabajo #habitos",
+   "aprobado_por": "dueño 2026-12-07 (tras revisar textos dentro de la caja y gancho Envíaselo)"
   },
   {
    "slug": "v-tarjeta",
    "slot": "noche",
    "formato": "reel",
    "fecha": "2026-12-10",
-   "approved": false,
+   "approved": true,
    "status": "listo",
    "video": "videos/v-tarjeta.mp4",
    "voz": "Google Chirp3 HD Orus",
-   "caption": "Tu banco gana cada vez que pagas solo el mínimo 👇\nBusca dos fechas: la de corte y la de pago. Si pagas el TOTAL del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras (revisa las condiciones de la tuya).\n📲 Envíaselo a ese amigo que siempre paga \"lo mínimo y ya\".\n💬 ¿Pagas el total? SÍ o MÍNIMO.\n\n#tarjetadecredito #finanzaspersonales #deudas #ahorro #educacionfinanciera"
+   "caption": "Tu banco gana cada vez que pagas solo el mínimo 👇\nBusca dos fechas: la de corte y la de pago. Si pagas el TOTAL del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras (revisa las condiciones de la tuya).\n📲 Envíaselo a ese amigo que siempre paga \"lo mínimo y ya\".\n💬 ¿Pagas el total? SÍ o MÍNIMO.\n\n#tarjetadecredito #finanzaspersonales #deudas #ahorro #educacionfinanciera",
+   "aprobado_por": "dueño 2026-12-07 (tras revisar textos dentro de la caja y gancho Envíaselo)"
   },
   {
    "slug": "v-cuotas",
    "slot": "noche",
    "formato": "reel",
    "fecha": "2026-12-11",
-   "approved": false,
+   "approved": true,
    "status": "listo",
    "video": "videos/v-cuotas.mp4",
    "voz": "Google Chirp3 HD Orus",
-   "caption": "Las cuotas \"sin intereses\" no siempre son gratis 👇\nAntes de aceptar, pregunta la tasa y el total a pagar.\n$500 en 12 cuotas al 2% mensual ≈ $567: $67 más por lo mismo (ejemplo ilustrativo).\n📲 Envíaselo a ese amigo que compra todo a cuotas.\n💬 ¿Tú qué haces? CUOTAS o CONTADO.\n\n#cuotas #finanzaspersonales #tarjetadecredito #ahorro #dinero"
+   "caption": "Las cuotas \"sin intereses\" no siempre son gratis 👇\nAntes de aceptar, pregunta la tasa y el total a pagar.\n$500 en 12 cuotas al 2% mensual ≈ $567: $67 más por lo mismo (ejemplo ilustrativo).\n📲 Envíaselo a ese amigo que compra todo a cuotas.\n💬 ¿Tú qué haces? CUOTAS o CONTADO.\n\n#cuotas #finanzaspersonales #tarjetadecredito #ahorro #dinero",
+   "aprobado_por": "dueño 2026-12-07 (tras revisar textos dentro de la caja y gancho Envíaselo)"
   },
   {
    "slug": "v-unidad",
    "slot": "noche",
    "formato": "reel",
    "fecha": "2026-12-12",
-   "approved": false,
+   "approved": true,
    "status": "listo",
    "video": "videos/v-unidad.mp4",
    "voz": "Google Chirp3 HD Orus",
-   "caption": "El precio que el súper pone en letra pequeña 👇\nEl precio por unidad (por 100 g, por litro) te dice cuál conviene de verdad. A veces el paquete grande sale más caro.\nCuenta rápida: precio ÷ cantidad.\n📲 Envíaselo a ese amigo que siempre compra el tamaño familiar \"porque sale más barato\".\n💬 ¿Lo revisas? SÍ o NUNCA.\n\n#ahorro #supermercado #finanzaspersonales #consejos #dinero"
+   "caption": "El precio que el súper pone en letra pequeña 👇\nEl precio por unidad (por 100 g, por litro) te dice cuál conviene de verdad. A veces el paquete grande sale más caro.\nCuenta rápida: precio ÷ cantidad.\n📲 Envíaselo a ese amigo que siempre compra el tamaño familiar \"porque sale más barato\".\n💬 ¿Lo revisas? SÍ o NUNCA.\n\n#ahorro #supermercado #finanzaspersonales #consejos #dinero",
+   "aprobado_por": "dueño 2026-12-07 (tras revisar textos dentro de la caja y gancho Envíaselo)"
   },
   {
    "slug": "v-deudas",
    "slot": "noche",
    "formato": "reel",
    "fecha": "2026-12-13",
-   "approved": false,
+   "approved": true,
    "status": "listo",
    "video": "videos/v-deudas.mp4",
    "voz": "Google Chirp3 HD Orus",
-   "caption": "El banco gana cada mes que no sabes cuál deuda pagar primero 👇\nBola de nieve: el extra va a la deuda más pequeña (motiva).\nAvalancha: el extra va a la de interés más alto (ahorra más).\n📲 Envíaselo a ese amigo que tiene tres tarjetas y no sabe por cuál empezar.\n💬 ¿Cuál eliges? BOLA o AVALANCHA.\n\n#deudas #finanzaspersonales #boladenieve #ahorro #educacionfinanciera"
+   "caption": "El banco gana cada mes que no sabes cuál deuda pagar primero 👇\nBola de nieve: el extra va a la deuda más pequeña (motiva).\nAvalancha: el extra va a la de interés más alto (ahorra más).\n📲 Envíaselo a ese amigo que tiene tres tarjetas y no sabe por cuál empezar.\n💬 ¿Cuál eliges? BOLA o AVALANCHA.\n\n#deudas #finanzaspersonales #boladenieve #ahorro #educacionfinanciera",
+   "aprobado_por": "dueño 2026-12-07 (tras revisar textos dentro de la caja y gancho Envíaselo)"
   },
   {
    "slug": "r_unidad",
