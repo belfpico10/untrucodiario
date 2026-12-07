@@ -1,0 +1,247 @@
+{
+ "script": "Tu jefe no sabe que estás lleno, y por eso te sigue pasando tareas. Aquí tienes tres frases para decir que no sin quedar mal. Uno: hoy no puedo, ¿te sirve el jueves? Dices que no ahora, pero ofreces otra opción. Dos: puedo hacerlo, ¿qué dejo de lado para entregarlo? Así haces visible la prioridad sin negarte. Tres: no es mi fuerte, pero te recomiendo a alguien que sí sabe. Agradece primero y no te justifiques de más. Cada sí que das es un no a otra cosa. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_wait",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "TU JEFE NO SABE",
+     "y": 190,
+     "size": 72,
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "txt": "QUE ESTÁS LLENO",
+     "y": 320,
+     "size": 80,
+     "color": "RED",
+     "at": [
+      "lleno,"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "tres",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "Aquí"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "SIN QUEDAR MAL",
+     "y": 160,
+     "size": 46,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "3 FRASES PARA DECIR NO",
+     "y": 280,
+     "size": 70,
+     "color": "BLUE",
+     "at": [
+      "frases"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "f1",
+   "img": "s_hook",
+   "motion": "pan_r",
+   "start": [
+    "Uno:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "FRASE 1",
+     "y": 160,
+     "size": 44,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "“Hoy no puedo,",
+     "y": 260,
+     "size": 58,
+     "at": [
+      "hoy"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "¿te sirve el jueves?”",
+     "y": 350,
+     "size": 58,
+     "color": "BLUE",
+     "at": [
+      "sirve"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "f2",
+   "img": "s_prompt",
+   "motion": "in",
+   "start": [
+    "Dos:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "FRASE 2",
+     "y": 160,
+     "size": 44,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "“Puedo hacerlo. ¿Qué dejo",
+     "y": 260,
+     "size": 50,
+     "at": [
+      "hacerlo,"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "de lado para entregarlo?”",
+     "y": 350,
+     "size": 50,
+     "color": "BLUE",
+     "at": [
+      "dejo"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "f3",
+   "img": "s_tempt",
+   "motion": "pan_l",
+   "start": [
+    "Tres:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "FRASE 3",
+     "y": 160,
+     "size": 44,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "“No es mi fuerte,",
+     "y": 260,
+     "size": 56,
+     "at": [
+      "fuerte,"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "pero te recomiendo a…”",
+     "y": 350,
+     "size": 56,
+     "color": "BLUE",
+     "at": [
+      "recomiendo"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "tono",
+   "img": "s_promise",
+   "motion": "out",
+   "start": [
+    "Agradece"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "AGRADECE PRIMERO",
+     "y": 220,
+     "size": 50,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "CADA SÍ ES UN NO A OTRA COSA",
+     "y": 350,
+     "size": 44,
+     "at": [
+      "Cada"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "script": "El precio que más importa en el súper está en letra pequeña. Se llama precio por unidad: cuánto pagas por cada cien gramos o por cada litro. Mira este ejemplo: quinientos gramos a tres cincuenta salen setenta centavos por cada cien gramos. El kilo a siete sesenta sale setenta y seis. El paquete grande es más caro. La cuenta es fácil: precio dividido para la cantidad, con la calculadora del celular. Y el grande solo conviene si sale más barato por unidad y lo vas a usar antes de que se dañe. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_tempt",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "EL PRECIO QUE MÁS IMPORTA",
+     "y": 190,
+     "size": 58,
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "txt": "ESTÁ EN LETRA PEQUEÑA",
+     "y": 320,
+     "size": 64,
+     "color": "RED",
+     "at": [
+      "letra"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "que",
+   "img": "s_promise",
+   "motion": "pan_r",
+   "start": [
+    "Se"
+   ],
+   "els": [
+    {
+     "k": "pop",
+     "txt": "PRECIO POR UNIDAD",
+     "y": 200,
+     "size": 74,
+     "color": "BLUE",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "por cada 100 g o por litro",
+     "y": 320,
+     "size": 46,
+     "color": "MUTED",
+     "at": [
+      "cien"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ej",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Mira"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "EJEMPLO",
+     "y": 160,
+     "size": 44,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "500 g · $3,50 → $0,70 / 100 g",
+     "y": 280,
+     "size": 42,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": [
+      "quinientos"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "1 kg · $7,60 → $0,76 / 100 g",
+     "y": 390,
+     "size": 42,
+     "color": "WHITE",
+     "bg": "RED",
+     "at": [
+      "kilo"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "caro",
+   "img": "s_wait",
+   "motion": "out",
+   "start": [
+    "paquete"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMPARA LOS DOS",
+     "y": 160,
+     "size": 46,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "EL GRANDE ES MÁS CARO",
+     "y": 280,
+     "size": 70,
+     "color": "RED",
+     "at": [
+      "caro."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cuenta",
+   "img": "s_tempt",
+   "motion": "in",
+   "start": [
+    "La"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "LA CUENTA",
+     "y": 180,
+     "size": 56,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "PRECIO ÷ CANTIDAD",
+     "y": 310,
+     "size": 60,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": [
+      "dividido"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cuando",
+   "img": "s_hook",
+   "motion": "pan_l",
+   "start": [
+    "conviene"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "EL GRANDE CONVIENE SOLO SI",
+     "y": 170,
+     "size": 48,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "SALE MÁS BARATO POR UNIDAD",
+     "y": 290,
+     "size": 42,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": [
+      "barato"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "LO USAS ANTES DE QUE SE DAÑE",
+     "y": 400,
+     "size": 42,
+     "bg": "AMBER",
+     "at": [
+      "dañe."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

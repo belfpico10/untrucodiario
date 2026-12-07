@@ -1,0 +1,718 @@
+{
+ "words": [
+  {
+   "text": "Nadie",
+   "start": 0.0,
+   "end": 1.1,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 1.1,
+   "end": 1.4,
+   "type": "word"
+  },
+  {
+   "text": "sube",
+   "start": 1.4,
+   "end": 1.6,
+   "type": "word"
+  },
+  {
+   "text": "el",
+   "start": 1.6,
+   "end": 1.8,
+   "type": "word"
+  },
+  {
+   "text": "sueldo",
+   "start": 1.8,
+   "end": 1.9,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 1.9,
+   "end": 2.2,
+   "type": "word"
+  },
+  {
+   "text": "trabajar",
+   "start": 2.2,
+   "end": 2.5,
+   "type": "word"
+  },
+  {
+   "text": "mucho.",
+   "start": 2.5,
+   "end": 2.8,
+   "type": "word"
+  },
+  {
+   "text": "Te",
+   "start": 2.8,
+   "end": 3.8,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 3.8,
+   "end": 4.0,
+   "type": "word"
+  },
+  {
+   "text": "suben",
+   "start": 4.0,
+   "end": 4.1,
+   "type": "word"
+  },
+  {
+   "text": "cuando",
+   "start": 4.1,
+   "end": 4.3,
+   "type": "word"
+  },
+  {
+   "text": "llevas",
+   "start": 4.3,
+   "end": 4.7,
+   "type": "word"
+  },
+  {
+   "text": "datos.",
+   "start": 4.7,
+   "end": 4.9,
+   "type": "word"
+  },
+  {
+   "text": "Antes",
+   "start": 4.9,
+   "end": 6.4,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 6.4,
+   "end": 6.6,
+   "type": "word"
+  },
+  {
+   "text": "pedir",
+   "start": 6.6,
+   "end": 6.9,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 6.9,
+   "end": 7.3,
+   "type": "word"
+  },
+  {
+   "text": "aumento,",
+   "start": 7.3,
+   "end": 7.5,
+   "type": "word"
+  },
+  {
+   "text": "prepara",
+   "start": 7.5,
+   "end": 8.4,
+   "type": "word"
+  },
+  {
+   "text": "tres",
+   "start": 8.4,
+   "end": 8.6,
+   "type": "word"
+  },
+  {
+   "text": "cosas.",
+   "start": 8.6,
+   "end": 8.7,
+   "type": "word"
+  },
+  {
+   "text": "Uno:",
+   "start": 8.7,
+   "end": 10.1,
+   "type": "word"
+  },
+  {
+   "text": "tus",
+   "start": 10.1,
+   "end": 11.2,
+   "type": "word"
+  },
+  {
+   "text": "resultados",
+   "start": 11.2,
+   "end": 11.5,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 11.5,
+   "end": 11.7,
+   "type": "word"
+  },
+  {
+   "text": "números,",
+   "start": 11.7,
+   "end": 11.9,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 11.9,
+   "end": 12.3,
+   "type": "word"
+  },
+  {
+   "text": "ejemplo,",
+   "start": 12.3,
+   "end": 12.4,
+   "type": "word"
+  },
+  {
+   "text": "reduje",
+   "start": 12.4,
+   "end": 13.5,
+   "type": "word"
+  },
+  {
+   "text": "el",
+   "start": 13.5,
+   "end": 13.6,
+   "type": "word"
+  },
+  {
+   "text": "tiempo",
+   "start": 13.6,
+   "end": 13.8,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 13.8,
+   "end": 14.2,
+   "type": "word"
+  },
+  {
+   "text": "entrega",
+   "start": 14.2,
+   "end": 14.4,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 14.4,
+   "end": 14.7,
+   "type": "word"
+  },
+  {
+   "text": "dos",
+   "start": 14.7,
+   "end": 14.8,
+   "type": "word"
+  },
+  {
+   "text": "días.",
+   "start": 14.8,
+   "end": 14.9,
+   "type": "word"
+  },
+  {
+   "text": "Dos:",
+   "start": 14.9,
+   "end": 16.0,
+   "type": "word"
+  },
+  {
+   "text": "cuánto",
+   "start": 16.0,
+   "end": 17.2,
+   "type": "word"
+  },
+  {
+   "text": "paga",
+   "start": 17.2,
+   "end": 17.4,
+   "type": "word"
+  },
+  {
+   "text": "el",
+   "start": 17.4,
+   "end": 17.5,
+   "type": "word"
+  },
+  {
+   "text": "mercado",
+   "start": 17.5,
+   "end": 17.6,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 17.6,
+   "end": 18.0,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 18.0,
+   "end": 18.3,
+   "type": "word"
+  },
+  {
+   "text": "puesto.",
+   "start": 18.3,
+   "end": 18.4,
+   "type": "word"
+  },
+  {
+   "text": "Busca",
+   "start": 18.4,
+   "end": 19.4,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 19.4,
+   "end": 19.7,
+   "type": "word"
+  },
+  {
+   "text": "bolsas",
+   "start": 19.7,
+   "end": 19.9,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 19.9,
+   "end": 20.0,
+   "type": "word"
+  },
+  {
+   "text": "empleo",
+   "start": 20.0,
+   "end": 20.3,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 20.3,
+   "end": 20.7,
+   "type": "word"
+  },
+  {
+   "text": "pregunta",
+   "start": 20.7,
+   "end": 21.2,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 21.2,
+   "end": 21.5,
+   "type": "word"
+  },
+  {
+   "text": "colegas",
+   "start": 21.5,
+   "end": 21.7,
+   "type": "word"
+  },
+  {
+   "text": "del",
+   "start": 21.7,
+   "end": 21.8,
+   "type": "word"
+  },
+  {
+   "text": "sector.",
+   "start": 21.8,
+   "end": 22.0,
+   "type": "word"
+  },
+  {
+   "text": "Tres:",
+   "start": 22.0,
+   "end": 23.1,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 23.1,
+   "end": 24.1,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 24.1,
+   "end": 24.2,
+   "type": "word"
+  },
+  {
+   "text": "haces",
+   "start": 24.2,
+   "end": 24.6,
+   "type": "word"
+  },
+  {
+   "text": "hoy",
+   "start": 24.6,
+   "end": 24.7,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 24.7,
+   "end": 25.0,
+   "type": "word"
+  },
+  {
+   "text": "antes",
+   "start": 25.0,
+   "end": 25.2,
+   "type": "word"
+  },
+  {
+   "text": "no",
+   "start": 25.2,
+   "end": 25.5,
+   "type": "word"
+  },
+  {
+   "text": "hacías.",
+   "start": 25.5,
+   "end": 25.7,
+   "type": "word"
+  },
+  {
+   "text": "Pide",
+   "start": 25.7,
+   "end": 27.1,
+   "type": "word"
+  },
+  {
+   "text": "una",
+   "start": 27.1,
+   "end": 27.4,
+   "type": "word"
+  },
+  {
+   "text": "reunión,",
+   "start": 27.4,
+   "end": 27.6,
+   "type": "word"
+  },
+  {
+   "text": "no",
+   "start": 27.6,
+   "end": 28.3,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 28.3,
+   "end": 28.6,
+   "type": "word"
+  },
+  {
+   "text": "hagas",
+   "start": 28.6,
+   "end": 28.9,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 28.9,
+   "end": 29.0,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 29.0,
+   "end": 29.2,
+   "type": "word"
+  },
+  {
+   "text": "pasillo.",
+   "start": 29.2,
+   "end": 29.4,
+   "type": "word"
+  },
+  {
+   "text": "Di",
+   "start": 29.4,
+   "end": 30.7,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 30.7,
+   "end": 30.8,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 30.8,
+   "end": 30.9,
+   "type": "word"
+  },
+  {
+   "text": "lograste,",
+   "start": 30.9,
+   "end": 31.4,
+   "type": "word"
+  },
+  {
+   "text": "el",
+   "start": 31.4,
+   "end": 32.0,
+   "type": "word"
+  },
+  {
+   "text": "monto",
+   "start": 32.0,
+   "end": 32.3,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 32.3,
+   "end": 32.5,
+   "type": "word"
+  },
+  {
+   "text": "pides",
+   "start": 32.5,
+   "end": 32.9,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 32.9,
+   "end": 33.1,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 33.1,
+   "end": 33.2,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 33.2,
+   "end": 33.3,
+   "type": "word"
+  },
+  {
+   "text": "vas",
+   "start": 33.3,
+   "end": 33.7,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 33.7,
+   "end": 33.8,
+   "type": "word"
+  },
+  {
+   "text": "aportar.",
+   "start": 33.8,
+   "end": 33.8,
+   "type": "word"
+  },
+  {
+   "text": "Y",
+   "start": 33.8,
+   "end": 34.6,
+   "type": "word"
+  },
+  {
+   "text": "si",
+   "start": 34.6,
+   "end": 34.8,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 34.8,
+   "end": 34.9,
+   "type": "word"
+  },
+  {
+   "text": "dicen",
+   "start": 34.9,
+   "end": 35.1,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 35.1,
+   "end": 35.3,
+   "type": "word"
+  },
+  {
+   "text": "no,",
+   "start": 35.3,
+   "end": 35.4,
+   "type": "word"
+  },
+  {
+   "text": "pregunta",
+   "start": 35.4,
+   "end": 36.3,
+   "type": "word"
+  },
+  {
+   "text": "qué",
+   "start": 36.3,
+   "end": 36.7,
+   "type": "word"
+  },
+  {
+   "text": "falta",
+   "start": 36.7,
+   "end": 36.8,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 36.8,
+   "end": 37.4,
+   "type": "word"
+  },
+  {
+   "text": "acuerda",
+   "start": 37.4,
+   "end": 37.9,
+   "type": "word"
+  },
+  {
+   "text": "una",
+   "start": 37.9,
+   "end": 38.2,
+   "type": "word"
+  },
+  {
+   "text": "fecha",
+   "start": 38.2,
+   "end": 38.3,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 38.3,
+   "end": 38.4,
+   "type": "word"
+  },
+  {
+   "text": "volver",
+   "start": 38.4,
+   "end": 38.8,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 38.8,
+   "end": 39.1,
+   "type": "word"
+  },
+  {
+   "text": "hablarlo.",
+   "start": 39.1,
+   "end": 39.2,
+   "type": "word"
+  },
+  {
+   "text": "Sígueme:",
+   "start": 39.2,
+   "end": 40.3,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 40.3,
+   "end": 41.0,
+   "type": "word"
+  },
+  {
+   "text": "día",
+   "start": 41.0,
+   "end": 41.3,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 41.3,
+   "end": 41.5,
+   "type": "word"
+  },
+  {
+   "text": "dejo",
+   "start": 41.5,
+   "end": 41.7,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 41.7,
+   "end": 41.9,
+   "type": "word"
+  },
+  {
+   "text": "truco",
+   "start": 41.9,
+   "end": 42.1,
+   "type": "word"
+  },
+  {
+   "text": "nuevo",
+   "start": 42.1,
+   "end": 42.4,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 42.4,
+   "end": 42.6,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 42.6,
+   "end": 43.0,
+   "type": "word"
+  },
+  {
+   "text": "trabajo",
+   "start": 43.0,
+   "end": 43.2,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 43.2,
+   "end": 43.4,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 43.4,
+   "end": 43.6,
+   "type": "word"
+  },
+  {
+   "text": "dinero.",
+   "start": 43.6,
+   "end": 43.7,
+   "type": "word"
+  }
+ ]
+}

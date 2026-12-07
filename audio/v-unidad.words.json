@@ -1,0 +1,640 @@
+{
+ "words": [
+  {
+   "text": "El",
+   "start": 0.0,
+   "end": 0.8,
+   "type": "word"
+  },
+  {
+   "text": "precio",
+   "start": 0.8,
+   "end": 0.9,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 0.9,
+   "end": 1.2,
+   "type": "word"
+  },
+  {
+   "text": "más",
+   "start": 1.2,
+   "end": 1.6,
+   "type": "word"
+  },
+  {
+   "text": "importa",
+   "start": 1.6,
+   "end": 1.8,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 1.8,
+   "end": 2.1,
+   "type": "word"
+  },
+  {
+   "text": "el",
+   "start": 2.1,
+   "end": 2.2,
+   "type": "word"
+  },
+  {
+   "text": "súper",
+   "start": 2.2,
+   "end": 2.4,
+   "type": "word"
+  },
+  {
+   "text": "está",
+   "start": 2.4,
+   "end": 3.0,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 3.0,
+   "end": 3.2,
+   "type": "word"
+  },
+  {
+   "text": "letra",
+   "start": 3.2,
+   "end": 3.4,
+   "type": "word"
+  },
+  {
+   "text": "pequeña.",
+   "start": 3.4,
+   "end": 3.6,
+   "type": "word"
+  },
+  {
+   "text": "Se",
+   "start": 3.6,
+   "end": 4.7,
+   "type": "word"
+  },
+  {
+   "text": "llama",
+   "start": 4.7,
+   "end": 4.8,
+   "type": "word"
+  },
+  {
+   "text": "precio",
+   "start": 4.8,
+   "end": 5.3,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 5.3,
+   "end": 5.7,
+   "type": "word"
+  },
+  {
+   "text": "unidad:",
+   "start": 5.7,
+   "end": 5.8,
+   "type": "word"
+  },
+  {
+   "text": "cuánto",
+   "start": 5.8,
+   "end": 7.2,
+   "type": "word"
+  },
+  {
+   "text": "pagas",
+   "start": 7.2,
+   "end": 7.5,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 7.5,
+   "end": 7.6,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 7.6,
+   "end": 7.9,
+   "type": "word"
+  },
+  {
+   "text": "cien",
+   "start": 7.9,
+   "end": 8.2,
+   "type": "word"
+  },
+  {
+   "text": "gramos",
+   "start": 8.2,
+   "end": 8.5,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 8.5,
+   "end": 9.0,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 9.0,
+   "end": 9.2,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 9.2,
+   "end": 9.4,
+   "type": "word"
+  },
+  {
+   "text": "litro.",
+   "start": 9.4,
+   "end": 9.6,
+   "type": "word"
+  },
+  {
+   "text": "Mira",
+   "start": 9.6,
+   "end": 10.6,
+   "type": "word"
+  },
+  {
+   "text": "este",
+   "start": 10.6,
+   "end": 11.0,
+   "type": "word"
+  },
+  {
+   "text": "ejemplo:",
+   "start": 11.0,
+   "end": 11.2,
+   "type": "word"
+  },
+  {
+   "text": "quinientos",
+   "start": 11.2,
+   "end": 12.0,
+   "type": "word"
+  },
+  {
+   "text": "gramos",
+   "start": 12.0,
+   "end": 12.8,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 12.8,
+   "end": 13.1,
+   "type": "word"
+  },
+  {
+   "text": "tres",
+   "start": 13.1,
+   "end": 13.35,
+   "type": "word"
+  },
+  {
+   "text": "cincuenta",
+   "start": 13.35,
+   "end": 13.6,
+   "type": "word"
+  },
+  {
+   "text": "salen",
+   "start": 13.6,
+   "end": 14.4,
+   "type": "word"
+  },
+  {
+   "text": "setenta",
+   "start": 14.4,
+   "end": 14.8,
+   "type": "word"
+  },
+  {
+   "text": "centavos",
+   "start": 14.8,
+   "end": 15.1,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 15.1,
+   "end": 15.4,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 15.4,
+   "end": 15.7,
+   "type": "word"
+  },
+  {
+   "text": "cien",
+   "start": 15.7,
+   "end": 16.0,
+   "type": "word"
+  },
+  {
+   "text": "gramos.",
+   "start": 16.0,
+   "end": 16.3,
+   "type": "word"
+  },
+  {
+   "text": "El",
+   "start": 16.3,
+   "end": 17.5,
+   "type": "word"
+  },
+  {
+   "text": "kilo",
+   "start": 17.5,
+   "end": 17.9,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 17.9,
+   "end": 18.3,
+   "type": "word"
+  },
+  {
+   "text": "siete",
+   "start": 18.3,
+   "end": 18.65,
+   "type": "word"
+  },
+  {
+   "text": "sesenta",
+   "start": 18.65,
+   "end": 19.0,
+   "type": "word"
+  },
+  {
+   "text": "sale",
+   "start": 19.0,
+   "end": 19.3,
+   "type": "word"
+  },
+  {
+   "text": "setenta",
+   "start": 19.3,
+   "end": 19.43,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 19.43,
+   "end": 19.57,
+   "type": "word"
+  },
+  {
+   "text": "seis.",
+   "start": 19.57,
+   "end": 19.7,
+   "type": "word"
+  },
+  {
+   "text": "El",
+   "start": 19.7,
+   "end": 20.8,
+   "type": "word"
+  },
+  {
+   "text": "paquete",
+   "start": 20.8,
+   "end": 21.1,
+   "type": "word"
+  },
+  {
+   "text": "grande",
+   "start": 21.1,
+   "end": 21.5,
+   "type": "word"
+  },
+  {
+   "text": "es",
+   "start": 21.5,
+   "end": 21.8,
+   "type": "word"
+  },
+  {
+   "text": "más",
+   "start": 21.8,
+   "end": 22.1,
+   "type": "word"
+  },
+  {
+   "text": "caro.",
+   "start": 22.1,
+   "end": 22.3,
+   "type": "word"
+  },
+  {
+   "text": "La",
+   "start": 22.3,
+   "end": 23.2,
+   "type": "word"
+  },
+  {
+   "text": "cuenta",
+   "start": 23.2,
+   "end": 23.4,
+   "type": "word"
+  },
+  {
+   "text": "es",
+   "start": 23.4,
+   "end": 23.7,
+   "type": "word"
+  },
+  {
+   "text": "fácil:",
+   "start": 23.7,
+   "end": 24.0,
+   "type": "word"
+  },
+  {
+   "text": "precio",
+   "start": 24.0,
+   "end": 25.0,
+   "type": "word"
+  },
+  {
+   "text": "dividido",
+   "start": 25.0,
+   "end": 25.5,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 25.5,
+   "end": 25.6,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 25.6,
+   "end": 26.0,
+   "type": "word"
+  },
+  {
+   "text": "cantidad,",
+   "start": 26.0,
+   "end": 26.2,
+   "type": "word"
+  },
+  {
+   "text": "con",
+   "start": 26.2,
+   "end": 27.0,
+   "type": "word"
+  },
+  {
+   "text": "la",
+   "start": 27.0,
+   "end": 27.2,
+   "type": "word"
+  },
+  {
+   "text": "calculadora",
+   "start": 27.2,
+   "end": 27.6,
+   "type": "word"
+  },
+  {
+   "text": "del",
+   "start": 27.6,
+   "end": 28.0,
+   "type": "word"
+  },
+  {
+   "text": "celular.",
+   "start": 28.0,
+   "end": 28.3,
+   "type": "word"
+  },
+  {
+   "text": "Y",
+   "start": 28.3,
+   "end": 29.2,
+   "type": "word"
+  },
+  {
+   "text": "el",
+   "start": 29.2,
+   "end": 29.4,
+   "type": "word"
+  },
+  {
+   "text": "grande",
+   "start": 29.4,
+   "end": 29.8,
+   "type": "word"
+  },
+  {
+   "text": "solo",
+   "start": 29.8,
+   "end": 30.1,
+   "type": "word"
+  },
+  {
+   "text": "conviene",
+   "start": 30.1,
+   "end": 30.5,
+   "type": "word"
+  },
+  {
+   "text": "si",
+   "start": 30.5,
+   "end": 31.0,
+   "type": "word"
+  },
+  {
+   "text": "sale",
+   "start": 31.0,
+   "end": 31.1,
+   "type": "word"
+  },
+  {
+   "text": "más",
+   "start": 31.1,
+   "end": 31.3,
+   "type": "word"
+  },
+  {
+   "text": "barato",
+   "start": 31.3,
+   "end": 31.6,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 31.6,
+   "end": 31.8,
+   "type": "word"
+  },
+  {
+   "text": "unidad",
+   "start": 31.8,
+   "end": 32.2,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 32.2,
+   "end": 32.8,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 32.8,
+   "end": 32.9,
+   "type": "word"
+  },
+  {
+   "text": "vas",
+   "start": 32.9,
+   "end": 33.2,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 33.2,
+   "end": 33.2,
+   "type": "word"
+  },
+  {
+   "text": "usar",
+   "start": 33.2,
+   "end": 33.3,
+   "type": "word"
+  },
+  {
+   "text": "antes",
+   "start": 33.3,
+   "end": 33.6,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 33.6,
+   "end": 33.8,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 33.8,
+   "end": 33.9,
+   "type": "word"
+  },
+  {
+   "text": "se",
+   "start": 33.9,
+   "end": 34.2,
+   "type": "word"
+  },
+  {
+   "text": "dañe.",
+   "start": 34.2,
+   "end": 34.3,
+   "type": "word"
+  },
+  {
+   "text": "Sígueme:",
+   "start": 34.3,
+   "end": 35.8,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 35.8,
+   "end": 36.4,
+   "type": "word"
+  },
+  {
+   "text": "día",
+   "start": 36.4,
+   "end": 36.7,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 36.7,
+   "end": 36.9,
+   "type": "word"
+  },
+  {
+   "text": "dejo",
+   "start": 36.9,
+   "end": 37.0,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 37.0,
+   "end": 37.3,
+   "type": "word"
+  },
+  {
+   "text": "truco",
+   "start": 37.3,
+   "end": 37.4,
+   "type": "word"
+  },
+  {
+   "text": "nuevo",
+   "start": 37.4,
+   "end": 37.7,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 37.7,
+   "end": 37.9,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 37.9,
+   "end": 38.3,
+   "type": "word"
+  },
+  {
+   "text": "trabajo",
+   "start": 38.3,
+   "end": 38.5,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 38.5,
+   "end": 38.8,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 38.8,
+   "end": 39.0,
+   "type": "word"
+  },
+  {
+   "text": "dinero.",
+   "start": 39.0,
+   "end": 39.1,
+   "type": "word"
+  }
+ ]
+}

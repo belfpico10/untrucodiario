@@ -1,0 +1,240 @@
+{
+ "script": "Las cuotas sin intereses no siempre son gratis. Antes de aceptar, pregunta dos cosas: la tasa y el total a pagar. Mira este ejemplo: una compra de quinientos dólares en doce cuotas. Sin interés, pagas quinientos. Con un dos por ciento mensual, terminas pagando unos quinientos sesenta y siete. Sesenta y siete dólares más por lo mismo. Y ojo con las comisiones, los seguros y los cargos por atraso. Si no lo comprarías al contado, probablemente no lo necesitas ahora. Mejor ahorra la cuota cada mes y compra al contado: muchas tiendas tienen descuento por pago en efectivo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_tempt",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "“SIN INTERESES”",
+     "y": 190,
+     "size": 72,
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "txt": "NO SIEMPRE ES GRATIS",
+     "y": 320,
+     "size": 70,
+     "color": "RED",
+     "at": [
+      "siempre"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "preg",
+   "img": "s_promise",
+   "motion": "pan_r",
+   "start": [
+    "Antes"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "ANTES DE ACEPTAR, PREGUNTA",
+     "y": 170,
+     "size": 48,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "LA TASA",
+     "y": 290,
+     "size": 50,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": [
+      "tasa"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "EL TOTAL A PAGAR",
+     "y": 400,
+     "size": 50,
+     "bg": "AMBER",
+     "at": [
+      "total"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ej",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Mira"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "EJEMPLO: $500 EN 12 CUOTAS",
+     "y": 170,
+     "size": 50,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "SIN INTERÉS → $500",
+     "y": 290,
+     "size": 48,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": [
+      "Sin"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "2% MENSUAL → $567",
+     "y": 400,
+     "size": 48,
+     "color": "WHITE",
+     "bg": "RED",
+     "at": [
+      "Con"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "mas",
+   "img": "s_wait",
+   "motion": "out",
+   "start": [
+    "más"
+   ],
+   "els": [
+    {
+     "k": "pop",
+     "txt": "+$67 POR LO MISMO",
+     "y": 220,
+     "size": 84,
+     "color": "RED",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "Y OJO CON COMISIONES Y SEGUROS",
+     "y": 360,
+     "size": 40,
+     "color": "MUTED",
+     "at": [
+      "ojo"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "contado",
+   "img": "s_umbrella",
+   "motion": "in",
+   "start": [
+    "Si"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿LO COMPRARÍAS AL CONTADO?",
+     "y": 190,
+     "size": 50,
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "SI NO, NO LO NECESITAS AHORA",
+     "y": 320,
+     "size": 50,
+     "color": "AMBER",
+     "at": [
+      "probablemente"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "truco",
+   "img": "s_hook",
+   "motion": "pan_l",
+   "start": [
+    "Mejor"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "AHORRA LA CUOTA",
+     "y": 190,
+     "size": 66,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "PIDE DESCUENTO POR CONTADO",
+     "y": 330,
+     "size": 46,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": [
+      "descuento"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

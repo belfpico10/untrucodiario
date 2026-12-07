@@ -1,0 +1,241 @@
+{
+ "script": "Nunca terminas a tiempo, y no es tu culpa: es una ley de mil novecientos cincuenta y cinco. Cyril Northcote Parkinson la escribió en The Economist: el trabajo se expande hasta llenar el tiempo disponible. Si te das tres días para un informe, tardas tres días. Si te das una tarde, lo terminas en una tarde. ¿Cómo usarla a tu favor? Ponle hora de fin a cada tarea. Bloquea tiempo en tu calendario con inicio y final. Y usa un temporizador: veinticinco minutos de foco, sin celular. Plazos cortos, pero realistas: la idea es enfocarte, no estresarte. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_wait",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "NUNCA TERMINAS A TIEMPO",
+     "y": 190,
+     "size": 60,
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "txt": "Y NO ES TU CULPA",
+     "y": 320,
+     "size": 80,
+     "color": "RED",
+     "at": [
+      "culpa:"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ley",
+   "img": "s_promise",
+   "motion": "pan_r",
+   "start": [
+    "Cyril"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "LEY DE PARKINSON · 1955",
+     "y": 170,
+     "size": 50,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "“El trabajo se expande",
+     "y": 280,
+     "size": 52,
+     "at": [
+      "trabajo"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "hasta llenar el tiempo disponible”",
+     "y": 360,
+     "size": 46,
+     "at": [
+      "llenar"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ej",
+   "img": "s_prompt",
+   "motion": "in",
+   "start": [
+    "Si"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "3 DÍAS → TARDAS 3 DÍAS",
+     "y": 230,
+     "size": 50,
+     "color": "WHITE",
+     "bg": "RED",
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "1 TARDE → 1 TARDE",
+     "y": 360,
+     "size": 50,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": [
+      "Si",
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "usa",
+   "img": "s_hook",
+   "motion": "out",
+   "start": [
+    "¿Cómo"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "ÚSALA A TU FAVOR",
+     "y": 170,
+     "size": 62,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "HORA DE FIN A CADA TAREA",
+     "y": 290,
+     "size": 46,
+     "bg": "AMBER",
+     "at": [
+      "Ponle"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "BLOQUES EN EL CALENDARIO",
+     "y": 400,
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": [
+      "Bloquea"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "timer",
+   "img": "s_tempt",
+   "motion": "in",
+   "start": [
+    "usa"
+   ],
+   "els": [
+    {
+     "k": "pop",
+     "txt": "25:00",
+     "y": 230,
+     "size": 130,
+     "color": "RED",
+     "at": [
+      "veinticinco"
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "DE FOCO, SIN CELULAR",
+     "y": 360,
+     "size": 50,
+     "at": [
+      "foco,"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "img": "s_promise",
+   "motion": "pan_l",
+   "start": [
+    "Plazos"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "PLAZOS CORTOS",
+     "y": 200,
+     "size": 66,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "PERO REALISTAS",
+     "y": 310,
+     "size": 60,
+     "color": "GREEN",
+     "at": [
+      "realistas:"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

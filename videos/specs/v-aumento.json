@@ -1,0 +1,226 @@
+{
+ "script": "Nadie te sube el sueldo por trabajar mucho. Te lo suben cuando llevas datos. Antes de pedir un aumento, prepara tres cosas. Uno: tus resultados en números, por ejemplo, reduje el tiempo de entrega en dos días. Dos: cuánto paga el mercado por tu puesto. Busca en bolsas de empleo y pregunta a colegas del sector. Tres: lo que haces hoy que antes no hacías. Pide una reunión, no lo hagas en un pasillo. Di lo que lograste, el monto que pides y lo que vas a aportar. Y si te dicen que no, pregunta qué falta y acuerda una fecha para volver a hablarlo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_promise",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "NADIE TE SUBE EL SUELDO",
+     "y": 190,
+     "size": 62,
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "txt": "POR TRABAJAR MUCHO",
+     "y": 320,
+     "size": 72,
+     "color": "RED",
+     "at": [
+      "mucho."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "datos",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "suben"
+   ],
+   "els": [
+    {
+     "k": "pop",
+     "txt": "LLEVA 3 DATOS",
+     "y": 250,
+     "size": 96,
+     "color": "BLUE",
+     "at": [
+      "datos."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "uno",
+   "img": "s_prompt",
+   "motion": "pan_r",
+   "start": [
+    "Uno:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "1. TUS RESULTADOS EN NÚMEROS",
+     "y": 200,
+     "size": 48,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "“Reduje la entrega en 2 días”",
+     "y": 320,
+     "size": 44,
+     "color": "MUTED",
+     "at": [
+      "reduje"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "dos",
+   "img": "s_tempt",
+   "motion": "in",
+   "start": [
+    "Dos:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "2. CUÁNTO PAGA EL MERCADO",
+     "y": 200,
+     "size": 50,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "Bolsas de empleo · colegas del sector",
+     "y": 320,
+     "size": 40,
+     "color": "MUTED",
+     "at": [
+      "Busca"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "tres",
+   "img": "s_wait",
+   "motion": "out",
+   "start": [
+    "Tres:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "3. TUS NUEVAS RESPONSABILIDADES",
+     "y": 250,
+     "size": 46,
+     "at": "+0"
+    }
+   ]
+  },
+  {
+   "name": "como",
+   "img": "s_promise",
+   "motion": "pan_l",
+   "start": [
+    "Pide"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "PIDE UNA REUNIÓN",
+     "y": 170,
+     "size": 60,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "LOGROS · MONTO · APORTE",
+     "y": 300,
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": [
+      "lograste,"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "no",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "si"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿TE DICEN QUE NO?",
+     "y": 190,
+     "size": 62,
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "PREGUNTA QUÉ FALTA",
+     "y": 320,
+     "size": 66,
+     "color": "GREEN",
+     "at": [
+      "falta"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

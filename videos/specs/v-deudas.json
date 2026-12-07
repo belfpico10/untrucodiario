@@ -1,0 +1,323 @@
+{
+ "script": "El banco gana cada mes que no sabes cuál deuda pagar primero. Hay dos métodos, y elegir bien te ahorra dinero. Primero, haz una lista con todas tus deudas: cuánto debes y qué interés te cobran. Paga el mínimo en todas, sin atrasarte. Método bola de nieve: todo tu dinero extra va a la deuda más pequeña. Cuando la terminas, ese pago se suma a la siguiente. Ves avances rápido, y eso te motiva. Método avalancha: el extra va a la deuda con el interés más alto. Tardas más en cerrar la primera, pero pagas menos intereses en total. ¿Cuál elegir? Si necesitas motivación, bola de nieve. Si eres constante, avalancha: es la que más ahorra. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_promise",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "EL BANCO GANA",
+     "y": 190,
+     "size": 74,
+     "color": "INK",
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "txt": "SI NO SABES CUÁL PAGAR",
+     "y": 320,
+     "size": 62,
+     "color": "RED",
+     "at": [
+      "deuda"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lista",
+   "img": "s_prompt",
+   "motion": "pan_r",
+   "start": [
+    "haz"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "PASO 1: HAZ UNA LISTA",
+     "y": 180,
+     "size": 56,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "CUÁNTO DEBES",
+     "y": 300,
+     "size": 46,
+     "bg": "AMBER",
+     "at": [
+      "cuánto"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "QUÉ INTERÉS TE COBRAN",
+     "y": 400,
+     "size": 46,
+     "color": "WHITE",
+     "bg": "RED",
+     "at": [
+      "interés"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "minimo",
+   "img": "s_wait",
+   "motion": "out",
+   "start": [
+    "Paga"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "PAGA EL MÍNIMO",
+     "y": 200,
+     "size": 70,
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "EN TODAS",
+     "y": 330,
+     "size": 100,
+     "color": "BLUE",
+     "at": [
+      "todas,"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "bola",
+   "img": "s_snowball",
+   "motion": "in",
+   "start": [
+    "Método"
+   ],
+   "yoff": 0.15,
+   "els": [
+    {
+     "k": "text",
+     "txt": "MÉTODO 1",
+     "y": 180,
+     "size": 46,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "BOLA DE NIEVE",
+     "y": 270,
+     "size": 88,
+     "color": "BLUE",
+     "at": [
+      "bola"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "EXTRA → LA DEUDA MÁS PEQUEÑA",
+     "y": 400,
+     "size": 40,
+     "bg": "AMBER",
+     "at": [
+      "extra"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "bola2",
+   "img": "s_snowball",
+   "motion": "pan_l",
+   "start": [
+    "Cuando"
+   ],
+   "yoff": 0.15,
+   "els": [
+    {
+     "k": "text",
+     "txt": "ESE PAGO SE SUMA",
+     "y": 200,
+     "size": 58,
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "AVANCES RÁPIDOS",
+     "y": 330,
+     "size": 72,
+     "color": "GREEN",
+     "at": [
+      "avances"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "aval",
+   "img": "s_avalanche",
+   "motion": "in",
+   "start": [
+    "Método",
+    1
+   ],
+   "yoff": 0.15,
+   "els": [
+    {
+     "k": "text",
+     "txt": "MÉTODO 2",
+     "y": 180,
+     "size": 46,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "AVALANCHA",
+     "y": 270,
+     "size": 100,
+     "color": "GREEN",
+     "at": [
+      "avalancha:"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "EXTRA → EL INTERÉS MÁS ALTO",
+     "y": 400,
+     "size": 40,
+     "color": "WHITE",
+     "bg": "RED",
+     "at": [
+      "alto."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "aval2",
+   "img": "s_avalanche",
+   "motion": "pan_r",
+   "start": [
+    "Tardas"
+   ],
+   "yoff": 0.15,
+   "els": [
+    {
+     "k": "text",
+     "txt": "TARDAS MÁS EN CERRAR LA PRIMERA",
+     "y": 200,
+     "size": 44,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "PAGAS MENOS INTERESES",
+     "y": 330,
+     "size": 66,
+     "color": "GREEN",
+     "at": [
+      "pagas"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "elegir",
+   "img": "s_hook",
+   "motion": "out",
+   "start": [
+    "¿Cuál"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿CUÁL ELEGIR?",
+     "y": 170,
+     "size": 70,
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "MOTIVACIÓN → BOLA DE NIEVE",
+     "y": 290,
+     "size": 42,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": [
+      "motivación,"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "CONSTANCIA → AVALANCHA",
+     "y": 400,
+     "size": 42,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": [
+      "constante,"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

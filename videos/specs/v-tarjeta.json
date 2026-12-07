@@ -1,0 +1,239 @@
+{
+ "script": "Tu banco gana cada vez que pagas solo el mínimo de tu tarjeta. Mira estas dos fechas. La fecha de corte: ahí se cierra tu mes y te llega el estado de cuenta. La fecha de pago: el último día para pagar. Si pagas el total del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras. Si pagas solo el mínimo, te cobran intereses sobre todo lo demás, y la deuda puede durar años. Hoy mismo: busca tus dos fechas en la app del banco y programa el pago del total. Y revisa las condiciones de tu tarjeta, porque cambian según el banco. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_promise",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "TU BANCO GANA",
+     "y": 190,
+     "size": 76,
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "txt": "SI PAGAS SOLO EL MÍNIMO",
+     "y": 320,
+     "size": 60,
+     "color": "RED",
+     "at": [
+      "mínimo"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "corte",
+   "img": "s_rule",
+   "motion": "pan_r",
+   "start": [
+    "La"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "DOS FECHAS",
+     "y": 170,
+     "size": 56,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "pill",
+     "txt": "FECHA DE CORTE: SE CIERRA EL MES",
+     "y": 290,
+     "size": 42,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "at": [
+      "corte:"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "FECHA DE PAGO: ÚLTIMO DÍA",
+     "y": 400,
+     "size": 42,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": [
+      "pago:"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "regla",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Si"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "PAGA EL TOTAL",
+     "y": 190,
+     "size": 74,
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "= 0 INTERESES EN COMPRAS",
+     "y": 320,
+     "size": 58,
+     "color": "GREEN",
+     "at": [
+      "intereses"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "minimo",
+   "img": "s_wait",
+   "motion": "out",
+   "start": [
+    "Si",
+    1
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "PAGAS SOLO EL MÍNIMO",
+     "y": 190,
+     "size": 58,
+     "color": "MUTED",
+     "at": "+0"
+    },
+    {
+     "k": "pop",
+     "txt": "INTERESES + AÑOS DE DEUDA",
+     "y": 320,
+     "size": 58,
+     "color": "RED",
+     "at": [
+      "demás,"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "accion",
+   "img": "s_tempt",
+   "motion": "in",
+   "start": [
+    "Hoy"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "HOY MISMO",
+     "y": 170,
+     "size": 60,
+     "color": "AMBER",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "BUSCA TUS 2 FECHAS EN LA APP",
+     "y": 280,
+     "size": 44,
+     "at": [
+      "busca"
+     ]
+    },
+    {
+     "k": "pill",
+     "txt": "PROGRAMA EL PAGO DEL TOTAL",
+     "y": 390,
+     "size": 44,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "at": [
+      "programa"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "img": "s_promise",
+   "motion": "pan_l",
+   "start": [
+    "revisa"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "OJO",
+     "y": 190,
+     "size": 70,
+     "color": "RED",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "LAS CONDICIONES CAMBIAN SEGÚN EL BANCO",
+     "y": 310,
+     "size": 40,
+     "at": "+0.6"
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}
