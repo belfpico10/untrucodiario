@@ -299,6 +299,24 @@
           "at": "2026-12-07T00:46:12+0000"
         }
       }
+    },
+    {
+      "topic_id": "t-deudas",
+      "title": "Deudas: bola de nieve vs avalancha",
+      "status": "edited",
+      "approved": false,
+      "video_file": "videos/t-deudas.mp4",
+      "audio_file": "audio/t-deudas.mp3",
+      "voice": "Google Chirp 3 HD es-US Orus",
+      "duration_s": 49,
+      "caption": "El banco gana mientras no sabes cuál deuda pagar primero 👇\nHaz la lista, paga el mínimo en todas y elige:\n❄️ Bola de nieve: el extra a la más pequeña.\n🏔️ Avalancha: el extra a la de mayor interés (la que más ahorra).\n📲 Envíaselo a ese amigo que paga un poquito de cada tarjeta y no avanza.\n💬 ¿Cuál vas a usar? BOLA o AVALANCHA.",
+      "hashtags": [
+        "#deudas",
+        "#finanzaspersonales",
+        "#educacionfinanciera",
+        "#ahorro",
+        "#dinero"
+      ]
     }
   ]
 }
