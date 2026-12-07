@@ -34,8 +34,8 @@
   {
    "slug": "serie_dia1",
    "slot": "mediodia",
-   "approved": true,
-   "status": "listo",
+   "approved": false,
+   "status": "reemplazado",
    "caption": "Día 1 de 7 para ordenar tu dinero: la radiografía de tus gastos 👇\nEsta semana anota TODO lo que gastas, hasta el café.\nOrdénalo en 5 sobres: vivienda, comida, transporte, gustos y ahorro.\n📥 Plantilla gratis en el enlace de mi perfil.\n📲 Envíaselo a ese amigo que nunca sabe en qué se le fue el sueldo.\n💬 Escribe \"DÍA 1\" si te unes al reto.\n📌 Guárdalo: mañana, el día 2.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
    "slides": [
     "carruseles/out/serie_dia1_1.png",
@@ -46,13 +46,14 @@
     "carruseles/out/serie_dia1_6.png",
     "carruseles/out/serie_dia1_7.png",
     "carruseles/out/serie_dia1_8.png"
-   ]
+   ],
+   "nota": "se convierte en Reel con voz (decisión del dueño 2026-12-07)"
   },
   {
    "slug": "serie_dia2",
    "slot": "mediodia",
-   "approved": true,
-   "status": "listo",
+   "approved": false,
+   "status": "reemplazado",
    "caption": "Día 2 de 7: estás pagando por algo que no usas 👇\nRevisa hoy estos 5 cobros: streaming, apps, gimnasio, nube y seguros duplicados.\n📲 Envíaselo a ese amigo que tiene 4 apps de streaming.\n💬 ¿Cuántas suscripciones encontraste? Responde con un número.\n📌 Guárdalo: mañana, el día 3.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
    "slides": [
     "carruseles/out/serie_dia2_1.png",
@@ -63,13 +64,14 @@
     "carruseles/out/serie_dia2_6.png",
     "carruseles/out/serie_dia2_7.png",
     "carruseles/out/serie_dia2_8.png"
-   ]
+   ],
+   "nota": "se convierte en Reel con voz (decisión del dueño 2026-12-07)"
   },
   {
    "slug": "serie_dia3",
    "slot": "mediodia",
-   "approved": true,
-   "status": "listo",
+   "approved": false,
+   "status": "reemplazado",
    "caption": "Día 3 de 7: tu sueldo en 5 sobres 👇\nVivienda · Comida · Transporte · Gustos · Ahorro.\nCuando un sobre se vacía, ese gasto se acaba hasta el próximo mes.\n📥 La plantilla gratis ya trae los 5 sobres (enlace en mi perfil).\n📲 Envíaselo a ese amigo que llega a fin de mes sin un centavo.\n💬 ¿Qué sobre se te vacía primero?\n📌 Guárdalo: mañana, el día 4.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
    "slides": [
     "carruseles/out/serie_dia3_1.png",
@@ -80,13 +82,14 @@
     "carruseles/out/serie_dia3_6.png",
     "carruseles/out/serie_dia3_7.png",
     "carruseles/out/serie_dia3_8.png"
-   ]
+   ],
+   "nota": "se convierte en Reel con voz (decisión del dueño 2026-12-07)"
   },
   {
    "slug": "serie_dia4",
    "slot": "mediodia",
-   "approved": true,
-   "status": "listo",
+   "approved": false,
+   "status": "reemplazado",
    "caption": "Día 4 de 7: si ahorras lo que te sobra, nunca vas a ahorrar 👇\nPágate primero: separa tu ahorro el día de cobro y vive con el resto.\n📲 Envíaselo a ese amigo que dice “ahorro lo que me sobre”.\n💬 ¿Ya ahorras automático? Responde: SÍ o AÚN NO.\n📌 Guárdalo: mañana, el día 5.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
    "slides": [
     "carruseles/out/serie_dia4_1.png",
@@ -97,13 +100,14 @@
     "carruseles/out/serie_dia4_6.png",
     "carruseles/out/serie_dia4_7.png",
     "carruseles/out/serie_dia4_8.png"
-   ]
+   ],
+   "nota": "se convierte en Reel con voz (decisión del dueño 2026-12-07)"
   },
   {
    "slug": "serie_dia5",
    "slot": "mediodia",
-   "approved": true,
-   "status": "listo",
+   "approved": false,
+   "status": "reemplazado",
    "caption": "Día 5 de 7: ¿cuántos meses aguantarías sin sueldo? 👇\nTu fondo de emergencia: de 3 a 6 meses de gastos esenciales.\nEjemplo: si tus esenciales son $600 al mes, tu meta va de $1.800 a $3.600.\n📲 Envíaselo a ese amigo que no tiene un colchón para imprevistos.\n💬 ¿Cuántos meses tienes hoy? Responde con un número.\n📌 Guárdalo: mañana, el día 6.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
    "slides": [
     "carruseles/out/serie_dia5_1.png",
@@ -114,13 +118,14 @@
     "carruseles/out/serie_dia5_6.png",
     "carruseles/out/serie_dia5_7.png",
     "carruseles/out/serie_dia5_8.png"
-   ]
+   ],
+   "nota": "se convierte en Reel con voz (decisión del dueño 2026-12-07)"
   },
   {
    "slug": "serie_dia6",
    "slot": "mediodia",
-   "approved": true,
-   "status": "listo",
+   "approved": false,
+   "status": "reemplazado",
    "caption": "Día 6 de 7: deudas, ¿cuál pagas primero? 👇\n❄️ Bola de nieve: el extra a la más pequeña.\n🏔️ Avalancha: el extra a la de mayor interés.\n📲 Envíaselo a ese amigo que no sabe por cuál deuda empezar.\n💬 ¿Cuál vas a usar? Responde: BOLA o AVALANCHA.\n📌 Guárdalo: mañana, el último día.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
    "slides": [
     "carruseles/out/serie_dia6_1.png",
@@ -131,13 +136,14 @@
     "carruseles/out/serie_dia6_6.png",
     "carruseles/out/serie_dia6_7.png",
     "carruseles/out/serie_dia6_8.png"
-   ]
+   ],
+   "nota": "se convierte en Reel con voz (decisión del dueño 2026-12-07)"
   },
   {
    "slug": "serie_dia7",
    "slot": "mediodia",
-   "approved": true,
-   "status": "listo",
+   "approved": false,
+   "status": "reemplazado",
    "caption": "Día 7 de 7: metas y revisión mensual 👇\nMetas con número y fecha + 20 minutos al mes para revisar tus sobres.\nResumen de la serie: radiografía, suscripciones, sobres, págate primero, fondo de emergencia, deudas y metas.\n📥 Plantilla gratis en el enlace de mi perfil.\n📲 Envíaselo a ese amigo que empezó la serie contigo.\n💬 ¿Completaste los 7 días? Escribe \"LISTO\".\n📌 Guarda la serie completa.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
    "slides": [
     "carruseles/out/serie_dia7_1.png",
@@ -148,7 +154,8 @@
     "carruseles/out/serie_dia7_6.png",
     "carruseles/out/serie_dia7_7.png",
     "carruseles/out/serie_dia7_8.png"
-   ]
+   ],
+   "nota": "se convierte en Reel con voz (decisión del dueño 2026-12-07)"
   },
   {
    "slug": "dos_min",
