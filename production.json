@@ -272,6 +272,33 @@
           "at": "2026-12-06T23:03:30+0000"
         }
       }
+    },
+    {
+      "topic_id": "c-unidad",
+      "title": "Carrusel: unidad",
+      "format": "carrusel",
+      "status": "published",
+      "approved": true,
+      "video_file": null,
+      "slides": [
+        "carruseles/out/unidad_1.png",
+        "carruseles/out/unidad_2.png",
+        "carruseles/out/unidad_3.png",
+        "carruseles/out/unidad_4.png",
+        "carruseles/out/unidad_5.png",
+        "carruseles/out/unidad_6.png",
+        "carruseles/out/unidad_7.png",
+        "carruseles/out/unidad_8.png"
+      ],
+      "caption": "El paquete grande no siempre es más barato 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18164087857506090",
+          "permalink": "https://www.instagram.com/p/DgoLHrokkjL/",
+          "at": "2026-12-07T00:46:12+0000"
+        }
+      }
     }
   ]
 }

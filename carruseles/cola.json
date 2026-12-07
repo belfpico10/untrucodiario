@@ -174,7 +174,7 @@
     {
       "slug": "unidad",
       "approved": true,
-      "status": "listo",
+      "status": "publicado",
       "caption": "El paquete grande no siempre es más barato 👇\nCompara el precio por unidad: precio ÷ cantidad.\nEn el ejemplo, el de 1 kg sale más caro por cada 100 g.\n💬 ¿Revisas el precio por unidad? Responde: SÍ o NUNCA.\n📌 Guárdalo para tu próxima compra.\n\n#ahorro #finanzaspersonales #supermercado #consejos #dinero",
       "slides": [
         "carruseles/out/unidad_1.png",
@@ -186,7 +186,20 @@
         "carruseles/out/unidad_7.png",
         "carruseles/out/unidad_8.png"
       ],
-      "slot": "noche"
+      "slot": "noche",
+      "media_id": "18164087857506090",
+      "permalink": "https://www.instagram.com/p/DgoLHrokkjL/",
+      "at": "2026-12-07T00:46:12+0000",
+      "drive_ids": [
+        "1T0MZYQkVbdCy7OVcy9flSsqtpUpuzzvJ",
+        "1jD_-M1VlFNlmdsLrrZ2kB0QD47viWLTi",
+        "1jH7Wk-_CSUTJQxeGh21UeDKYMVV03Nen",
+        "10kQDy0-5RwYQIHrPRbxAB0N41HgPbFEy",
+        "1ajhZzo-9FS868esSRuSgix2jBcRjItlK",
+        "1-CGxn6f6vDhVVsTMEbN-X3WOwZmRuSxM",
+        "1DGYgnS0-sLdsHYz0W_MKAldIQ02YXg5W",
+        "1YC5nEBsuUJHDKlJc9kEsY-jF7LdyWl5I"
+      ]
     },
     {
       "slug": "r_unidad",
