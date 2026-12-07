@@ -1,0 +1,311 @@
+{
+ "script": "¿Cuántos meses aguantarías sin sueldo? Si la respuesta es cero, un imprevisto te endeuda. Día cinco de siete: tu fondo de emergencia. Es dinero solo para imprevistos: una enfermedad, quedarte sin trabajo, una reparación urgente. La recomendación habitual es de tres a seis meses de tus gastos esenciales. Por ejemplo, si gastas seiscientos dólares al mes en lo esencial, tu meta va de mil ochocientos a tres mil seiscientos. Guárdalo en una cuenta aparte, que puedas sacar rápido. Primera meta: un mes. Luego tres, luego seis. Mañana, día seis: cuál deuda pagar primero. Envíaselo a ese amigo que no tiene un colchón para imprevistos. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_wait",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "pill",
+     "txt": "DÍA 5 DE 7",
+     "at": 0.05,
+     "size": 44,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿CUÁNTOS MESES AGUANTARÍAS",
+     "at": 0.3,
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "SIN SUELDO?",
+     "at": [
+      "sueldo?"
+     ],
+     "size": 64,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cero",
+   "img": "s_tempt",
+   "motion": "in",
+   "start": [
+    "Si"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "SI LA RESPUESTA ES 0",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pop",
+     "txt": "UN IMPREVISTO TE ENDEUDA",
+     "at": [
+      "imprevisto"
+     ],
+     "size": 66,
+     "color": "RED",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "que",
+   "img": "s_umbrella",
+   "motion": "pan_r",
+   "start": [
+    "Día"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "FONDO DE EMERGENCIA",
+     "at": "+0",
+     "size": 62,
+     "color": "BLUE",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "ENFERMEDAD · DESPIDO · REPARACIÓN",
+     "at": [
+      "enfermedad,"
+     ],
+     "size": 42,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "cuanto",
+   "img": "s_rule",
+   "motion": "in",
+   "start": [
+    "La"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "CUÁNTO",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pop",
+     "txt": "3 A 6 MESES",
+     "at": [
+      "tres"
+     ],
+     "size": 80,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "de gastos esenciales",
+     "at": [
+      "esenciales."
+     ],
+     "size": 46,
+     "color": "MUTED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "ej",
+   "img": "s_example",
+   "motion": "pan_l",
+   "start": [
+    "Por"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "EJEMPLO: $600 AL MES",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 190
+    },
+    {
+     "k": "pill",
+     "txt": "META: $1.800 A $3.600",
+     "at": [
+      "mil"
+     ],
+     "size": 50,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "donde",
+   "img": "s_promise",
+   "motion": "out",
+   "start": [
+    "Guárdalo"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "CUENTA APARTE",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pill",
+     "txt": "1 MES → 3 → 6",
+     "at": [
+      "Primera"
+     ],
+     "size": 54,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "manana",
+   "img": "s_promise",
+   "motion": "out",
+   "start": [
+    "Mañana,"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "MAÑANA · DÍA 6 DE 7",
+     "at": "+0",
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "¿CUÁL DEUDA PRIMERO?",
+     "at": [
+      "día"
+     ],
+     "size": 58,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "at": [
+      "amigo"
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "SIN COLCHÓN PARA IMPREVISTOS",
+     "at": [
+      "colchón"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

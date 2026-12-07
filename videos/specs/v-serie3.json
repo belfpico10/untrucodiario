@@ -1,0 +1,327 @@
+{
+ "script": "Tu sueldo no se acaba: se reparte sin plan. Día tres de siete: tu sueldo en cinco sobres. Vivienda, comida, transporte, gustos y ahorro. Cada sobre tiene un trabajo. El día que cobras, primero llenas el ahorro, luego lo fijo, y lo que queda va a gustos. Pueden ser cuentas separadas, una hoja de cálculo o sobres de verdad. La regla: si un sobre se acaba, ese gasto se acaba hasta el próximo mes. No le quites a otro, salvo una emergencia real. Usa lo que anotaste el día uno para decidir cuánto va en cada sobre. Mañana, día cuatro: por qué nunca te sobra para ahorrar. Envíaselo a ese amigo que llega a fin de mes sin un centavo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_wait",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "pill",
+     "txt": "DÍA 3 DE 7",
+     "at": 0.05,
+     "size": 44,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "TU SUELDO NO SE ACABA",
+     "at": 0.3,
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "SE REPARTE SIN PLAN",
+     "at": [
+      "reparte"
+     ],
+     "size": 64,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "sobres",
+   "img": "s_promise",
+   "motion": "pan_r",
+   "start": [
+    "Vivienda,"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "5 SOBRES",
+     "at": "+0",
+     "size": 70,
+     "color": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "VIVIENDA · COMIDA · TRANSPORTE",
+     "at": "+0.3",
+     "size": 44,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "GUSTOS · AHORRO",
+     "at": [
+      "gustos"
+     ],
+     "size": 44,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "orden",
+   "img": "s_rule",
+   "motion": "in",
+   "start": [
+    "El"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "EL DÍA QUE COBRAS",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "1. AHORRO  2. LO FIJO",
+     "at": [
+      "primero"
+     ],
+     "size": 44,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "3. LO QUE QUEDA → GUSTOS",
+     "at": [
+      "queda"
+     ],
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "como",
+   "img": "s_prompt",
+   "motion": "pan_l",
+   "start": [
+    "Pueden"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿DÓNDE?",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "CUENTAS · HOJA DE CÁLCULO · SOBRES",
+     "at": [
+      "cuentas"
+     ],
+     "size": 40,
+     "color": "BLUE",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "regla",
+   "img": "s_wait",
+   "motion": "in",
+   "start": [
+    "La"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "LA REGLA",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pop",
+     "txt": "SI SE ACABA, SE ACABA",
+     "at": [
+      "acaba,"
+     ],
+     "size": 70,
+     "color": "RED",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "salvo una emergencia real",
+     "at": [
+      "emergencia"
+     ],
+     "size": 44,
+     "color": "MUTED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "dia1",
+   "img": "s_example",
+   "motion": "out",
+   "start": [
+    "Usa"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "USA TU RADIOGRAFÍA",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "DEL DÍA 1",
+     "at": "+0.4",
+     "size": 60,
+     "color": "BLUE",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "manana",
+   "img": "s_promise",
+   "motion": "out",
+   "start": [
+    "Mañana,"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "MAÑANA · DÍA 4 DE 7",
+     "at": "+0",
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "POR QUÉ NO TE SOBRA",
+     "at": [
+      "día"
+     ],
+     "size": 58,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "at": [
+      "amigo"
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "QUE LLEGA A FIN DE MES SIN NADA",
+     "at": [
+      "llega"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

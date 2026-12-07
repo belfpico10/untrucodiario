@@ -1,0 +1,329 @@
+{
+ "script": "Tu sueldo se va en gastos que ni recuerdas, y por eso no te alcanza. Día uno de siete para ordenar tu dinero: la radiografía de tus gastos. El reto: durante siete días, anota todo lo que gastas, apenas lo gastas. Fecha, qué fue y cuánto. Sí, también el café y el pasaje. Usa la plantilla gratis del enlace de mi perfil, o las notas del celular. Al final de la semana, suma por categoría: vivienda, comida, transporte, gustos y ahorro. Casi siempre hay una mucho más alta de lo que creías. Hoy no te juzgues: solo mira. Mañana, día dos: los cobros que pagas sin darte cuenta. Envíaselo a ese amigo que nunca sabe en qué se le fue el sueldo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_wait",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "pill",
+     "txt": "DÍA 1 DE 7",
+     "at": 0.05,
+     "size": 44,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "TU SUELDO SE VA",
+     "at": 0.3,
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "EN GASTOS QUE NI RECUERDAS",
+     "at": [
+      "recuerdas,"
+     ],
+     "size": 64,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "rx",
+   "img": "s_promise",
+   "motion": "pan_r",
+   "start": [
+    "Día"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "LA RADIOGRAFÍA",
+     "at": "+0",
+     "size": 66,
+     "color": "BLUE",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "DE TUS GASTOS",
+     "at": "+0.4",
+     "size": 66,
+     "color": "BLUE",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "reto",
+   "img": "s_prompt",
+   "motion": "in",
+   "start": [
+    "El"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "EL RETO: 7 DÍAS",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "ANOTA TODO, APENAS LO GASTAS",
+     "at": [
+      "anota"
+     ],
+     "size": 44,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "FECHA · QUÉ FUE · CUÁNTO",
+     "at": [
+      "Fecha,"
+     ],
+     "size": 48,
+     "color": "MUTED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "donde",
+   "img": "s_tempt",
+   "motion": "pan_l",
+   "start": [
+    "Usa"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿DÓNDE ANOTAR?",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "PLANTILLA GRATIS EN MI PERFIL",
+     "at": [
+      "plantilla"
+     ],
+     "size": 44,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "o las notas del celular",
+     "at": [
+      "notas"
+     ],
+     "size": 46,
+     "color": "MUTED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "suma",
+   "img": "s_example",
+   "motion": "in",
+   "start": [
+    "Al"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "SUMA POR CATEGORÍA",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "VIVIENDA · COMIDA · TRANSPORTE",
+     "at": [
+      "vivienda,"
+     ],
+     "size": 44,
+     "color": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "GUSTOS · AHORRO",
+     "at": [
+      "gustos"
+     ],
+     "size": 44,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "mira",
+   "img": "s_wait",
+   "motion": "out",
+   "start": [
+    "Hoy"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "HOY NO TE JUZGUES",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pop",
+     "txt": "SOLO MIRA",
+     "at": [
+      "mira."
+     ],
+     "size": 80,
+     "color": "GREEN",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "manana",
+   "img": "s_promise",
+   "motion": "out",
+   "start": [
+    "Mañana,"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "MAÑANA · DÍA 2 DE 7",
+     "at": "+0",
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "COBROS QUE NO VES",
+     "at": [
+      "día"
+     ],
+     "size": 58,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "at": [
+      "amigo"
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "QUE NO SABE EN QUÉ SE LE FUE",
+     "at": [
+      "nunca"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

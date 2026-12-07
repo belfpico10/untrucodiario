@@ -1,0 +1,333 @@
+{
+ "script": "Si ahorras lo que te sobra, nunca vas a ahorrar. Día cuatro de siete: págate primero. Siempre aparece un gasto, y a fin de mes no queda nada. Por eso el ahorro va primero: apenas cobras, lo separas, y vives con el resto. Tres pasos. Uno: elige un monto fijo, aunque sea pequeño. Dos: hazlo automático, con una transferencia programada el día de cobro. Tres: mándalo a otra cuenta que no veas todos los días. Si no te alcanza, empieza con poco y súbelo con cada aumento. Mañana, día cinco: cuántos meses aguantarías sin sueldo. Envíaselo a ese amigo que dice que ahorra lo que le sobra. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_hook",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "pill",
+     "txt": "DÍA 4 DE 7",
+     "at": 0.05,
+     "size": 44,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "SI AHORRAS LO QUE TE SOBRA",
+     "at": 0.3,
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "NUNCA VAS A AHORRAR",
+     "at": [
+      "nunca"
+     ],
+     "size": 64,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "regla",
+   "img": "s_rule",
+   "motion": "pan_r",
+   "start": [
+    "Día"
+   ],
+   "els": [
+    {
+     "k": "pop",
+     "txt": "PÁGATE PRIMERO",
+     "at": [
+      "págate"
+     ],
+     "size": 80,
+     "color": "GREEN",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "siempre aparece un gasto",
+     "at": [
+      "Siempre"
+     ],
+     "size": 46,
+     "color": "MUTED",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "separa",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "Por"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "APENAS COBRAS",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "SEPARAS EL AHORRO",
+     "at": [
+      "separas,"
+     ],
+     "size": 48,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "y vives con el resto",
+     "at": [
+      "resto."
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "p1",
+   "img": "s_prompt",
+   "motion": "in",
+   "start": [
+    "Tres"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "3 PASOS",
+     "at": "+0",
+     "size": 66,
+     "color": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "1. MONTO FIJO",
+     "at": [
+      "Uno:"
+     ],
+     "size": 52,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "2. AUTOMÁTICO EL DÍA DE COBRO",
+     "at": [
+      "Dos:"
+     ],
+     "size": 46,
+     "color": "INK",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "p3",
+   "img": "s_tempt",
+   "motion": "pan_l",
+   "start": [
+    "Tres:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "3. OTRA CUENTA",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "que no veas todos los días",
+     "at": [
+      "veas"
+     ],
+     "size": 46,
+     "color": "MUTED",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "poco",
+   "img": "s_umbrella",
+   "motion": "out",
+   "start": [
+    "Si"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿NO TE ALCANZA?",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "EMPIEZA CON POCO",
+     "at": [
+      "empieza"
+     ],
+     "size": 50,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "y súbelo con cada aumento",
+     "at": [
+      "súbelo"
+     ],
+     "size": 46,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "manana",
+   "img": "s_promise",
+   "motion": "out",
+   "start": [
+    "Mañana,"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "MAÑANA · DÍA 5 DE 7",
+     "at": "+0",
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "TU FONDO DE EMERGENCIA",
+     "at": [
+      "día"
+     ],
+     "size": 58,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "at": [
+      "amigo"
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "QUE AHORRA “LO QUE SOBRA”",
+     "at": [
+      "dice"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

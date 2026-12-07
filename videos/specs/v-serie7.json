@@ -1,0 +1,311 @@
+{
+ "script": "Quiero ahorrar no es una meta, y por eso nunca llegas. Día siete de siete. Una meta tiene número y fecha: por ejemplo, mil ochocientos dólares de fondo de emergencia para junio. Divide entre los meses y sabrás cuánto separar cada vez que cobras. Y agenda una revisión mensual de veinte minutos: compara tus sobres con lo que gastaste, mira dónde te pasaste y ajusta el próximo mes. Ponla en el calendario, el día después de cobrar. Celebra cada avance, aunque sea pequeño. Ya tienes los siete pasos: radiografía, suscripciones, sobres, págate primero, fondo, deudas y metas. Envíaselo a ese amigo que necesita ordenar su dinero. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_wait",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "pill",
+     "txt": "DÍA 7 DE 7",
+     "at": 0.05,
+     "size": 44,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "“QUIERO AHORRAR”",
+     "at": 0.3,
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "NO ES UNA META",
+     "at": [
+      "meta,"
+     ],
+     "size": 64,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "meta",
+   "img": "s_rule",
+   "motion": "pan_r",
+   "start": [
+    "Una"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "NÚMERO + FECHA",
+     "at": "+0",
+     "size": 66,
+     "color": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "$1.800 PARA JUNIO",
+     "at": [
+      "ochocientos"
+     ],
+     "size": 50,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "ejemplo ilustrativo",
+     "at": "+0.5",
+     "size": 40,
+     "color": "MUTED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "divide",
+   "img": "s_example",
+   "motion": "in",
+   "start": [
+    "Divide"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "DIVIDE ENTRE LOS MESES",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "= LO QUE SEPARAS AL COBRAR",
+     "at": [
+      "separar"
+     ],
+     "size": 46,
+     "color": "BLUE",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "rev",
+   "img": "s_prompt",
+   "motion": "in",
+   "start": [
+    "Y"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "REVISIÓN MENSUAL",
+     "at": "+0",
+     "size": 60,
+     "color": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "20 MINUTOS",
+     "at": [
+      "veinte"
+     ],
+     "size": 50,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "compara · mira · ajusta",
+     "at": [
+      "compara"
+     ],
+     "size": 46,
+     "color": "MUTED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cal",
+   "img": "s_wait",
+   "motion": "pan_l",
+   "start": [
+    "Ponla"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "EN EL CALENDARIO",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "EL DÍA DESPUÉS DE COBRAR",
+     "at": [
+      "después"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "CELEBRA CADA AVANCE",
+     "at": [
+      "Celebra"
+     ],
+     "size": 60,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "resumen",
+   "img": "s_promise",
+   "motion": "out",
+   "start": [
+    "Ya"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "SERIE COMPLETA",
+     "at": "+0",
+     "size": 46,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "GASTOS · SUSCRIPCIONES · SOBRES",
+     "at": [
+      "radiografía,"
+     ],
+     "size": 40,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "PÁGATE · FONDO · DEUDAS · METAS",
+     "at": [
+      "págate"
+     ],
+     "size": 40,
+     "color": "INK",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "at": [
+      "amigo"
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "QUE NECESITA ORDENAR SU DINERO",
+     "at": [
+      "necesita"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}

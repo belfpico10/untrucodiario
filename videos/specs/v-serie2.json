@@ -1,0 +1,282 @@
+{
+ "script": "Estás pagando cada mes por algo que no usas. Día dos de siete. Abre tu estado de cuenta y busca estos cinco cobros: streaming, apps y juegos, gimnasio, almacenamiento en la nube y seguros duplicados. Márcalos: lo uso o no lo uso. Lo que no usas, cancélalo hoy, no después. Para que no vuelva a pasar: cuando aceptes una prueba gratis, pon una alarma dos días antes de que empiece a cobrar. Y lo que ahorres, muévelo al ahorro, para que no se pierda en otros gastos. Mañana, día tres: tu sueldo en cinco sobres. Envíaselo a ese amigo que tiene cuatro apps de streaming. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_tempt",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "pill",
+     "txt": "DÍA 2 DE 7",
+     "at": 0.05,
+     "size": 44,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "ESTÁS PAGANDO CADA MES",
+     "at": 0.3,
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "POR ALGO QUE NO USAS",
+     "at": [
+      "usas."
+     ],
+     "size": 64,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cinco",
+   "img": "s_example",
+   "motion": "in",
+   "start": [
+    "Abre"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "BUSCA 5 COBROS",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "STREAMING · APPS · GIMNASIO",
+     "at": [
+      "streaming,"
+     ],
+     "size": 44,
+     "color": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "NUBE · SEGUROS DUPLICADOS",
+     "at": [
+      "nube"
+     ],
+     "size": 44,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "marca",
+   "img": "s_prompt",
+   "motion": "pan_r",
+   "start": [
+    "Márcalos:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿LO USO O NO LO USO?",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pop",
+     "txt": "CANCÉLALO HOY",
+     "at": [
+      "cancélalo"
+     ],
+     "size": 74,
+     "color": "RED",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "alarma",
+   "img": "s_wait",
+   "motion": "in",
+   "start": [
+    "Para"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿PRUEBA GRATIS?",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pill",
+     "txt": "ALARMA 2 DÍAS ANTES DEL COBRO",
+     "at": [
+      "alarma"
+     ],
+     "size": 42,
+     "color": "WHITE",
+     "bg": "AMBER",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "ahorro",
+   "img": "s_umbrella",
+   "motion": "out",
+   "start": [
+    "Y"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "LO QUE AHORRES",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pop",
+     "txt": "AL AHORRO",
+     "at": [
+      "ahorro,"
+     ],
+     "size": 80,
+     "color": "GREEN",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "manana",
+   "img": "s_promise",
+   "motion": "out",
+   "start": [
+    "Mañana,"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "MAÑANA · DÍA 3 DE 7",
+     "at": "+0",
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "TU SUELDO EN 5 SOBRES",
+     "at": [
+      "día"
+     ],
+     "size": 58,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "at": [
+      "amigo"
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "QUE TIENE 4 APPS DE STREAMING",
+     "at": [
+      "tiene"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": [
+      "cada",
+      -1
+     ]
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.6"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  }
+ ]
+}
