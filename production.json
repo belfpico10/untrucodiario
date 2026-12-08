@@ -335,6 +335,24 @@
           "at": "2026-12-07T17:26:56+0000"
         }
       }
+    },
+    {
+      "topic_id": "r-v-serie2",
+      "title": "Reel: v-serie2",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-serie2.mp4",
+      "slides": [],
+      "caption": "Día 2 de 7 · Estás pagando cada mes por algo que no usas 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "17897945985436782",
+          "permalink": "https://www.instagram.com/reel/DgsivCaTrEe/",
+          "at": "2026-12-08T17:30:22+0000"
+        }
+      }
     }
   ]
 }

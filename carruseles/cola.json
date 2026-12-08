@@ -232,11 +232,17 @@
       "formato": "reel",
       "fecha": "2026-12-08",
       "approved": true,
-      "status": "listo",
+      "status": "publicado",
       "video": "videos/ig/v-serie2.mp4",
       "voz": "Google Chirp3 HD Orus",
       "caption": "Día 2 de 7 · Estás pagando cada mes por algo que no usas 👇\nRevisa hoy estos 5 cobros: streaming, apps, gimnasio, nube y seguros duplicados.\n📲 Envíaselo a ese amigo que tiene 4 apps de streaming.\n💬 ¿Cuántas suscripciones encontraste? Responde con un número.\n📌 Guárdalo: mañana, el día 3.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
-      "aprobado_por": "dueño 2026-12-07"
+      "aprobado_por": "dueño 2026-12-07",
+      "media_id": "17897945985436782",
+      "permalink": "https://www.instagram.com/reel/DgsivCaTrEe/",
+      "at": "2026-12-08T17:30:22+0000",
+      "drive_ids": [
+        "1wsa-VVBLermAptiUb3bemWv_NevTMi_A"
+      ]
     },
     {
       "slug": "v-serie3",
