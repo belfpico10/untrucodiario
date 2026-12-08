@@ -27,3 +27,5 @@ Fuentes: datos propios (Analista) + referentes (investigacion/referentes_2026-12
 4. **Advertencia corta** (qué hace perder el beneficio).
 5. **Cierre**: frase redonda + "Envíaselo a ese amigo que…" + **pregunta concreta de una palabra** como ÚLTIMA línea hablada (después del "Sígueme").
 6. Duración 55-65 s. Priorizar temas de banco, tarjeta, préstamos y deudas; las curiosidades sin acción no despegan.
+7. **Palabra clave en comentarios** con recompensa concreta ("Comenta PLANTILLA y te la envío por DM") cuando haya un recurso que entregar; requiere respuesta automática por DM.
+8. Gancho alternativo: creencia común + giro en ≤7 s ("Te dijeron que… ¿Y si eso era la trampa?"). Dato local traducido a dinero del espectador.

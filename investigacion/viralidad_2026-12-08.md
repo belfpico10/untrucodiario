@@ -45,3 +45,9 @@ Frase prohibida → ejemplo con números ($5.000, 3 años, 30 %) → la frase co
 - Vistas, retención y envíos de NUESTROS Reels: el token actual no tiene `instagram_manage_insights`. Sin eso no sabemos si el problema es que no nos recomiendan (alcance) o que la gente se va en los primeros segundos (retención).
 - Si la cuenta está habilitada para recomendaciones: lo ve el dueño en Configuración → Estado de la cuenta.
 - El formato visual de sus videos (no se puede capturar el video).
+
+## Referencia 2: @felivega.official — reel DggJzici-i1 (consultado 2026-12-08)
+- 53,8 s · 62.563 reproducciones · 2.824 me gusta (4,5 %) · 191 comentarios, casi todos la palabra "Rueda" · ~4 días publicado · cuenta verificada.
+- Estructura: 0-5 s creencia común ("Te dijeron que el camino seguro era estudiar…") → 5-7 s giro ("¿Y si ese camino era la trampa?") → concepto con nombre ("la carrera de la rata") → dato LOCAL con fuente y traducido a dinero (Chile, Fundación SOL: ~40 años cotizando → menos de un tercio del sueldo; "si ganabas 1.000.000, te jubilas con menos de 300.000") → villano = el sistema/colegio → salida → **"Comenta RUEDA y te muestro…"** + "Envíaselo a ese amigo que sigue corriendo en la rueda" → pregunta en el copy.
+- Lo nuevo frente a la referencia 1: CTA de **palabra clave en comentarios con recompensa** (genera la mayoría de comentarios) y dato local de un país concreto.
+- No se pudo ver el video (el CDN de Instagram está bloqueado por el proxy); formato visual desconocido.
