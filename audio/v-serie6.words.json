@@ -1,759 +1,945 @@
 {
  "words": [
   {
-   "text": "El",
+   "text": "Dos",
    "start": 0.0,
    "end": 1.0,
    "type": "word"
   },
   {
-   "text": "banco",
+   "text": "personas",
    "start": 1.0,
    "end": 1.1,
    "type": "word"
   },
   {
-   "text": "gana",
+   "text": "deben",
    "start": 1.1,
-   "end": 1.6,
+   "end": 1.5,
    "type": "word"
   },
   {
-   "text": "cada",
-   "start": 1.6,
+   "text": "lo",
+   "start": 1.5,
+   "end": 1.8,
+   "type": "word"
+  },
+  {
+   "text": "mismo,",
+   "start": 1.8,
    "end": 1.9,
    "type": "word"
   },
   {
-   "text": "mes",
+   "text": "y",
    "start": 1.9,
-   "end": 2.1,
-   "type": "word"
-  },
-  {
-   "text": "que",
-   "start": 2.1,
-   "end": 2.3,
-   "type": "word"
-  },
-  {
-   "text": "no",
-   "start": 2.3,
-   "end": 2.6,
-   "type": "word"
-  },
-  {
-   "text": "sabes",
-   "start": 2.6,
-   "end": 2.9,
-   "type": "word"
-  },
-  {
-   "text": "cuál",
-   "start": 2.9,
-   "end": 3.3,
-   "type": "word"
-  },
-  {
-   "text": "deuda",
-   "start": 3.3,
-   "end": 3.6,
-   "type": "word"
-  },
-  {
-   "text": "pagar",
-   "start": 3.6,
-   "end": 3.8,
-   "type": "word"
-  },
-  {
-   "text": "primero.",
-   "start": 3.8,
-   "end": 4.1,
-   "type": "word"
-  },
-  {
-   "text": "Día",
-   "start": 4.1,
-   "end": 5.4,
-   "type": "word"
-  },
-  {
-   "text": "seis",
-   "start": 5.4,
-   "end": 5.8,
-   "type": "word"
-  },
-  {
-   "text": "de",
-   "start": 5.8,
-   "end": 5.9,
-   "type": "word"
-  },
-  {
-   "text": "siete.",
-   "start": 5.9,
-   "end": 6.0,
-   "type": "word"
-  },
-  {
-   "text": "Haz",
-   "start": 6.0,
-   "end": 7.1,
+   "end": 2.4,
    "type": "word"
   },
   {
    "text": "una",
-   "start": 7.1,
-   "end": 7.2,
+   "start": 2.4,
+   "end": 2.9,
    "type": "word"
   },
   {
-   "text": "lista:",
-   "start": 7.2,
-   "end": 7.3,
+   "text": "paga",
+   "start": 2.9,
+   "end": 3.2,
    "type": "word"
   },
   {
-   "text": "cuánto",
-   "start": 7.3,
-   "end": 8.3,
+   "text": "menos",
+   "start": 3.2,
+   "end": 3.3,
    "type": "word"
   },
   {
-   "text": "debes",
-   "start": 8.3,
-   "end": 8.5,
+   "text": "intereses.",
+   "start": 3.3,
+   "end": 3.9,
    "type": "word"
   },
   {
-   "text": "y",
-   "start": 8.5,
-   "end": 8.8,
+   "text": "La",
+   "start": 3.9,
+   "end": 4.6,
    "type": "word"
   },
   {
-   "text": "qué",
-   "start": 8.8,
-   "end": 9.2,
+   "text": "diferencia",
+   "start": 4.6,
+   "end": 4.9,
    "type": "word"
   },
   {
-   "text": "interés",
-   "start": 9.2,
-   "end": 9.5,
-   "type": "word"
-  },
-  {
-   "text": "te",
-   "start": 9.5,
-   "end": 9.7,
-   "type": "word"
-  },
-  {
-   "text": "cobra",
-   "start": 9.7,
-   "end": 9.8,
-   "type": "word"
-  },
-  {
-   "text": "cada",
-   "start": 9.8,
-   "end": 10.1,
-   "type": "word"
-  },
-  {
-   "text": "deuda.",
-   "start": 10.1,
-   "end": 10.4,
-   "type": "word"
-  },
-  {
-   "text": "Paga",
-   "start": 10.4,
-   "end": 11.4,
+   "text": "es",
+   "start": 4.9,
+   "end": 5.2,
    "type": "word"
   },
   {
    "text": "el",
-   "start": 11.4,
-   "end": 11.6,
+   "start": 5.2,
+   "end": 5.7,
    "type": "word"
   },
   {
-   "text": "mínimo",
-   "start": 11.6,
-   "end": 11.7,
+   "text": "orden",
+   "start": 5.7,
+   "end": 6.0,
    "type": "word"
   },
   {
    "text": "en",
-   "start": 11.7,
-   "end": 12.1,
+   "start": 6.0,
+   "end": 6.2,
    "type": "word"
   },
   {
-   "text": "todas,",
-   "start": 12.1,
-   "end": 12.2,
+   "text": "que",
+   "start": 6.2,
+   "end": 6.4,
    "type": "word"
   },
   {
-   "text": "sin",
-   "start": 12.2,
+   "text": "pagan,",
+   "start": 6.4,
+   "end": 6.6,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 6.6,
+   "end": 7.0,
+   "type": "word"
+  },
+  {
+   "text": "al",
+   "start": 7.0,
+   "end": 7.3,
+   "type": "word"
+  },
+  {
+   "text": "banco",
+   "start": 7.3,
+   "end": 7.6,
+   "type": "word"
+  },
+  {
+   "text": "no",
+   "start": 7.6,
+   "end": 7.9,
+   "type": "word"
+  },
+  {
+   "text": "le",
+   "start": 7.9,
+   "end": 8.1,
+   "type": "word"
+  },
+  {
+   "text": "conviene",
+   "start": 8.1,
+   "end": 8.4,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 8.4,
+   "end": 8.7,
+   "type": "word"
+  },
+  {
+   "text": "lo",
+   "start": 8.7,
+   "end": 8.9,
+   "type": "word"
+  },
+  {
+   "text": "sepas.",
+   "start": 8.9,
+   "end": 9.0,
+   "type": "word"
+  },
+  {
+   "text": "Haz",
+   "start": 9.0,
+   "end": 10.3,
+   "type": "word"
+  },
+  {
+   "text": "una",
+   "start": 10.3,
+   "end": 10.4,
+   "type": "word"
+  },
+  {
+   "text": "lista:",
+   "start": 10.4,
+   "end": 10.4,
+   "type": "word"
+  },
+  {
+   "text": "cuánto",
+   "start": 10.4,
+   "end": 11.5,
+   "type": "word"
+  },
+  {
+   "text": "debes",
+   "start": 11.5,
+   "end": 11.6,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 11.6,
+   "end": 12.0,
+   "type": "word"
+  },
+  {
+   "text": "qué",
+   "start": 12.0,
+   "end": 12.3,
+   "type": "word"
+  },
+  {
+   "text": "interés",
+   "start": 12.3,
+   "end": 12.6,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 12.6,
+   "end": 12.8,
+   "type": "word"
+  },
+  {
+   "text": "cobra",
+   "start": 12.8,
+   "end": 13.0,
+   "type": "word"
+  },
+  {
+   "text": "cada",
+   "start": 13.0,
    "end": 13.2,
    "type": "word"
   },
   {
-   "text": "atrasarte.",
+   "text": "deuda.",
    "start": 13.2,
    "end": 13.5,
    "type": "word"
   },
   {
-   "text": "Método",
+   "text": "Paga",
    "start": 13.5,
-   "end": 15.0,
-   "type": "word"
-  },
-  {
-   "text": "bola",
-   "start": 15.0,
-   "end": 15.4,
-   "type": "word"
-  },
-  {
-   "text": "de",
-   "start": 15.4,
-   "end": 15.4,
-   "type": "word"
-  },
-  {
-   "text": "nieve:",
-   "start": 15.4,
-   "end": 15.5,
+   "end": 14.4,
    "type": "word"
   },
   {
    "text": "el",
-   "start": 15.5,
-   "end": 16.4,
+   "start": 14.4,
+   "end": 14.5,
    "type": "word"
   },
   {
-   "text": "extra",
-   "start": 16.4,
-   "end": 16.7,
+   "text": "mínimo",
+   "start": 14.5,
+   "end": 14.7,
    "type": "word"
   },
   {
-   "text": "va",
-   "start": 16.7,
-   "end": 17.0,
+   "text": "en",
+   "start": 14.7,
+   "end": 15.0,
    "type": "word"
   },
   {
-   "text": "a",
-   "start": 17.0,
-   "end": 17.2,
+   "text": "todas,",
+   "start": 15.0,
+   "end": 15.2,
    "type": "word"
   },
   {
-   "text": "la",
-   "start": 17.2,
-   "end": 17.2,
+   "text": "sin",
+   "start": 15.2,
+   "end": 15.8,
    "type": "word"
   },
   {
-   "text": "deuda",
-   "start": 17.2,
+   "text": "atrasarte.",
+   "start": 15.8,
+   "end": 16.2,
+   "type": "word"
+  },
+  {
+   "text": "Método",
+   "start": 16.2,
    "end": 17.4,
    "type": "word"
   },
   {
-   "text": "más",
+   "text": "avalancha:",
    "start": 17.4,
-   "end": 17.6,
+   "end": 17.8,
    "type": "word"
   },
   {
-   "text": "pequeña.",
-   "start": 17.6,
-   "end": 17.9,
+   "text": "el",
+   "start": 17.8,
+   "end": 18.6,
    "type": "word"
   },
   {
-   "text": "Cuando",
-   "start": 17.9,
+   "text": "dinero",
+   "start": 18.6,
    "end": 18.7,
    "type": "word"
   },
   {
-   "text": "la",
+   "text": "extra",
    "start": 18.7,
-   "end": 19.1,
+   "end": 19.3,
    "type": "word"
   },
   {
-   "text": "terminas,",
-   "start": 19.1,
-   "end": 19.6,
-   "type": "word"
-  },
-  {
-   "text": "ese",
-   "start": 19.6,
-   "end": 20.1,
-   "type": "word"
-  },
-  {
-   "text": "pago",
-   "start": 20.1,
-   "end": 20.3,
-   "type": "word"
-  },
-  {
-   "text": "se",
-   "start": 20.3,
-   "end": 20.6,
-   "type": "word"
-  },
-  {
-   "text": "suma",
-   "start": 20.6,
-   "end": 20.9,
+   "text": "va",
+   "start": 19.3,
+   "end": 19.4,
    "type": "word"
   },
   {
    "text": "a",
-   "start": 20.9,
-   "end": 21.1,
+   "start": 19.4,
+   "end": 19.5,
    "type": "word"
   },
   {
    "text": "la",
-   "start": 21.1,
-   "end": 21.4,
+   "start": 19.5,
+   "end": 19.6,
    "type": "word"
   },
   {
-   "text": "siguiente,",
-   "start": 21.4,
-   "end": 21.4,
+   "text": "deuda",
+   "start": 19.6,
+   "end": 19.9,
    "type": "word"
   },
   {
-   "text": "y",
-   "start": 21.4,
-   "end": 22.2,
+   "text": "con",
+   "start": 19.9,
+   "end": 20.0,
    "type": "word"
   },
   {
-   "text": "ves",
-   "start": 22.2,
+   "text": "el",
+   "start": 20.0,
+   "end": 20.2,
+   "type": "word"
+  },
+  {
+   "text": "interés",
+   "start": 20.2,
+   "end": 20.4,
+   "type": "word"
+  },
+  {
+   "text": "más",
+   "start": 20.4,
+   "end": 20.8,
+   "type": "word"
+  },
+  {
+   "text": "alto.",
+   "start": 20.8,
+   "end": 20.9,
+   "type": "word"
+  },
+  {
+   "text": "Así",
+   "start": 20.9,
+   "end": 21.7,
+   "type": "word"
+  },
+  {
+   "text": "pagas",
+   "start": 21.7,
+   "end": 22.1,
+   "type": "word"
+  },
+  {
+   "text": "menos",
+   "start": 22.1,
    "end": 22.3,
    "type": "word"
   },
   {
-   "text": "avances",
+   "text": "intereses",
    "start": 22.3,
    "end": 23.1,
    "type": "word"
   },
   {
-   "text": "rápido.",
+   "text": "en",
    "start": 23.1,
-   "end": 23.4,
+   "end": 23.3,
+   "type": "word"
+  },
+  {
+   "text": "total.",
+   "start": 23.3,
+   "end": 23.3,
    "type": "word"
   },
   {
    "text": "Método",
-   "start": 23.4,
-   "end": 24.3,
+   "start": 23.3,
+   "end": 24.5,
    "type": "word"
   },
   {
-   "text": "avalancha:",
-   "start": 24.3,
-   "end": 24.7,
-   "type": "word"
-  },
-  {
-   "text": "el",
-   "start": 24.7,
-   "end": 25.7,
-   "type": "word"
-  },
-  {
-   "text": "extra",
-   "start": 25.7,
-   "end": 26.0,
-   "type": "word"
-  },
-  {
-   "text": "va",
-   "start": 26.0,
-   "end": 26.2,
-   "type": "word"
-  },
-  {
-   "text": "a",
-   "start": 26.2,
-   "end": 26.5,
-   "type": "word"
-  },
-  {
-   "text": "la",
-   "start": 26.5,
-   "end": 26.5,
+   "text": "bola",
+   "start": 24.5,
+   "end": 24.9,
    "type": "word"
   },
   {
    "text": "de",
+   "start": 24.9,
+   "end": 25.0,
+   "type": "word"
+  },
+  {
+   "text": "nieve:",
+   "start": 25.0,
+   "end": 25.1,
+   "type": "word"
+  },
+  {
+   "text": "el",
+   "start": 25.1,
+   "end": 26.0,
+   "type": "word"
+  },
+  {
+   "text": "extra",
+   "start": 26.0,
+   "end": 26.3,
+   "type": "word"
+  },
+  {
+   "text": "va",
+   "start": 26.3,
+   "end": 26.5,
+   "type": "word"
+  },
+  {
+   "text": "a",
    "start": 26.5,
    "end": 26.6,
    "type": "word"
   },
   {
-   "text": "interés",
+   "text": "la",
    "start": 26.6,
-   "end": 26.8,
+   "end": 26.7,
+   "type": "word"
+  },
+  {
+   "text": "deuda",
+   "start": 26.7,
+   "end": 26.9,
    "type": "word"
   },
   {
    "text": "más",
-   "start": 26.8,
-   "end": 27.1,
+   "start": 26.9,
+   "end": 27.0,
    "type": "word"
   },
   {
-   "text": "alto.",
-   "start": 27.1,
-   "end": 27.2,
+   "text": "pequeña.",
+   "start": 27.0,
+   "end": 27.3,
    "type": "word"
   },
   {
-   "text": "Tardas",
-   "start": 27.2,
-   "end": 28.3,
+   "text": "La",
+   "start": 27.3,
+   "end": 28.05,
    "type": "word"
   },
   {
-   "text": "más",
-   "start": 28.3,
-   "end": 28.5,
-   "type": "word"
-  },
-  {
-   "text": "en",
-   "start": 28.5,
+   "text": "cierras",
+   "start": 28.05,
    "end": 28.8,
    "type": "word"
   },
   {
-   "text": "cerrar",
+   "text": "rápido,",
    "start": 28.8,
-   "end": 29.2,
+   "end": 29.1,
    "type": "word"
   },
   {
-   "text": "la",
-   "start": 29.2,
-   "end": 29.3,
+   "text": "y",
+   "start": 29.1,
+   "end": 29.6,
    "type": "word"
   },
   {
-   "text": "primera,",
-   "start": 29.3,
-   "end": 29.3,
+   "text": "eso",
+   "start": 29.6,
+   "end": 30.0,
    "type": "word"
   },
   {
-   "text": "pero",
-   "start": 29.3,
-   "end": 29.9,
+   "text": "motiva.",
+   "start": 30.0,
+   "end": 30.2,
    "type": "word"
   },
   {
-   "text": "pagas",
-   "start": 29.9,
-   "end": 30.5,
+   "text": "Y",
+   "start": 30.2,
+   "end": 30.7,
    "type": "word"
   },
   {
-   "text": "menos",
-   "start": 30.5,
+   "text": "el",
+   "start": 30.7,
    "end": 30.9,
    "type": "word"
   },
   {
-   "text": "intereses",
+   "text": "truco",
    "start": 30.9,
+   "end": 31.1,
+   "type": "word"
+  },
+  {
+   "text": "extra:",
+   "start": 31.1,
    "end": 31.4,
    "type": "word"
   },
   {
-   "text": "en",
+   "text": "cuando",
    "start": 31.4,
-   "end": 31.7,
+   "end": 32.2,
    "type": "word"
   },
   {
-   "text": "total.",
-   "start": 31.7,
-   "end": 31.9,
+   "text": "terminas",
+   "start": 32.2,
+   "end": 32.9,
    "type": "word"
   },
   {
-   "text": "Si",
-   "start": 31.9,
+   "text": "una",
+   "start": 32.9,
    "end": 33.1,
    "type": "word"
   },
   {
-   "text": "necesitas",
+   "text": "deuda,",
    "start": 33.1,
    "end": 33.2,
    "type": "word"
   },
   {
-   "text": "motivación,",
+   "text": "no",
    "start": 33.2,
-   "end": 33.7,
+   "end": 33.9,
    "type": "word"
   },
   {
-   "text": "bola",
-   "start": 33.7,
+   "text": "te",
+   "start": 33.9,
+   "end": 34.2,
+   "type": "word"
+  },
+  {
+   "text": "gastes",
+   "start": 34.2,
+   "end": 34.5,
+   "type": "word"
+  },
+  {
+   "text": "esa",
+   "start": 34.5,
    "end": 34.9,
    "type": "word"
   },
   {
-   "text": "de",
-   "start": 34.9,
-   "end": 34.9,
-   "type": "word"
-  },
-  {
-   "text": "nieve.",
+   "text": "cuota.",
    "start": 34.9,
    "end": 35.0,
    "type": "word"
   },
   {
-   "text": "Si",
+   "text": "Súmala",
    "start": 35.0,
-   "end": 35.8,
-   "type": "word"
-  },
-  {
-   "text": "eres",
-   "start": 35.8,
-   "end": 36.0,
-   "type": "word"
-  },
-  {
-   "text": "constante,",
-   "start": 36.0,
-   "end": 36.5,
-   "type": "word"
-  },
-  {
-   "text": "avalancha.",
-   "start": 36.5,
-   "end": 37.2,
-   "type": "word"
-  },
-  {
-   "text": "Mañana,",
-   "start": 37.2,
-   "end": 38.0,
-   "type": "word"
-  },
-  {
-   "text": "día",
-   "start": 38.0,
-   "end": 38.6,
-   "type": "word"
-  },
-  {
-   "text": "siete:",
-   "start": 38.6,
-   "end": 38.8,
-   "type": "word"
-  },
-  {
-   "text": "metas",
-   "start": 38.8,
-   "end": 40.0,
-   "type": "word"
-  },
-  {
-   "text": "y",
-   "start": 40.0,
-   "end": 40.1,
-   "type": "word"
-  },
-  {
-   "text": "revisión",
-   "start": 40.1,
-   "end": 40.4,
-   "type": "word"
-  },
-  {
-   "text": "mensual.",
-   "start": 40.4,
-   "end": 40.6,
-   "type": "word"
-  },
-  {
-   "text": "Envíaselo",
-   "start": 40.6,
-   "end": 42.2,
+   "end": 35.45,
    "type": "word"
   },
   {
    "text": "a",
-   "start": 42.2,
-   "end": 42.3,
+   "start": 35.45,
+   "end": 35.9,
    "type": "word"
   },
   {
-   "text": "ese",
-   "start": 42.3,
-   "end": 42.4,
+   "text": "la",
+   "start": 35.9,
+   "end": 36.35,
    "type": "word"
   },
   {
-   "text": "amigo",
-   "start": 42.4,
-   "end": 42.5,
+   "text": "siguiente.",
+   "start": 36.35,
+   "end": 36.8,
    "type": "word"
   },
   {
-   "text": "que",
-   "start": 42.5,
-   "end": 42.7,
+   "text": "Cada",
+   "start": 36.8,
+   "end": 37.6,
    "type": "word"
   },
   {
-   "text": "no",
-   "start": 42.7,
-   "end": 43.0,
+   "text": "pago",
+   "start": 37.6,
+   "end": 37.9,
    "type": "word"
   },
   {
-   "text": "sabe",
-   "start": 43.0,
-   "end": 43.2,
+   "text": "es",
+   "start": 37.9,
+   "end": 38.0,
    "type": "word"
   },
   {
-   "text": "por",
-   "start": 43.2,
-   "end": 43.4,
+   "text": "más",
+   "start": 38.0,
+   "end": 38.2,
    "type": "word"
   },
   {
-   "text": "cuál",
-   "start": 43.4,
-   "end": 43.7,
-   "type": "word"
-  },
-  {
-   "text": "deuda",
-   "start": 43.7,
-   "end": 44.0,
-   "type": "word"
-  },
-  {
-   "text": "empezar.",
-   "start": 44.0,
-   "end": 44.3,
-   "type": "word"
-  },
-  {
-   "text": "Sígueme:",
-   "start": 44.3,
-   "end": 45.2,
-   "type": "word"
-  },
-  {
-   "text": "cada",
-   "start": 45.2,
-   "end": 45.8,
-   "type": "word"
-  },
-  {
-   "text": "día",
-   "start": 45.8,
-   "end": 46.1,
-   "type": "word"
-  },
-  {
-   "text": "te",
-   "start": 46.1,
-   "end": 46.4,
-   "type": "word"
-  },
-  {
-   "text": "dejo",
-   "start": 46.4,
-   "end": 46.6,
-   "type": "word"
-  },
-  {
-   "text": "un",
-   "start": 46.6,
-   "end": 46.8,
-   "type": "word"
-  },
-  {
-   "text": "truco",
-   "start": 46.8,
-   "end": 46.9,
-   "type": "word"
-  },
-  {
-   "text": "nuevo",
-   "start": 46.9,
-   "end": 47.3,
-   "type": "word"
-  },
-  {
-   "text": "para",
-   "start": 47.3,
-   "end": 47.5,
-   "type": "word"
-  },
-  {
-   "text": "tu",
-   "start": 47.5,
-   "end": 47.9,
-   "type": "word"
-  },
-  {
-   "text": "trabajo",
-   "start": 47.9,
-   "end": 48.1,
+   "text": "grande,",
+   "start": 38.2,
+   "end": 38.4,
    "type": "word"
   },
   {
    "text": "y",
-   "start": 48.1,
-   "end": 48.3,
+   "start": 38.4,
+   "end": 39.1,
+   "type": "word"
+  },
+  {
+   "text": "sales",
+   "start": 39.1,
+   "end": 39.5,
+   "type": "word"
+  },
+  {
+   "text": "antes.",
+   "start": 39.5,
+   "end": 39.7,
+   "type": "word"
+  },
+  {
+   "text": "Ojo:",
+   "start": 39.7,
+   "end": 40.5,
+   "type": "word"
+  },
+  {
+   "text": "si",
+   "start": 40.5,
+   "end": 41.1,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 41.1,
+   "end": 41.3,
+   "type": "word"
+  },
+  {
+   "text": "atrasas",
+   "start": 41.3,
+   "end": 41.7,
+   "type": "word"
+  },
+  {
+   "text": "en",
+   "start": 41.7,
+   "end": 41.8,
+   "type": "word"
+  },
+  {
+   "text": "una,",
+   "start": 41.8,
+   "end": 41.9,
+   "type": "word"
+  },
+  {
+   "text": "los",
+   "start": 41.9,
+   "end": 42.5,
+   "type": "word"
+  },
+  {
+   "text": "cargos",
+   "start": 42.5,
+   "end": 42.8,
+   "type": "word"
+  },
+  {
+   "text": "se",
+   "start": 42.8,
+   "end": 43.2,
+   "type": "word"
+  },
+  {
+   "text": "comen",
+   "start": 43.2,
+   "end": 43.3,
    "type": "word"
   },
   {
    "text": "tu",
-   "start": 48.3,
+   "start": 43.3,
+   "end": 43.7,
+   "type": "word"
+  },
+  {
+   "text": "avance.",
+   "start": 43.7,
+   "end": 43.8,
+   "type": "word"
+  },
+  {
+   "text": "Envíaselo",
+   "start": 43.8,
+   "end": 45.1,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 45.1,
+   "end": 45.2,
+   "type": "word"
+  },
+  {
+   "text": "ese",
+   "start": 45.2,
+   "end": 45.4,
+   "type": "word"
+  },
+  {
+   "text": "amigo",
+   "start": 45.4,
+   "end": 45.5,
+   "type": "word"
+  },
+  {
+   "text": "que",
+   "start": 45.5,
+   "end": 45.7,
+   "type": "word"
+  },
+  {
+   "text": "no",
+   "start": 45.7,
+   "end": 46.0,
+   "type": "word"
+  },
+  {
+   "text": "sabe",
+   "start": 46.0,
+   "end": 46.2,
+   "type": "word"
+  },
+  {
+   "text": "por",
+   "start": 46.2,
+   "end": 46.5,
+   "type": "word"
+  },
+  {
+   "text": "cuál",
+   "start": 46.5,
+   "end": 46.7,
+   "type": "word"
+  },
+  {
+   "text": "deuda",
+   "start": 46.7,
+   "end": 47.0,
+   "type": "word"
+  },
+  {
+   "text": "empezar.",
+   "start": 47.0,
+   "end": 47.4,
+   "type": "word"
+  },
+  {
+   "text": "Sígueme:",
+   "start": 47.4,
    "end": 48.5,
    "type": "word"
   },
   {
-   "text": "dinero.",
+   "text": "cada",
    "start": 48.5,
-   "end": 48.7,
+   "end": 49.2,
+   "type": "word"
+  },
+  {
+   "text": "día",
+   "start": 49.2,
+   "end": 49.3,
+   "type": "word"
+  },
+  {
+   "text": "te",
+   "start": 49.3,
+   "end": 49.6,
+   "type": "word"
+  },
+  {
+   "text": "dejo",
+   "start": 49.6,
+   "end": 49.7,
+   "type": "word"
+  },
+  {
+   "text": "un",
+   "start": 49.7,
+   "end": 50.0,
+   "type": "word"
+  },
+  {
+   "text": "truco",
+   "start": 50.0,
+   "end": 50.2,
+   "type": "word"
+  },
+  {
+   "text": "nuevo",
+   "start": 50.2,
+   "end": 50.6,
+   "type": "word"
+  },
+  {
+   "text": "para",
+   "start": 50.6,
+   "end": 50.8,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 50.8,
+   "end": 51.2,
+   "type": "word"
+  },
+  {
+   "text": "trabajo",
+   "start": 51.2,
+   "end": 51.4,
+   "type": "word"
+  },
+  {
+   "text": "y",
+   "start": 51.4,
+   "end": 51.8,
+   "type": "word"
+  },
+  {
+   "text": "tu",
+   "start": 51.8,
+   "end": 52.0,
+   "type": "word"
+  },
+  {
+   "text": "dinero.",
+   "start": 52.0,
+   "end": 52.1,
+   "type": "word"
+  },
+  {
+   "text": "Y",
+   "start": 52.1,
+   "end": 52.8,
+   "type": "word"
+  },
+  {
+   "text": "cuéntame:",
+   "start": 52.8,
+   "end": 53.1,
+   "type": "word"
+  },
+  {
+   "text": "¿tú",
+   "start": 53.1,
+   "end": 53.9,
+   "type": "word"
+  },
+  {
+   "text": "eres",
+   "start": 53.9,
+   "end": 54.1,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 54.1,
+   "end": 54.3,
+   "type": "word"
+  },
+  {
+   "text": "avalancha",
+   "start": 54.3,
+   "end": 54.6,
+   "type": "word"
+  },
+  {
+   "text": "o",
+   "start": 54.6,
+   "end": 55.1,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 55.1,
+   "end": 55.4,
+   "type": "word"
+  },
+  {
+   "text": "bola",
+   "start": 55.4,
+   "end": 55.6,
+   "type": "word"
+  },
+  {
+   "text": "de",
+   "start": 55.6,
+   "end": 55.7,
+   "type": "word"
+  },
+  {
+   "text": "nieve?",
+   "start": 55.7,
+   "end": 55.8,
    "type": "word"
   }
  ]
