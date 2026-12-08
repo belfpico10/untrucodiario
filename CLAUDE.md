@@ -37,7 +37,7 @@ Flow de trabajo: `ZgXwE4YkOMFGTB9mk1QX`. Personaje maestro: generación `3VoTpWO
 - Host `graph.facebook.com`, token como parámetro `access_token` (el encabezado vía proxy no funciona).
 - Subida resumible a la `uri` que devuelve el contenedor, con `Authorization: Bearer <token>` (con "OAuth" falla).
 - IG user id: `17841453853061751`. Token: variable `IG_ACCESS_TOKEN` (o `.tokens.json` local, nunca en git).
-- El token actual NO tiene `instagram_manage_insights`: el Analista solo ve me gusta/comentarios/seguidores.
+- Token de usuario del sistema (portfolio "Un Truco Diario", app Untrucodiario Publisher, sin caducidad) con `instagram_manage_insights`: el Analista ve alcance, vistas, guardados, compartidos y retención. Variable `IG_ACCESS_TOKEN` del entorno; `adopt_token.py` lo pasa a `tokens.enc`.
 
 ## Automatización diaria
 - `run_daily.sh`: descifra tokens (`vault.py unpack`, clave en la variable `TOKEN_KEY` (o `TOKENS_KEY`)), publica en Instagram solo videos con `"approved": true`, renueva el token de TikTok (rota el refresh_token), corre el Analista, vuelve a cifrar (`tokens.enc`, sí va a git) y hace push.
