@@ -19,3 +19,11 @@ Fuentes: datos propios (Analista) + referentes (investigacion/referentes_2026-12
 ## Revisión visual antes de publicar
 - Ningún texto puede salirse de la tarjeta blanca (`make_video.py` reduce la letra sola; revisar la hoja de contacto).
 - Cada texto debe quedar al menos 1,2 s en pantalla antes del cambio de escena.
+
+## Estructura viral (análisis 2026-12-08, ver investigacion/viralidad_2026-12-08.md)
+1. **Gancho de envidia + antagonista**: un beneficio que otros ya aprovechan y que el banco/la tienda no quiere que sepas ("Hay gente que… y al banco no le gusta que lo sepas"). Evitar ganchos que culpan al espectador.
+2. **Un solo secreto** por video, con **ejemplo en números** y **resultado en dinero** ("ahorras unos $900", marcado como ejemplo).
+3. **"Y el truco extra…"** hacia la mitad (segunda recompensa para retener).
+4. **Advertencia corta** (qué hace perder el beneficio).
+5. **Cierre**: frase redonda + "Envíaselo a ese amigo que…" + **pregunta concreta de una palabra** como ÚLTIMA línea hablada (después del "Sígueme").
+6. Duración 55-65 s. Priorizar temas de banco, tarjeta, préstamos y deudas; las curiosidades sin acción no despegan.
