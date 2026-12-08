@@ -11,6 +11,27 @@ def serie(n, name, img, motion, start, *els):
 
 
 S = {}
+S["v-serie2"] = (
+    "Ciento cuarenta y cuatro dólares al año, por algo que ni usas. Eso cuesta una suscripción de doce dólares que olvidaste cancelar. "
+    "Abre tu estado de cuenta y busca estos cobros: streaming, apps y juegos, gimnasio, almacenamiento en la nube y seguros duplicados. "
+    "Márcalos: lo uso o no lo uso. Lo que no usas, cancélalo hoy, no después. "
+    "Ejemplo: tres suscripciones de diez dólares que no usas son trescientos sesenta dólares al año. "
+    "Y el truco extra: cuando aceptes una prueba gratis, pon una alarma dos días antes de que empiece a cobrar. "
+    "Ojo: borrar la app no cancela la suscripción. Cancélala desde la cuenta del servicio o desde la tienda de apps. "
+    "Y lo que ahorres, muévelo al ahorro, para que no se pierda en otros gastos. "
+    "Envíaselo a ese amigo que tiene cuatro apps de streaming. " + CIERRE + " Y cuéntame: ¿cuántas suscripciones pagas?",
+    [sc("hook", "s_tempt", "in", 0, el("pop", "$144 AL AÑO", 0.05, 80, "RED"), el("text", "POR ALGO QUE NI USAS", ["usas."], 56),
+        el("text", "una suscripción de $12 olvidada", ["suscripción"], 44, "MUTED")),
+     serie(2, "cinco", "s_example", "in", ["Abre"], el("text", "STREAMING · APPS · GIMNASIO", ["streaming,"], 44, "BLUE"),
+        el("text", "NUBE · SEGUROS DUPLICADOS", ["nube"], 44, "BLUE")),
+     sc("marca", "s_prompt", "pan_r", ["Márcalos:"], el("text", "¿LO USO O NO LO USO?", "+0"), el("pop", "CANCÉLALO HOY", ["cancélalo"], 74, "RED")),
+     sc("ejemplo", "s_wait", "pan_l", ["Ejemplo:"], el("text", "3 × $10 AL MES", "+0", 62), el("pop", "= $360 AL AÑO", ["trescientos"], 72, "RED")),
+     extra("s_promise", "¿PRUEBA GRATIS? | ALARMA 2 DÍAS ANTES", "prueba"),
+     sc("ojo", "s_hook", "in", ["Ojo:"], el("pill", "OJO", "+0", 56, "WHITE", "RED"), el("text", "BORRAR LA APP NO LA CANCELA", ["borrar"], 50),
+        el("text", "cancélala en la cuenta o en la tienda", ["cancélala"], 44, "BLUE")),
+     sc("ahorro", "s_umbrella", "out", ["Y", 1], el("text", "LO QUE AHORRES", "+0"), el("pop", "AL AHORRO", ["ahorro,"], 80, "GREEN")),
+     share("QUE TIENE 4 APPS DE STREAMING", "tiene"), CTA, pregunta("¿CUÁNTAS SUSCRIPCIONES PAGAS?", "0 · 1 · 2", "3+", "cuéntame:")])
+
 S["v-serie3"] = (
     "Con el mismo sueldo, hay gente que ahorra cien dólares al mes y otra que no llega a fin de mes. La diferencia no es cuánto ganan. "
     "Es que reparten el sueldo en cinco sobres: vivienda, comida, transporte, gustos y ahorro. "

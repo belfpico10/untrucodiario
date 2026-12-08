@@ -29,3 +29,5 @@ Fuentes: datos propios (Analista) + referentes (investigacion/referentes_2026-12
 6. Duración 55-65 s. Priorizar temas de banco, tarjeta, préstamos y deudas; las curiosidades sin acción no despegan.
 7. **Palabra clave en comentarios** con recompensa concreta ("Comenta PLANTILLA y te la envío por DM") cuando haya un recurso que entregar; requiere respuesta automática por DM.
 8. Gancho alternativo: creencia común + giro en ≤7 s ("Te dijeron que… ¿Y si eso era la trampa?"). Dato local traducido a dinero del espectador.
+9. Gancho de **escena cotidiana concreta** ("Cobras el 1 y el 15 ya no tienes ni para el pasaje") funciona tan bien o mejor que la cifra: alternar ambos.
+10. **Bucle abierto** a mitad ("el paso 2 casi nadie lo hace") y "Guárdalo, porque cuando lo necesites no lo vas a encontrar".

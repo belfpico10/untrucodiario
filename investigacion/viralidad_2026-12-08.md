@@ -51,3 +51,9 @@ Frase prohibida → ejemplo con números ($5.000, 3 años, 30 %) → la frase co
 - Estructura: 0-5 s creencia común ("Te dijeron que el camino seguro era estudiar…") → 5-7 s giro ("¿Y si ese camino era la trampa?") → concepto con nombre ("la carrera de la rata") → dato LOCAL con fuente y traducido a dinero (Chile, Fundación SOL: ~40 años cotizando → menos de un tercio del sueldo; "si ganabas 1.000.000, te jubilas con menos de 300.000") → villano = el sistema/colegio → salida → **"Comenta RUEDA y te muestro…"** + "Envíaselo a ese amigo que sigue corriendo en la rueda" → pregunta en el copy.
 - Lo nuevo frente a la referencia 1: CTA de **palabra clave en comentarios con recompensa** (genera la mayoría de comentarios) y dato local de un país concreto.
 - No se pudo ver el video (el CDN de Instagram está bloqueado por el proxy); formato visual desconocido.
+
+## Referencia 3: @rayosoress — reel DgGdQ-dAHgP (consultado 2026-12-08)
+- 56 s · 76.618 reproducciones · 3.628 me gusta (4,7 %) · solo 16 comentarios · ~14 días · cuenta verificada · dice en el video que lo hizo "una herramienta" (contenido hecho con IA también escala).
+- Mismo tema que nuestra serie día 3 (sobres). Estructura: 0-4 s escena concreta y reconocible ("Cobras el día 1 y el 15 ya no tienes ni para el pasaje") → 4-8 s reencuadre ("no es cuánto ganas, es el orden") → dos personas con el mismo sueldo → 3 pasos numerados → **bucle abierto** a mitad ("el paso 2 casi nadie lo hace") → sobres SEMANALES ("si se acaba, esperas al lunes") → cierre que repite el contraste → pregunta abierta + "Guárdalo, cuando lo necesites no lo vas a encontrar".
+- Con pocos comentarios igual llegó a 76 mil: el alcance viene de retención/guardados/envíos, no de comentarios.
+- Aprendizajes: gancho = situación cotidiana con fecha/objeto concreto (más que una cifra abstracta); bucle abierto que retiene; dar razón para guardar.

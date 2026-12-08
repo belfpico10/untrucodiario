@@ -1,5 +1,5 @@
 {
- "script": "Estás pagando cada mes por algo que no usas. Día dos de siete. Abre tu estado de cuenta y busca estos cinco cobros: streaming, apps y juegos, gimnasio, almacenamiento en la nube y seguros duplicados. Márcalos: lo uso o no lo uso. Lo que no usas, cancélalo hoy, no después. Para que no vuelva a pasar: cuando aceptes una prueba gratis, pon una alarma dos días antes de que empiece a cobrar. Y lo que ahorres, muévelo al ahorro, para que no se pierda en otros gastos. Mañana, día tres: tu sueldo en cinco sobres. Envíaselo a ese amigo que tiene cuatro apps de streaming. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Ciento cuarenta y cuatro dólares al año, por algo que ni usas. Eso cuesta una suscripción de doce dólares que olvidaste cancelar. Abre tu estado de cuenta y busca estos cobros: streaming, apps y juegos, gimnasio, almacenamiento en la nube y seguros duplicados. Márcalos: lo uso o no lo uso. Lo que no usas, cancélalo hoy, no después. Ejemplo: tres suscripciones de diez dólares que no usas son trescientos sesenta dólares al año. Y el truco extra: cuando aceptes una prueba gratis, pon una alarma dos días antes de que empiece a cobrar. Ojo: borrar la app no cancela la suscripción. Cancélala desde la cuenta del servicio o desde la tienda de apps. Y lo que ahorres, muévelo al ahorro, para que no se pierda en otros gastos. Envíaselo a ese amigo que tiene cuatro apps de streaming. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿cuántas suscripciones pagas?",
  "scenes": [
   {
    "name": "hook",
@@ -8,30 +8,31 @@
    "start": 0,
    "els": [
     {
-     "k": "pill",
-     "txt": "DÍA 2 DE 7",
+     "k": "pop",
+     "txt": "$144 AL AÑO",
      "at": 0.05,
-     "size": 44,
-     "color": "WHITE",
-     "bg": "BLUE",
+     "size": 80,
+     "color": "RED",
      "y": 170
     },
     {
      "k": "text",
-     "txt": "ESTÁS PAGANDO CADA MES",
-     "at": 0.3,
-     "size": 60,
+     "txt": "POR ALGO QUE NI USAS",
+     "at": [
+      "usas."
+     ],
+     "size": 56,
      "color": "INK",
      "y": 280
     },
     {
-     "k": "pop",
-     "txt": "POR ALGO QUE NO USAS",
+     "k": "text",
+     "txt": "una suscripción de $12 olvidada",
      "at": [
-      "usas."
+      "suscripción"
      ],
-     "size": 64,
-     "color": "RED",
+     "size": 44,
+     "color": "MUTED",
      "y": 390
     }
    ]
@@ -45,11 +46,12 @@
    ],
    "els": [
     {
-     "k": "text",
-     "txt": "BUSCA 5 COBROS",
+     "k": "pill",
+     "txt": "SERIE ORDENA TU DINERO · DÍA 2/7",
      "at": "+0",
-     "size": 56,
-     "color": "INK",
+     "size": 34,
+     "color": "WHITE",
+     "bg": "BLUE",
      "y": 170
     },
     {
@@ -103,31 +105,109 @@
    ]
   },
   {
-   "name": "alarma",
+   "name": "ejemplo",
    "img": "s_wait",
-   "motion": "in",
+   "motion": "pan_l",
    "start": [
-    "Para"
+    "Ejemplo:"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "¿PRUEBA GRATIS?",
+     "txt": "3 × $10 AL MES",
      "at": "+0",
-     "size": 56,
+     "size": 62,
      "color": "INK",
      "y": 190
     },
     {
-     "k": "pill",
-     "txt": "ALARMA 2 DÍAS ANTES DEL COBRO",
+     "k": "pop",
+     "txt": "= $360 AL AÑO",
      "at": [
-      "alarma"
+      "trescientos"
      ],
-     "size": 42,
-     "color": "WHITE",
-     "bg": "AMBER",
+     "size": 72,
+     "color": "RED",
      "y": 320
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿PRUEBA GRATIS?",
+     "at": [
+      "prueba"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "ALARMA 2 DÍAS ANTES",
+     "at": [
+      "prueba"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Ojo:"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "OJO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "BORRAR LA APP NO LA CANCELA",
+     "at": [
+      "borrar"
+     ],
+     "size": 50,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "cancélala en la cuenta o en la tienda",
+     "at": [
+      "cancélala"
+     ],
+     "size": 44,
+     "color": "BLUE",
+     "y": 390
     }
    ]
   },
@@ -136,7 +216,8 @@
    "img": "s_umbrella",
    "motion": "out",
    "start": [
-    "Y"
+    "Y",
+    1
    ],
    "els": [
     {
@@ -155,35 +236,6 @@
      ],
      "size": 80,
      "color": "GREEN",
-     "y": 320
-    }
-   ]
-  },
-  {
-   "name": "manana",
-   "img": "s_promise",
-   "motion": "out",
-   "start": [
-    "Mañana,"
-   ],
-   "els": [
-    {
-     "k": "pill",
-     "txt": "MAÑANA · DÍA 3 DE 7",
-     "at": "+0",
-     "size": 46,
-     "color": "WHITE",
-     "bg": "BLUE",
-     "y": 190
-    },
-    {
-     "k": "text",
-     "txt": "TU SUELDO EN 5 SOBRES",
-     "at": [
-      "día"
-     ],
-     "size": 58,
-     "color": "INK",
      "y": 320
     }
    ]
@@ -242,10 +294,7 @@
      "y": 175,
      "size": 60,
      "color": "INK",
-     "at": [
-      "cada",
-      -1
-     ]
+     "at": "+0.3"
     },
     {
      "k": "text",
@@ -253,7 +302,7 @@
      "y": 265,
      "size": 90,
      "color": "AMBER",
-     "at": "+0.6"
+     "at": "+0.9"
     },
     {
      "k": "pill",
@@ -275,6 +324,41 @@
      "color": "INK",
      "bg": "AMBER",
      "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿CUÁNTAS SUSCRIPCIONES PAGAS?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "0 · 1 · 2  o  3+",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   }
