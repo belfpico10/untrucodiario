@@ -1,18 +1,19 @@
-# Reporte del Analista — 2026-12-07 16:38 UTC
+# Reporte del Analista — 2026-12-08 16:38 UTC
 
-Seguidores: 59 · Videos medidos: 9 · Estadísticas completas: no (falta permiso instagram_manage_insights)
+Seguidores: 68 · Videos medidos: 10 · Estadísticas completas: no (falta permiso instagram_manage_insights)
 
 | # | Video | Horas | Me gusta | Coment. | 
 |---|---|---|---|---|
-| 1 | Regla 50/30/20 + el prompt para aplicarla | 167.7 | 11 | 0 |
-| 2 | La regla de las 48 horas | 217.7 | 7 | 0 |
-| 3 | Carrusel: matriz de Eisenhower | 47.6 | 5 | 0 |
-| 4 | Carrusel: cuotas | 23.5 | 4 | 0 |
-| 5 | Carrusel: bola de nieve vs avalancha | 143.2 | 3 | 0 |
-| 6 | Carrusel: interés compuesto | 85.3 | 3 | 0 |
-| 7 | Carrusel: tarjeta de crédito sin intereses | 97.2 | 2 | 0 |
-| 8 | Reel: regla de los 2 minutos | 17.6 | 1 | 0 |
-| 9 | Carrusel: unidad | 15.9 | 0 | 0 |
+| 1 | Regla 50/30/20 + el prompt para aplicarla | 191.7 | 11 | 0 |
+| 2 | La regla de las 48 horas | 241.7 | 7 | 0 |
+| 3 | Reel: v-serie1 | 23.2 | 3 | 1 |
+| 4 | Carrusel: matriz de Eisenhower | 71.6 | 5 | 0 |
+| 5 | Carrusel: cuotas | 47.5 | 4 | 0 |
+| 6 | Carrusel: bola de nieve vs avalancha | 167.2 | 3 | 0 |
+| 7 | Carrusel: interés compuesto | 109.3 | 3 | 0 |
+| 8 | Carrusel: tarjeta de crédito sin intereses | 121.2 | 2 | 0 |
+| 9 | Reel: regla de los 2 minutos | 41.6 | 1 | 0 |
+| 10 | Carrusel: unidad | 39.9 | 0 | 0 |
 
 ## Patrones para el Guionista
 - Mejor gancho hasta ahora: «Si ganas $1.000, $200 no deberías tocarlos 🔒»
