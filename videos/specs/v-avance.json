@@ -1,0 +1,386 @@
+{
+ "script": "Sacar efectivo del cajero con tu tarjeta de crédito es de las formas más caras de conseguir dinero. Y el cajero no te lo advierte. Se llama avance de efectivo, y tiene tres costos. Uno: normalmente una comisión por el retiro. Dos: una tasa de interés que suele ser más alta que la de tus compras. Tres: el interés corre desde el mismo día del retiro, sin periodo de gracia. Ejemplo: retiras doscientos dólares y pagas el total en tu fecha de pago. Igual pagaste la comisión y los intereses de esos días. Y el truco extra: busca en tu estado de cuenta la tasa de avance de efectivo. Si necesitas efectivo, usa tu tarjeta de débito; y si es una emergencia, compara antes el costo con un préstamo personal. Ojo: aunque salga del mismo plástico, retirar no es una compra normal. Envíaselo a ese amigo que saca plata del cajero con la tarjeta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿lo has hecho alguna vez?",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_tempt",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "EFECTIVO CON TARJETA DE CRÉDITO",
+     "at": 0.05,
+     "size": 46,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pop",
+     "txt": "DE LO MÁS CARO",
+     "at": [
+      "caras"
+     ],
+     "size": 70,
+     "color": "RED",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "y el cajero no te lo advierte",
+     "at": [
+      "advierte."
+     ],
+     "size": 42,
+     "color": "MUTED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "costos",
+   "img": "s_rule",
+   "motion": "pan_r",
+   "start": [
+    "Se"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "AVANCE DE EFECTIVO",
+     "at": "+0",
+     "size": 60,
+     "color": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "1. COMISIÓN POR RETIRO",
+     "at": [
+      "comisión"
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "2. TASA MÁS ALTA",
+     "at": [
+      "tasa"
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "dia1",
+   "img": "s_wait",
+   "motion": "in",
+   "start": [
+    "Tres:"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "3. INTERÉS DESDE EL DÍA 1",
+     "at": "+0",
+     "size": 48,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "sin periodo de gracia",
+     "at": [
+      "gracia."
+     ],
+     "size": 48,
+     "color": "MUTED",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "Fuente: CFPB (EE. UU.)",
+     "at": "+1.2",
+     "size": 40,
+     "color": "MUTED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "ejemplo",
+   "img": "s_example",
+   "motion": "pan_l",
+   "start": [
+    "Ejemplo:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "RETIRAS $200",
+     "at": "+0",
+     "size": 62,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "y pagas el total a tiempo…",
+     "at": [
+      "pagas"
+     ],
+     "size": 46,
+     "color": "MUTED",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "IGUAL PAGASTE COMISIÓN + INTERÉS",
+     "at": [
+      "Igual"
+     ],
+     "size": 46,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "BUSCA TU TASA",
+     "at": [
+      "busca"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "DE AVANCE",
+     "at": [
+      "busca"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "alternativa",
+   "img": "s_umbrella",
+   "motion": "pan_r",
+   "start": [
+    "Si"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "¿NECESITAS EFECTIVO?",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "USA TU TARJETA DE DÉBITO",
+     "at": [
+      "débito;"
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "emergencia: compara con un préstamo",
+     "at": [
+      "emergencia,"
+     ],
+     "size": 44,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Ojo:"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "OJO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "RETIRAR NO ES UNA COMPRA NORMAL",
+     "at": [
+      "compra"
+     ],
+     "size": 46,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "at": [
+      "amigo"
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "QUE SACA PLATA CON LA DE CRÉDITO",
+     "at": [
+      "saca"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": "+0.3"
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.9"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿LO HAS HECHO?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "SÍ  o  NO",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
+    }
+   ]
+  }
+ ]
+}

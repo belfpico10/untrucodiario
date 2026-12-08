@@ -1,0 +1,388 @@
+{
+ "script": "Hay gente que hace una sola llamada y le bajan la tasa de interés de su tarjeta. Y el banco nunca te lo va a ofrecer. En una encuesta de LendingTree en Estados Unidos, ochenta y cuatro por ciento de quienes lo pidieron lo consiguió, con una baja promedio de seis puntos. Ejemplo: si debes dos mil dólares al treinta por ciento anual y te lo bajan al veinticuatro, son unos ciento veinte dólares menos de intereses al año, si mantienes ese saldo. Cómo pedirlo: llama, di cuántos años llevas como cliente y que pagas a tiempo, y pregunta directo: ¿pueden bajarme la tasa? Y el truco extra: si te dicen que no, no cuelgues. Pregunta si tienen un plan de pagos o una tasa promocional para pasar tu deuda. Ojo: tu mejor argumento es estar al día, y cada banco y cada país tiene sus propias reglas. Envíaselo a ese amigo que tiene deuda en la tarjeta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿alguna vez lo has pedido?",
+ "scenes": [
+  {
+   "name": "hook",
+   "img": "s_tempt",
+   "motion": "in",
+   "start": 0,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UNA SOLA LLAMADA",
+     "at": 0.05,
+     "size": 62,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pop",
+     "txt": "Y LE BAJAN LA TASA",
+     "at": [
+      "bajan"
+     ],
+     "size": 66,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "el banco nunca te lo va a ofrecer",
+     "at": [
+      "banco"
+     ],
+     "size": 42,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "dato",
+   "img": "s_rule",
+   "motion": "pan_r",
+   "start": [
+    "En"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "ENCUESTA LENDINGTREE (EE. UU.)",
+     "at": "+0",
+     "size": 44,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "pop",
+     "txt": "84 % LO CONSIGUIÓ",
+     "at": [
+      "ochenta"
+     ],
+     "size": 70,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "baja promedio: 6 puntos",
+     "at": [
+      "promedio"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "ejemplo",
+   "img": "s_example",
+   "motion": "pan_l",
+   "start": [
+    "Ejemplo:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "DEBES $2.000",
+     "at": "+0",
+     "size": 62,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "DEL 30 % AL 24 % ANUAL",
+     "at": [
+      "treinta"
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "≈ $120 MENOS AL AÑO",
+     "at": [
+      "ciento"
+     ],
+     "size": 60,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "como",
+   "img": "s_prompt",
+   "motion": "in",
+   "start": [
+    "Cómo"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "CÓMO PEDIRLO",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "AÑOS COMO CLIENTE · PAGAS A TIEMPO",
+     "at": [
+      "años"
+     ],
+     "size": 40,
+     "color": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "“¿PUEDEN BAJARME LA TASA?”",
+     "at": [
+      "pregunta"
+     ],
+     "size": 44,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "SI DICEN QUE NO,",
+     "at": [
+      "cuelgues."
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "NO CUELGUES",
+     "at": [
+      "cuelgues."
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "opciones",
+   "img": "s_umbrella",
+   "motion": "pan_r",
+   "start": [
+    "Pregunta"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "PREGUNTA POR:",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "PLAN DE PAGOS",
+     "at": [
+      "plan"
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "TASA PROMOCIONAL",
+     "at": [
+      "promocional"
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "img": "s_wait",
+   "motion": "in",
+   "start": [
+    "Ojo:"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "OJO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "TU MEJOR ARGUMENTO: ESTAR AL DÍA",
+     "at": [
+      "argumento"
+     ],
+     "size": 44,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Envíaselo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "ENVÍASELO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "A ESE AMIGO",
+     "at": [
+      "amigo"
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "QUE TIENE DEUDA EN LA TARJETA",
+     "at": [
+      "tiene"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "img": "s_cta",
+   "motion": "out",
+   "start": [
+    "Sígueme:"
+   ],
+   "card_y": 480,
+   "els": [
+    {
+     "k": "text",
+     "txt": "UN TRUCO NUEVO",
+     "y": 175,
+     "size": 60,
+     "color": "INK",
+     "at": "+0.3"
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 265,
+     "size": 90,
+     "color": "AMBER",
+     "at": "+0.9"
+    },
+    {
+     "k": "pill",
+     "txt": "SÍGUEME",
+     "x": 390,
+     "y": 400,
+     "size": 56,
+     "color": "WHITE",
+     "bg": "TT_RED",
+     "at": "+0",
+     "pulse": true
+    },
+    {
+     "k": "pill",
+     "txt": "GUÁRDALO",
+     "x": 730,
+     "y": 400,
+     "size": 44,
+     "color": "INK",
+     "bg": "AMBER",
+     "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿LO HAS PEDIDO?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "SÍ  o  NO",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
+    }
+   ]
+  }
+ ]
+}

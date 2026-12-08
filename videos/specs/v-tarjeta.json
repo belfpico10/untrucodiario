@@ -1,67 +1,79 @@
 {
- "script": "Tu banco gana cada vez que pagas solo el mínimo de tu tarjeta. Mira estas dos fechas. La fecha de corte: ahí se cierra tu mes y te llega el estado de cuenta. La fecha de pago: el último día para pagar. Si pagas el total del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras. Si pagas solo el mínimo, te cobran intereses sobre todo lo demás, y la deuda puede durar años. Hoy mismo: busca tus dos fechas en la app del banco y programa el pago del total. Y revisa las condiciones de tu tarjeta, porque cambian según el banco. Envíaselo a ese amigo que siempre paga solo el mínimo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Hay gente que usa la tarjeta de crédito todo el mes y no paga ni un centavo de intereses. Y al banco no le conviene que lo sepas. El secreto está en dos fechas. La fecha de corte: ahí se cierra tu mes. La fecha de pago: el último día para pagar. Si pagas el total del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras. Ejemplo: gastaste cuatrocientos dólares. Pagas los cuatrocientos, y cero de interés. Si pagas solo el mínimo, el resto empieza a generar intereses, y esa deuda crece. Y el truco extra: compra justo después de tu fecha de corte. Esa compra entra en el siguiente estado de cuenta, y tienes varias semanas más para pagarla sin intereses. Ojo: los retiros de efectivo con la tarjeta cobran interés desde el primer día. Envíaselo a ese amigo que siempre paga solo el mínimo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tú pagas el total o el mínimo?",
  "scenes": [
   {
    "name": "hook",
-   "img": "s_promise",
+   "img": "s_tempt",
+   "motion": "in",
    "start": 0,
    "els": [
     {
      "k": "text",
-     "txt": "TU BANCO GANA",
-     "y": 190,
-     "size": 76,
-     "at": 0.05
+     "txt": "USAN LA TARJETA TODO EL MES",
+     "at": 0.05,
+     "size": 52,
+     "color": "INK",
+     "y": 170
     },
     {
      "k": "pop",
-     "txt": "SI PAGAS SOLO EL MÍNIMO",
-     "y": 320,
-     "size": 60,
-     "color": "RED",
+     "txt": "Y PAGAN $0 DE INTERÉS",
      "at": [
-      "mínimo"
-     ]
+      "centavo"
+     ],
+     "size": 64,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "al banco no le conviene que lo sepas",
+     "at": [
+      "banco"
+     ],
+     "size": 42,
+     "color": "RED",
+     "y": 390
     }
    ]
   },
   {
-   "name": "corte",
+   "name": "fechas",
    "img": "s_rule",
    "motion": "pan_r",
    "start": [
-    "La"
+    "El"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "DOS FECHAS",
-     "y": 170,
+     "txt": "EL SECRETO: 2 FECHAS",
+     "at": "+0",
      "size": 56,
-     "color": "MUTED",
-     "at": "+0"
+     "color": "INK",
+     "y": 170
     },
     {
      "k": "pill",
      "txt": "FECHA DE CORTE: SE CIERRA EL MES",
-     "y": 290,
+     "at": [
+      "corte:"
+     ],
      "size": 42,
      "color": "WHITE",
      "bg": "BLUE",
-     "at": [
-      "corte:"
-     ]
+     "y": 280
     },
     {
      "k": "pill",
      "txt": "FECHA DE PAGO: ÚLTIMO DÍA",
-     "y": 400,
+     "at": [
+      "pago:"
+     ],
      "size": 42,
      "color": "WHITE",
      "bg": "GREEN",
-     "at": [
-      "pago:"
-     ]
+     "y": 390
     }
    ]
   },
@@ -76,111 +88,177 @@
     {
      "k": "text",
      "txt": "PAGA EL TOTAL",
-     "y": 190,
-     "size": 74,
-     "at": "+0"
+     "at": "+0",
+     "size": 72,
+     "color": "GREEN",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "antes de la fecha de pago",
+     "at": [
+      "antes"
+     ],
+     "size": 48,
+     "color": "MUTED",
+     "y": 280
     },
     {
      "k": "pop",
-     "txt": "= 0 INTERESES EN COMPRAS",
-     "y": 320,
-     "size": 58,
-     "color": "GREEN",
+     "txt": "0 INTERESES EN COMPRAS",
      "at": [
       "intereses"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "minimo",
-   "img": "s_wait",
-   "motion": "out",
-   "start": [
-    "Si",
-    1
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "PAGAS SOLO EL MÍNIMO",
-     "y": 190,
-     "size": 58,
-     "color": "MUTED",
-     "at": "+0"
-    },
-    {
-     "k": "pop",
-     "txt": "INTERESES + AÑOS DE DEUDA",
-     "y": 320,
-     "size": 58,
-     "color": "RED",
-     "at": [
-      "demás,"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "accion",
-   "img": "s_tempt",
-   "motion": "in",
-   "start": [
-    "Hoy"
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "HOY MISMO",
-     "y": 170,
+     ],
      "size": 60,
-     "color": "AMBER",
-     "at": "+0"
-    },
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "ejemplo",
+   "img": "s_example",
+   "motion": "pan_l",
+   "start": [
+    "Ejemplo:"
+   ],
+   "els": [
     {
      "k": "text",
-     "txt": "BUSCA TUS 2 FECHAS EN LA APP",
-     "y": 280,
-     "size": 44,
-     "at": [
-      "busca"
-     ]
+     "txt": "GASTASTE $400",
+     "at": "+0",
+     "size": 62,
+     "color": "INK",
+     "y": 170
     },
     {
      "k": "pill",
-     "txt": "PROGRAMA EL PAGO DEL TOTAL",
-     "y": 390,
+     "txt": "PAGAS $400 → $0 DE INTERÉS",
+     "at": [
+      "Pagas"
+     ],
      "size": 44,
      "color": "WHITE",
      "bg": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "SOLO EL MÍNIMO → INTERESES",
      "at": [
-      "programa"
-     ]
+      "mínimo,"
+     ],
+     "size": 44,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "COMPRA JUSTO",
+     "at": [
+      "compra"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "DESPUÉS DEL CORTE",
+     "at": [
+      "compra"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "semanas",
+   "img": "s_umbrella",
+   "motion": "pan_r",
+   "start": [
+    "Esa"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "ENTRA AL SIGUIENTE ESTADO",
+     "at": "+0",
+     "size": 52,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pop",
+     "txt": "+ SEMANAS PARA PAGAR",
+     "at": [
+      "semanas"
+     ],
+     "size": 62,
+     "color": "GREEN",
+     "y": 320
     }
    ]
   },
   {
    "name": "ojo",
-   "img": "s_promise",
-   "motion": "pan_l",
+   "img": "s_wait",
+   "motion": "in",
    "start": [
-    "revisa"
+    "Ojo:"
    ],
    "els": [
     {
-     "k": "text",
+     "k": "pill",
      "txt": "OJO",
-     "y": 190,
-     "size": 70,
-     "color": "RED",
-     "at": "+0"
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 170
     },
     {
      "k": "text",
-     "txt": "LAS CONDICIONES CAMBIAN SEGÚN EL BANCO",
-     "y": 310,
-     "size": 40,
-     "at": "+0.6"
+     "txt": "RETIRO DE EFECTIVO CON TARJETA",
+     "at": [
+      "retiros"
+     ],
+     "size": 46,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "interés desde el primer día",
+     "at": [
+      "primer"
+     ],
+     "size": 46,
+     "color": "RED",
+     "y": 390
     }
    ]
   },
@@ -195,30 +273,31 @@
     {
      "k": "pill",
      "txt": "ENVÍASELO",
-     "y": 190,
+     "at": "+0",
      "size": 56,
      "color": "WHITE",
      "bg": "BLUE",
-     "at": "+0"
+     "y": 170
     },
     {
      "k": "text",
      "txt": "A ESE AMIGO",
-     "y": 290,
-     "size": 60,
      "at": [
       "amigo"
-     ]
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
     },
     {
      "k": "text",
-     "txt": "QUE PAGA SOLO EL MÍNIMO",
-     "y": 380,
-     "size": 48,
-     "color": "BLUE",
+     "txt": "QUE SIEMPRE PAGA EL MÍNIMO",
      "at": [
       "siempre"
-     ]
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
     }
    ]
   },
@@ -237,10 +316,7 @@
      "y": 175,
      "size": 60,
      "color": "INK",
-     "at": [
-      "cada",
-      -1
-     ]
+     "at": "+0.3"
     },
     {
      "k": "text",
@@ -248,7 +324,7 @@
      "y": 265,
      "size": 90,
      "color": "AMBER",
-     "at": "+0.6"
+     "at": "+0.9"
     },
     {
      "k": "pill",
@@ -270,6 +346,41 @@
      "color": "INK",
      "bg": "AMBER",
      "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿TÚ PAGAS…?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "TOTAL  o  MÍNIMO",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   }

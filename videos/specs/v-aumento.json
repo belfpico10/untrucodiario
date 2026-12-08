@@ -1,173 +1,226 @@
 {
- "script": "Nadie te sube el sueldo por trabajar mucho. Te lo suben cuando llevas datos. Antes de pedir un aumento, prepara tres cosas. Uno: tus resultados en números, por ejemplo, reduje el tiempo de entrega en dos días. Dos: cuánto paga el mercado por tu puesto. Busca en bolsas de empleo y pregunta a colegas del sector. Tres: lo que haces hoy que antes no hacías. Pide una reunión, no lo hagas en un pasillo. Di lo que lograste, el monto que pides y lo que vas a aportar. Y si te dicen que no, pregunta qué falta y acuerda una fecha para volver a hablarlo. Envíaselo a ese amigo que lleva años esperando que se den cuenta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Hay gente que gana más que tú haciendo el mismo trabajo. La diferencia: pidieron el aumento con datos. Y nadie te lo va a ofrecer. Antes de pedirlo, prepara tres cosas. Uno: tus resultados en números, por ejemplo, reduje el tiempo de entrega en dos días. Dos: cuánto paga el mercado por tu puesto; busca en bolsas de empleo y pregunta a colegas del sector. Tres: lo que haces hoy que antes no hacías. Ejemplo: si ganas mil dólares y consigues un ocho por ciento, son ochenta más al mes: casi mil al año. Y el truco extra: pide un número concreto, no lo que puedan. Ojo: no amenaces con irte si no estás dispuesto a hacerlo. Si te dicen que no, pregunta qué te falta y acuerda una fecha para volver a hablarlo. Envíaselo a ese amigo que lleva años esperando que se den cuenta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿alguna vez has pedido un aumento?",
  "scenes": [
   {
    "name": "hook",
-   "img": "s_promise",
+   "img": "s_tempt",
+   "motion": "in",
    "start": 0,
    "els": [
     {
      "k": "text",
-     "txt": "NADIE TE SUBE EL SUELDO",
-     "y": 190,
-     "size": 62,
-     "at": 0.05
+     "txt": "GANAN MÁS QUE TÚ",
+     "at": 0.05,
+     "size": 64,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "HACIENDO EL MISMO TRABAJO",
+     "at": [
+      "mismo"
+     ],
+     "size": 52,
+     "color": "INK",
+     "y": 280
     },
     {
      "k": "pop",
-     "txt": "POR TRABAJAR MUCHO",
-     "y": 320,
-     "size": 72,
-     "color": "RED",
-     "at": [
-      "mucho."
-     ]
-    }
-   ]
-  },
-  {
-   "name": "datos",
-   "img": "s_hook",
-   "motion": "in",
-   "start": [
-    "suben"
-   ],
-   "els": [
-    {
-     "k": "pop",
-     "txt": "LLEVA 3 DATOS",
-     "y": 250,
-     "size": 96,
-     "color": "BLUE",
+     "txt": "PIDIERON CON DATOS",
      "at": [
       "datos."
-     ]
+     ],
+     "size": 62,
+     "color": "GREEN",
+     "y": 390
     }
    ]
   },
   {
-   "name": "uno",
-   "img": "s_prompt",
+   "name": "tres",
+   "img": "s_rule",
    "motion": "pan_r",
    "start": [
-    "Uno:"
+    "Antes"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "1. TUS RESULTADOS EN NÚMEROS",
-     "y": 200,
-     "size": 48,
-     "at": "+0"
+     "txt": "PREPARA 3 COSAS",
+     "at": "+0",
+     "size": 62,
+     "color": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "1. RESULTADOS EN NÚMEROS",
+     "at": [
+      "resultados"
+     ],
+     "size": 44,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 280
     },
     {
      "k": "text",
-     "txt": "“Reduje la entrega en 2 días”",
-     "y": 320,
-     "size": 44,
-     "color": "MUTED",
+     "txt": "“reduje la entrega en 2 días”",
      "at": [
       "reduje"
-     ]
+     ],
+     "size": 44,
+     "color": "MUTED",
+     "y": 390
     }
    ]
   },
   {
-   "name": "dos",
-   "img": "s_tempt",
+   "name": "mercado",
+   "img": "s_prompt",
    "motion": "in",
    "start": [
     "Dos:"
    ],
    "els": [
     {
-     "k": "text",
+     "k": "pill",
      "txt": "2. CUÁNTO PAGA EL MERCADO",
-     "y": 200,
-     "size": 50,
-     "at": "+0"
-    },
-    {
-     "k": "text",
-     "txt": "Bolsas de empleo · colegas del sector",
-     "y": 320,
-     "size": 40,
-     "color": "MUTED",
-     "at": [
-      "Busca"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "tres",
-   "img": "s_wait",
-   "motion": "out",
-   "start": [
-    "Tres:"
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "3. TUS NUEVAS RESPONSABILIDADES",
-     "y": 250,
-     "size": 46,
-     "at": "+0"
-    }
-   ]
-  },
-  {
-   "name": "como",
-   "img": "s_promise",
-   "motion": "pan_l",
-   "start": [
-    "Pide"
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "PIDE UNA REUNIÓN",
-     "y": 170,
-     "size": 60,
-     "at": "+0"
+     "at": "+0",
+     "size": 44,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 190
     },
     {
      "k": "pill",
-     "txt": "LOGROS · MONTO · APORTE",
-     "y": 300,
-     "size": 46,
+     "txt": "3. LO QUE HACES HOY DE MÁS",
+     "at": [
+      "Tres:"
+     ],
+     "size": 44,
      "color": "WHITE",
      "bg": "BLUE",
-     "at": [
-      "lograste,"
-     ]
+     "y": 320
     }
    ]
   },
   {
-   "name": "no",
-   "img": "s_hook",
-   "motion": "in",
+   "name": "ejemplo",
+   "img": "s_example",
+   "motion": "pan_l",
    "start": [
-    "si"
+    "Ejemplo:"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "¿TE DICEN QUE NO?",
-     "y": 190,
-     "size": 62,
-     "at": "+0"
+     "txt": "GANAS $1.000 · PIDES 8 %",
+     "at": "+0",
+     "size": 52,
+     "color": "INK",
+     "y": 170
+    },
+    {
+     "k": "pill",
+     "txt": "+$80 AL MES",
+     "at": [
+      "ochenta"
+     ],
+     "size": 52,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 280
     },
     {
      "k": "pop",
-     "txt": "PREGUNTA QUÉ FALTA",
-     "y": 320,
-     "size": 66,
+     "txt": "≈ $1.000 AL AÑO",
+     "at": [
+      "casi"
+     ],
+     "size": 64,
      "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "PIDE UN",
+     "at": [
+      "número"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "NÚMERO CONCRETO",
+     "at": [
+      "número"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "img": "s_wait",
+   "motion": "in",
+   "start": [
+    "Ojo:"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "OJO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "NO AMENACES CON IRTE",
+     "at": [
+      "amenaces"
+     ],
+     "size": 54,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "si es no: ¿qué me falta? y una fecha",
      "at": [
       "falta"
-     ]
+     ],
+     "size": 42,
+     "color": "BLUE",
+     "y": 390
     }
    ]
   },
@@ -182,30 +235,31 @@
     {
      "k": "pill",
      "txt": "ENVÍASELO",
-     "y": 190,
+     "at": "+0",
      "size": 56,
      "color": "WHITE",
      "bg": "BLUE",
-     "at": "+0"
+     "y": 170
     },
     {
      "k": "text",
      "txt": "A ESE AMIGO",
-     "y": 290,
-     "size": 60,
      "at": [
       "amigo"
-     ]
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
     },
     {
      "k": "text",
-     "txt": "QUE ESPERA QUE “SE DEN CUENTA”",
-     "y": 380,
+     "txt": "QUE ESPERA QUE SE DEN CUENTA",
+     "at": [
+      "esperando"
+     ],
      "size": 48,
      "color": "BLUE",
-     "at": [
-      "lleva"
-     ]
+     "y": 390
     }
    ]
   },
@@ -224,10 +278,7 @@
      "y": 175,
      "size": 60,
      "color": "INK",
-     "at": [
-      "cada",
-      -1
-     ]
+     "at": "+0.3"
     },
     {
      "k": "text",
@@ -235,7 +286,7 @@
      "y": 265,
      "size": 90,
      "color": "AMBER",
-     "at": "+0.6"
+     "at": "+0.9"
     },
     {
      "k": "pill",
@@ -257,6 +308,41 @@
      "color": "INK",
      "bg": "AMBER",
      "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿HAS PEDIDO UN AUMENTO?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "SÍ  o  NO",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   }

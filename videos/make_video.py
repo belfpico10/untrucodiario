@@ -175,9 +175,9 @@ def main():
         from PIL import Image
         ends = [SCENES[i + 1][3] - 0.25 for i in range(len(SCENES) - 1)] + [DURATION - 0.3]
         ims = [frame(e).resize((216, 384)) for e in ends]  # final de cada escena: todos los textos visibles
-        s = Image.new("RGB", (5 * 216, 2 * 384))
+        s = Image.new("RGB", (6 * 216, 2 * 384))
         for i, im in enumerate(ims):
-            s.paste(im, ((i % 5) * 216, (i // 5) * 384))
+            s.paste(im, ((i % 6) * 216, (i // 6) * 384))
         s.save(BASE / "videos" / f"contact_{args.slug}.png"); return 0
     n = int(DURATION * FPS)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),

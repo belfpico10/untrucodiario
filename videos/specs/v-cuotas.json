@@ -1,33 +1,45 @@
 {
- "script": "Las cuotas sin intereses no siempre son gratis. Antes de aceptar, pregunta dos cosas: la tasa y el total a pagar. Mira este ejemplo: una compra de quinientos dólares en doce cuotas. Sin interés, pagas quinientos. Con un dos por ciento mensual, terminas pagando unos quinientos sesenta y siete. Sesenta y siete dólares más por lo mismo. Y ojo con las comisiones, los seguros y los cargos por atraso. Si no lo comprarías al contado, probablemente no lo necesitas ahora. Mejor ahorra la cuota cada mes y compra al contado: muchas tiendas tienen descuento por pago en efectivo. Envíaselo a ese amigo que compra todo a cuotas. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Que diga sin intereses no significa que sea gratis. Y la tienda no te lo va a explicar. Antes de aceptar cuotas, pregunta dos cosas: la tasa y el total a pagar. Ejemplo: una compra de quinientos dólares en doce cuotas. Sin interés, pagas quinientos. Con un dos por ciento mensual, terminas pagando unos quinientos sesenta y siete. Sesenta y siete dólares más por lo mismo. Y el truco extra: pregunta el precio al contado. Muchas tiendas dan descuento por pago en efectivo, así que compara el total, no la cuota. Ojo con las comisiones, los seguros y los cargos por atraso: pueden convertir un sin intereses en una deuda cara. Regla rápida: si no lo comprarías al contado, probablemente no lo necesitas ahora. Mejor ahorra la cuota cada mes y compra después. Envíaselo a ese amigo que compra todo a cuotas. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tú compras a cuotas?",
  "scenes": [
   {
    "name": "hook",
    "img": "s_tempt",
+   "motion": "in",
    "start": 0,
    "els": [
     {
      "k": "text",
      "txt": "“SIN INTERESES”",
-     "y": 190,
-     "size": 72,
-     "at": 0.05
+     "at": 0.05,
+     "size": 70,
+     "color": "INK",
+     "y": 170
     },
     {
      "k": "pop",
-     "txt": "NO SIEMPRE ES GRATIS",
-     "y": 320,
-     "size": 70,
-     "color": "RED",
+     "txt": "NO SIGNIFICA GRATIS",
      "at": [
-      "siempre"
-     ]
+      "gratis."
+     ],
+     "size": 66,
+     "color": "RED",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "y la tienda no te lo va a explicar",
+     "at": [
+      "tienda"
+     ],
+     "size": 42,
+     "color": "MUTED",
+     "y": 390
     }
    ]
   },
   {
-   "name": "preg",
-   "img": "s_promise",
+   "name": "pregunta2",
+   "img": "s_rule",
    "motion": "pan_r",
    "start": [
     "Antes"
@@ -35,153 +47,236 @@
    "els": [
     {
      "k": "text",
-     "txt": "ANTES DE ACEPTAR, PREGUNTA",
-     "y": 170,
-     "size": 48,
-     "at": "+0"
+     "txt": "ANTES DE ACEPTAR",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
     },
     {
      "k": "pill",
-     "txt": "LA TASA",
-     "y": 290,
-     "size": 50,
-     "color": "WHITE",
-     "bg": "BLUE",
+     "txt": "1. ¿CUÁL ES LA TASA?",
      "at": [
       "tasa"
-     ]
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 280
     },
     {
      "k": "pill",
-     "txt": "EL TOTAL A PAGAR",
-     "y": 400,
-     "size": 50,
-     "bg": "AMBER",
+     "txt": "2. ¿CUÁL ES EL TOTAL?",
      "at": [
       "total"
-     ]
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   },
   {
-   "name": "ej",
-   "img": "s_hook",
-   "motion": "in",
+   "name": "ejemplo",
+   "img": "s_example",
+   "motion": "pan_l",
    "start": [
-    "Mira"
+    "Ejemplo:"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "EJEMPLO: $500 EN 12 CUOTAS",
-     "y": 170,
-     "size": 50,
-     "at": "+0"
+     "txt": "$500 EN 12 CUOTAS",
+     "at": "+0",
+     "size": 62,
+     "color": "INK",
+     "y": 170
     },
     {
      "k": "pill",
-     "txt": "SIN INTERÉS → $500",
-     "y": 290,
-     "size": 48,
-     "color": "WHITE",
-     "bg": "GREEN",
+     "txt": "SIN INTERÉS: $500",
      "at": [
       "Sin"
-     ]
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 280
     },
     {
      "k": "pill",
-     "txt": "2% MENSUAL → $567",
-     "y": 400,
-     "size": 48,
-     "color": "WHITE",
-     "bg": "RED",
+     "txt": "AL 2 % MENSUAL: ≈ $567",
      "at": [
       "Con"
-     ]
+     ],
+     "size": 46,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 390
     }
    ]
   },
   {
    "name": "mas",
    "img": "s_wait",
-   "motion": "out",
+   "motion": "in",
    "start": [
-    "más"
+    "Sesenta"
    ],
    "els": [
     {
      "k": "pop",
      "txt": "+$67 POR LO MISMO",
-     "y": 220,
-     "size": 84,
+     "at": "+0",
+     "size": 70,
      "color": "RED",
-     "at": "+0"
-    },
-    {
-     "k": "text",
-     "txt": "Y OJO CON COMISIONES Y SEGUROS",
-     "y": 360,
-     "size": 40,
-     "color": "MUTED",
-     "at": [
-      "ojo"
-     ]
+     "y": 250
     }
    ]
   },
   {
-   "name": "contado",
-   "img": "s_umbrella",
+   "name": "extra",
+   "img": "s_promise",
    "motion": "in",
    "start": [
-    "Si"
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "PREGUNTA EL PRECIO",
+     "at": [
+      "precio"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "AL CONTADO",
+     "at": [
+      "precio"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "total",
+   "img": "s_adjust",
+   "motion": "pan_r",
+   "start": [
+    "Muchas"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "¿LO COMPRARÍAS AL CONTADO?",
-     "y": 190,
-     "size": 50,
-     "at": "+0"
+     "txt": "DESCUENTO EN EFECTIVO",
+     "at": "+0",
+     "size": 56,
+     "color": "INK",
+     "y": 170
     },
     {
      "k": "pop",
-     "txt": "SI NO, NO LO NECESITAS AHORA",
-     "y": 320,
-     "size": 50,
-     "color": "AMBER",
+     "txt": "COMPARA EL TOTAL",
      "at": [
-      "probablemente"
-     ]
+      "compara"
+     ],
+     "size": 62,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "no la cuota",
+     "at": [
+      "cuota."
+     ],
+     "size": 50,
+     "color": "MUTED",
+     "y": 390
     }
    ]
   },
   {
-   "name": "truco",
+   "name": "ojo",
    "img": "s_hook",
-   "motion": "pan_l",
+   "motion": "in",
    "start": [
-    "Mejor"
+    "Ojo"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "OJO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "COMISIONES · SEGUROS · ATRASOS",
+     "at": [
+      "comisiones,"
+     ],
+     "size": 46,
+     "color": "INK",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "regla",
+   "img": "s_umbrella",
+   "motion": "out",
+   "start": [
+    "Regla"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "AHORRA LA CUOTA",
-     "y": 190,
-     "size": 66,
-     "at": "+0"
+     "txt": "¿NO LO COMPRARÍAS AL CONTADO?",
+     "at": "+0",
+     "size": 50,
+     "color": "INK",
+     "y": 170
     },
     {
-     "k": "pill",
-     "txt": "PIDE DESCUENTO POR CONTADO",
-     "y": 330,
-     "size": 46,
-     "color": "WHITE",
-     "bg": "GREEN",
+     "k": "pop",
+     "txt": "NO LO NECESITAS AHORA",
      "at": [
-      "descuento"
-     ]
+      "necesitas"
+     ],
+     "size": 58,
+     "color": "BLUE",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "ahorra la cuota y compra después",
+     "at": [
+      "ahorra"
+     ],
+     "size": 46,
+     "color": "GREEN",
+     "y": 390
     }
    ]
   },
@@ -196,30 +291,31 @@
     {
      "k": "pill",
      "txt": "ENVÍASELO",
-     "y": 190,
+     "at": "+0",
      "size": 56,
      "color": "WHITE",
      "bg": "BLUE",
-     "at": "+0"
+     "y": 170
     },
     {
      "k": "text",
      "txt": "A ESE AMIGO",
-     "y": 290,
-     "size": 60,
      "at": [
       "amigo"
-     ]
+     ],
+     "size": 60,
+     "color": "INK",
+     "y": 280
     },
     {
      "k": "text",
      "txt": "QUE COMPRA TODO A CUOTAS",
-     "y": 380,
-     "size": 48,
-     "color": "BLUE",
      "at": [
       "compra"
-     ]
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 390
     }
    ]
   },
@@ -238,10 +334,7 @@
      "y": 175,
      "size": 60,
      "color": "INK",
-     "at": [
-      "cada",
-      -1
-     ]
+     "at": "+0.3"
     },
     {
      "k": "text",
@@ -249,7 +342,7 @@
      "y": 265,
      "size": 90,
      "color": "AMBER",
-     "at": "+0.6"
+     "at": "+0.9"
     },
     {
      "k": "pill",
@@ -271,6 +364,41 @@
      "color": "INK",
      "bg": "AMBER",
      "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿COMPRAS A CUOTAS?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "SÍ  o  NO",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   }
