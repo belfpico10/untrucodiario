@@ -1,36 +1,37 @@
 {
- "script": "El banco gana cada mes que no sabes cuál deuda pagar primero. Día seis de siete. Haz una lista: cuánto debes y qué interés te cobra cada deuda. Paga el mínimo en todas, sin atrasarte. Método bola de nieve: el extra va a la deuda más pequeña. Cuando la terminas, ese pago se suma a la siguiente, y ves avances rápido. Método avalancha: el extra va a la de interés más alto. Tardas más en cerrar la primera, pero pagas menos intereses en total. Si necesitas motivación, bola de nieve. Si eres constante, avalancha. Mañana, día siete: metas y revisión mensual. Envíaselo a ese amigo que no sabe por cuál deuda empezar. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Dos personas deben lo mismo, y una paga menos intereses. La diferencia es el orden en que pagan, y al banco no le conviene que lo sepas. Haz una lista: cuánto debes y qué interés te cobra cada deuda. Paga el mínimo en todas, sin atrasarte. Método avalancha: el dinero extra va a la deuda con el interés más alto. Así pagas menos intereses en total. Método bola de nieve: el extra va a la deuda más pequeña. La cierras rápido, y eso motiva. Y el truco extra: cuando terminas una deuda, no te gastes esa cuota. Súmala a la siguiente. Cada pago es más grande, y sales antes. Ojo: si te atrasas en una, los cargos se comen tu avance. Envíaselo a ese amigo que no sabe por cuál deuda empezar. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tú eres de avalancha o de bola de nieve?",
  "scenes": [
   {
    "name": "hook",
-   "img": "s_promise",
+   "img": "s_tempt",
    "motion": "in",
    "start": 0,
    "els": [
     {
-     "k": "pill",
-     "txt": "DÍA 6 DE 7",
+     "k": "text",
+     "txt": "DEBEN LO MISMO",
      "at": 0.05,
-     "size": 44,
-     "color": "WHITE",
-     "bg": "BLUE",
+     "size": 64,
+     "color": "INK",
      "y": 170
     },
     {
-     "k": "text",
-     "txt": "EL BANCO GANA",
-     "at": 0.3,
-     "size": 60,
-     "color": "INK",
+     "k": "pop",
+     "txt": "UNO PAGA MENOS INTERESES",
+     "at": [
+      "menos"
+     ],
+     "size": 58,
+     "color": "GREEN",
      "y": 280
     },
     {
-     "k": "pop",
-     "txt": "SI NO SABES CUÁL PAGAR",
+     "k": "text",
+     "txt": "al banco no le conviene que lo sepas",
      "at": [
-      "deuda"
+      "banco"
      ],
-     "size": 64,
+     "size": 42,
      "color": "RED",
      "y": 390
     }
@@ -45,62 +46,70 @@
    ],
    "els": [
     {
-     "k": "text",
-     "txt": "PASO 1: HAZ UNA LISTA",
+     "k": "pill",
+     "txt": "SERIE ORDENA TU DINERO · DÍA 6/7",
      "at": "+0",
-     "size": 56,
-     "color": "INK",
+     "size": 34,
+     "color": "WHITE",
+     "bg": "BLUE",
      "y": 170
     },
     {
-     "k": "pill",
-     "txt": "CUÁNTO DEBES",
-     "at": [
-      "cuánto"
-     ],
-     "size": 46,
+     "k": "text",
+     "txt": "LISTA: CUÁNTO DEBES Y A QUÉ INTERÉS",
+     "at": "+0",
+     "size": 44,
      "color": "INK",
-     "bg": "AMBER",
      "y": 280
     },
     {
      "k": "pill",
-     "txt": "QUÉ INTERÉS TE COBRA",
+     "txt": "MÍNIMO EN TODAS, SIN ATRASOS",
      "at": [
-      "interés"
+      "mínimo"
      ],
-     "size": 46,
+     "size": 44,
      "color": "WHITE",
-     "bg": "RED",
+     "bg": "BLUE",
      "y": 390
     }
    ]
   },
   {
-   "name": "minimo",
-   "img": "s_wait",
-   "motion": "out",
+   "name": "avalancha",
+   "img": "s_avalanche",
+   "motion": "in",
    "start": [
-    "Paga"
+    "Método"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "PAGA EL MÍNIMO",
+     "txt": "AVALANCHA",
      "at": "+0",
-     "size": 56,
+     "size": 70,
+     "color": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "extra → el interés más alto",
+     "at": [
+      "extra"
+     ],
+     "size": 48,
      "color": "INK",
-     "y": 190
+     "y": 280
     },
     {
      "k": "pop",
-     "txt": "EN TODAS",
+     "txt": "MENOS INTERESES EN TOTAL",
      "at": [
-      "todas,"
+      "total."
      ],
-     "size": 80,
-     "color": "BLUE",
-     "y": 320
+     "size": 54,
+     "color": "GREEN",
+     "y": 390
     }
    ]
   },
@@ -114,139 +123,98 @@
    "els": [
     {
      "k": "text",
-     "txt": "MÉTODO 1",
+     "txt": "BOLA DE NIEVE",
      "at": "+0",
-     "size": 46,
-     "color": "MUTED",
+     "size": 66,
+     "color": "BLUE",
      "y": 170
     },
     {
-     "k": "pop",
-     "txt": "BOLA DE NIEVE",
-     "at": [
-      "bola"
-     ],
-     "size": 74,
-     "color": "BLUE",
-     "y": 280
-    },
-    {
-     "k": "pill",
-     "txt": "EXTRA → LA MÁS PEQUEÑA",
+     "k": "text",
+     "txt": "extra → la deuda más pequeña",
      "at": [
       "extra"
      ],
-     "size": 44,
+     "size": 48,
      "color": "INK",
-     "bg": "AMBER",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "LA CIERRAS RÁPIDO",
+     "at": [
+      "motiva."
+     ],
+     "size": 58,
+     "color": "GREEN",
      "y": 390
     }
    ]
   },
   {
-   "name": "aval",
-   "img": "s_avalanche",
+   "name": "extra",
+   "img": "s_promise",
    "motion": "in",
    "start": [
-    "Método",
-    1
+    "truco",
+    0
    ],
    "els": [
     {
-     "k": "text",
-     "txt": "MÉTODO 2",
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
      "at": "+0",
-     "size": 46,
-     "color": "MUTED",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
      "y": 170
     },
     {
-     "k": "pop",
-     "txt": "AVALANCHA",
+     "k": "text",
+     "txt": "TERMINAS UNA →",
      "at": [
-      "avalancha:"
+      "terminas"
      ],
-     "size": 80,
+     "size": 58,
      "color": "GREEN",
      "y": 280
     },
     {
-     "k": "pill",
-     "txt": "EXTRA → EL INTERÉS MÁS ALTO",
+     "k": "text",
+     "txt": "SUMA ESA CUOTA A LA SIGUIENTE",
      "at": [
-      "alto."
+      "terminas"
      ],
-     "size": 42,
-     "color": "WHITE",
-     "bg": "RED",
+     "size": 58,
+     "color": "GREEN",
      "y": 390
     }
    ]
   },
   {
-   "name": "elegir",
-   "img": "s_hook",
-   "motion": "out",
+   "name": "ojo",
+   "img": "s_wait",
+   "motion": "in",
    "start": [
-    "Si"
+    "Ojo:"
    ],
    "els": [
     {
-     "k": "text",
-     "txt": "¿CUÁL ELEGIR?",
+     "k": "pill",
+     "txt": "OJO",
      "at": "+0",
      "size": 56,
-     "color": "INK",
-     "y": 170
-    },
-    {
-     "k": "pill",
-     "txt": "MOTIVACIÓN → BOLA DE NIEVE",
-     "at": [
-      "motivación,"
-     ],
-     "size": 42,
      "color": "WHITE",
-     "bg": "BLUE",
-     "y": 280
-    },
-    {
-     "k": "pill",
-     "txt": "CONSTANCIA → AVALANCHA",
-     "at": [
-      "constante,"
-     ],
-     "size": 42,
-     "color": "WHITE",
-     "bg": "GREEN",
-     "y": 390
-    }
-   ]
-  },
-  {
-   "name": "manana",
-   "img": "s_promise",
-   "motion": "out",
-   "start": [
-    "Mañana,"
-   ],
-   "els": [
-    {
-     "k": "pill",
-     "txt": "MAÑANA · DÍA 7 DE 7",
-     "at": "+0",
-     "size": 46,
-     "color": "WHITE",
-     "bg": "BLUE",
+     "bg": "RED",
      "y": 190
     },
     {
      "k": "text",
-     "txt": "METAS Y REVISIÓN MENSUAL",
+     "txt": "LOS ATRASOS SE COMEN TU AVANCE",
      "at": [
-      "día"
+      "cargos"
      ],
-     "size": 58,
+     "size": 46,
      "color": "INK",
      "y": 320
     }
@@ -281,7 +249,7 @@
     },
     {
      "k": "text",
-     "txt": "QUE NO SABE CUÁL PAGAR PRIMERO",
+     "txt": "QUE NO SABE POR CUÁL EMPEZAR",
      "at": [
       "sabe"
      ],
@@ -306,10 +274,7 @@
      "y": 175,
      "size": 60,
      "color": "INK",
-     "at": [
-      "cada",
-      -1
-     ]
+     "at": "+0.3"
     },
     {
      "k": "text",
@@ -317,7 +282,7 @@
      "y": 265,
      "size": 90,
      "color": "AMBER",
-     "at": "+0.6"
+     "at": "+0.9"
     },
     {
      "k": "pill",
@@ -339,6 +304,41 @@
      "color": "INK",
      "bg": "AMBER",
      "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿CUÁL USAS?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "AVALANCHA  o  BOLA DE NIEVE",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   }

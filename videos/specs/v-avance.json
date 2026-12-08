@@ -1,5 +1,5 @@
 {
- "script": "Sacar efectivo del cajero con tu tarjeta de crédito es de las formas más caras de conseguir dinero. Y el cajero no te lo advierte. Se llama avance de efectivo, y tiene tres costos. Uno: normalmente una comisión por el retiro. Dos: una tasa de interés que suele ser más alta que la de tus compras. Tres: el interés corre desde el mismo día del retiro, sin periodo de gracia. Ejemplo: retiras doscientos dólares y pagas el total en tu fecha de pago. Igual pagaste la comisión y los intereses de esos días. Y el truco extra: busca en tu estado de cuenta la tasa de avance de efectivo. Si necesitas efectivo, usa tu tarjeta de débito; y si es una emergencia, compara antes el costo con un préstamo personal. Ojo: aunque salga del mismo plástico, retirar no es una compra normal. Envíaselo a ese amigo que saca plata del cajero con la tarjeta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿lo has hecho alguna vez?",
+ "script": "Interés desde el primer día: eso pagas si sacas efectivo del cajero con tu tarjeta de crédito. Es de las formas más caras de conseguir dinero, y el cajero no te lo advierte. Se llama avance de efectivo, y tiene tres costos. Uno: normalmente una comisión por el retiro. Dos: una tasa de interés que suele ser más alta que la de tus compras. Tres: el interés corre desde el mismo día del retiro, sin periodo de gracia. Ejemplo: retiras doscientos dólares y pagas el total en tu fecha de pago. Igual pagaste la comisión y los intereses de esos días. Y el truco extra: busca en tu estado de cuenta la tasa de avance de efectivo. Si necesitas efectivo, usa tu tarjeta de débito; y si es una emergencia, compara antes el costo con un préstamo personal. Ojo: aunque salga del mismo plástico, retirar no es una compra normal. Envíaselo a ese amigo que saca plata del cajero con la tarjeta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿lo has hecho alguna vez?",
  "scenes": [
   {
    "name": "hook",
@@ -8,21 +8,21 @@
    "start": 0,
    "els": [
     {
-     "k": "text",
-     "txt": "EFECTIVO CON TARJETA DE CRÉDITO",
+     "k": "pop",
+     "txt": "INTERÉS DESDE EL DÍA 1",
      "at": 0.05,
-     "size": 46,
-     "color": "INK",
+     "size": 66,
+     "color": "RED",
      "y": 170
     },
     {
-     "k": "pop",
-     "txt": "DE LO MÁS CARO",
+     "k": "text",
+     "txt": "EFECTIVO CON TARJETA DE CRÉDITO",
      "at": [
-      "caras"
+      "efectivo"
      ],
-     "size": 70,
-     "color": "RED",
+     "size": 46,
+     "color": "INK",
      "y": 280
     },
     {

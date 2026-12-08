@@ -1,112 +1,138 @@
 {
- "script": "Si ahorras lo que te sobra, nunca vas a ahorrar. Día cuatro de siete: págate primero. Siempre aparece un gasto, y a fin de mes no queda nada. Por eso el ahorro va primero: apenas cobras, lo separas, y vives con el resto. Tres pasos. Uno: elige un monto fijo, aunque sea pequeño. Dos: hazlo automático, con una transferencia programada el día de cobro. Tres: mándalo a otra cuenta que no veas todos los días. Si no te alcanza, empieza con poco y súbelo con cada aumento. Mañana, día cinco: cuántos meses aguantarías sin sueldo. Envíaselo a ese amigo que dice que ahorra lo que le sobra. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Mil doscientos dólares al año, sin pensarlo. Eso junta quien se paga primero. Si ahorras lo que te sobra, a fin de mes no queda nada, porque siempre aparece un gasto. El secreto: el ahorro va primero. Apenas cobras, lo separas, y vives con el resto. Ejemplo: cincuenta dólares cada quincena son mil doscientos al año. Tres pasos. Uno: un monto fijo, aunque sea pequeño. Dos: automático, con una transferencia programada el día de cobro. Tres: a otra cuenta que no veas todos los días. Y el truco extra: cada vez que te suban el sueldo, sube también tu ahorro, antes de acostumbrarte a gastar más. Ojo: si el monto no te deja pagar lo esencial, bájalo. Mejor poco y constante. Envíaselo a ese amigo que dice que ahorra lo que le sobra. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tú ahorras primero o lo que sobra?",
  "scenes": [
   {
    "name": "hook",
-   "img": "s_hook",
+   "img": "s_tempt",
    "motion": "in",
    "start": 0,
    "els": [
     {
-     "k": "pill",
-     "txt": "DÍA 4 DE 7",
+     "k": "pop",
+     "txt": "$1.200 AL AÑO",
      "at": 0.05,
-     "size": 44,
-     "color": "WHITE",
-     "bg": "BLUE",
+     "size": 78,
+     "color": "GREEN",
      "y": 170
     },
     {
      "k": "text",
-     "txt": "SI AHORRAS LO QUE TE SOBRA",
-     "at": 0.3,
+     "txt": "SIN PENSARLO",
+     "at": [
+      "pensarlo."
+     ],
      "size": 60,
      "color": "INK",
      "y": 280
     },
     {
-     "k": "pop",
-     "txt": "NUNCA VAS A AHORRAR",
-     "at": [
-      "nunca"
-     ],
-     "size": 64,
-     "color": "RED",
-     "y": 390
-    }
-   ]
-  },
-  {
-   "name": "regla",
-   "img": "s_rule",
-   "motion": "pan_r",
-   "start": [
-    "Día"
-   ],
-   "els": [
-    {
-     "k": "pop",
-     "txt": "PÁGATE PRIMERO",
-     "at": [
-      "págate"
-     ],
-     "size": 80,
-     "color": "GREEN",
-     "y": 190
-    },
-    {
      "k": "text",
-     "txt": "siempre aparece un gasto",
+     "txt": "quien se paga primero",
      "at": [
-      "Siempre"
+      "primero."
      ],
      "size": 46,
-     "color": "MUTED",
-     "y": 320
-    }
-   ]
-  },
-  {
-   "name": "separa",
-   "img": "s_promise",
-   "motion": "in",
-   "start": [
-    "Por"
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "APENAS COBRAS",
-     "at": "+0",
-     "size": 56,
-     "color": "INK",
-     "y": 170
-    },
-    {
-     "k": "pill",
-     "txt": "SEPARAS EL AHORRO",
-     "at": [
-      "separas,"
-     ],
-     "size": 48,
-     "color": "WHITE",
-     "bg": "GREEN",
-     "y": 280
-    },
-    {
-     "k": "text",
-     "txt": "y vives con el resto",
-     "at": [
-      "resto."
-     ],
-     "size": 48,
      "color": "BLUE",
      "y": 390
     }
    ]
   },
   {
-   "name": "p1",
+   "name": "sobra",
+   "img": "s_wait",
+   "motion": "pan_r",
+   "start": [
+    "Si"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "SERIE ORDENA TU DINERO · DÍA 4/7",
+     "at": "+0",
+     "size": 34,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿AHORRAS LO QUE SOBRA?",
+     "at": "+0",
+     "size": 52,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pop",
+     "txt": "NO QUEDA NADA",
+     "at": [
+      "nada,"
+     ],
+     "size": 66,
+     "color": "RED",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "primero",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "El"
+   ],
+   "els": [
+    {
+     "k": "pop",
+     "txt": "PÁGATE PRIMERO",
+     "at": "+0",
+     "size": 74,
+     "color": "GREEN",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "apenas cobras, lo separas",
+     "at": [
+      "Apenas"
+     ],
+     "size": 48,
+     "color": "BLUE",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "ejemplo",
+   "img": "s_example",
+   "motion": "pan_l",
+   "start": [
+    "Ejemplo:"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "$50 CADA QUINCENA",
+     "at": "+0",
+     "size": 50,
+     "color": "WHITE",
+     "bg": "GREEN",
+     "y": 190
+    },
+    {
+     "k": "pop",
+     "txt": "= $1.200 AL AÑO",
+     "at": [
+      "mil"
+     ],
+     "size": 70,
+     "color": "GREEN",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "pasos",
    "img": "s_prompt",
    "motion": "in",
    "start": [
@@ -115,21 +141,13 @@
    "els": [
     {
      "k": "text",
-     "txt": "3 PASOS",
-     "at": "+0",
-     "size": 66,
-     "color": "BLUE",
-     "y": 170
-    },
-    {
-     "k": "text",
      "txt": "1. MONTO FIJO",
      "at": [
       "Uno:"
      ],
-     "size": 52,
+     "size": 54,
      "color": "INK",
-     "y": 280
+     "y": 170
     },
     {
      "k": "text",
@@ -139,103 +157,97 @@
      ],
      "size": 46,
      "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "3. OTRA CUENTA",
+     "at": [
+      "Tres:",
+      0
+     ],
+     "size": 54,
+     "color": "INK",
      "y": 390
     }
    ]
   },
   {
-   "name": "p3",
-   "img": "s_tempt",
-   "motion": "pan_l",
+   "name": "extra",
+   "img": "s_promise",
+   "motion": "in",
    "start": [
-    "Tres:"
+    "truco",
+    0
    ],
    "els": [
     {
-     "k": "text",
-     "txt": "3. OTRA CUENTA",
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
      "at": "+0",
-     "size": 60,
+     "size": 54,
      "color": "INK",
-     "y": 190
-    },
-    {
-     "k": "text",
-     "txt": "que no veas todos los días",
-     "at": [
-      "veas"
-     ],
-     "size": 46,
-     "color": "MUTED",
-     "y": 320
-    }
-   ]
-  },
-  {
-   "name": "poco",
-   "img": "s_umbrella",
-   "motion": "out",
-   "start": [
-    "Si"
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "¿NO TE ALCANZA?",
-     "at": "+0",
-     "size": 56,
-     "color": "INK",
+     "bg": "AMBER",
      "y": 170
     },
     {
-     "k": "pill",
-     "txt": "EMPIEZA CON POCO",
+     "k": "text",
+     "txt": "TE SUBEN EL SUELDO →",
      "at": [
-      "empieza"
+      "suban"
      ],
-     "size": 50,
-     "color": "WHITE",
-     "bg": "BLUE",
+     "size": 58,
+     "color": "GREEN",
      "y": 280
     },
     {
      "k": "text",
-     "txt": "y súbelo con cada aumento",
+     "txt": "SUBE TU AHORRO",
      "at": [
-      "súbelo"
+      "suban"
      ],
-     "size": 46,
+     "size": 58,
      "color": "GREEN",
      "y": 390
     }
    ]
   },
   {
-   "name": "manana",
-   "img": "s_promise",
-   "motion": "out",
+   "name": "ojo",
+   "img": "s_hook",
+   "motion": "in",
    "start": [
-    "Mañana,"
+    "Ojo:"
    ],
    "els": [
     {
      "k": "pill",
-     "txt": "MAÑANA · DÍA 5 DE 7",
+     "txt": "OJO",
      "at": "+0",
-     "size": 46,
+     "size": 56,
      "color": "WHITE",
-     "bg": "BLUE",
-     "y": 190
+     "bg": "RED",
+     "y": 170
     },
     {
      "k": "text",
-     "txt": "TU FONDO DE EMERGENCIA",
+     "txt": "PRIMERO LO ESENCIAL",
      "at": [
-      "día"
+      "esencial,"
      ],
-     "size": 58,
+     "size": 56,
      "color": "INK",
-     "y": 320
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "mejor poco y constante",
+     "at": [
+      "constante."
+     ],
+     "size": 48,
+     "color": "GREEN",
+     "y": 390
     }
    ]
   },
@@ -293,10 +305,7 @@
      "y": 175,
      "size": 60,
      "color": "INK",
-     "at": [
-      "cada",
-      -1
-     ]
+     "at": "+0.3"
     },
     {
      "k": "text",
@@ -304,7 +313,7 @@
      "y": 265,
      "size": 90,
      "color": "AMBER",
-     "at": "+0.6"
+     "at": "+0.9"
     },
     {
      "k": "pill",
@@ -326,6 +335,41 @@
      "color": "INK",
      "bg": "AMBER",
      "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿AHORRAS PRIMERO O LO QUE SOBRA?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "PRIMERO  o  SOBRA",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   }

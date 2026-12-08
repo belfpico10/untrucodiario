@@ -1,37 +1,38 @@
 {
- "script": "Quiero ahorrar no es una meta, y por eso nunca llegas. Día siete de siete. Una meta tiene número y fecha: por ejemplo, mil ochocientos dólares de fondo de emergencia para junio. Divide entre los meses y sabrás cuánto separar cada vez que cobras. Y agenda una revisión mensual de veinte minutos: compara tus sobres con lo que gastaste, mira dónde te pasaste y ajusta el próximo mes. Ponla en el calendario, el día después de cobrar. Celebra cada avance, aunque sea pequeño. Ya tienes los siete pasos: radiografía, suscripciones, sobres, págate primero, fondo, deudas y metas. Envíaselo a ese amigo que necesita ordenar su dinero. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Veinte minutos al mes. Eso separa a quien ordena su dinero de quien lo intenta cada enero. Primero: quiero ahorrar no es una meta. Una meta tiene número y fecha. Ejemplo: mil ochocientos dólares de fondo de emergencia en doce meses. Divide: ciento cincuenta por mes, y ya sabes cuánto separar cada vez que cobras. Y el truco extra: agenda una revisión mensual de veinte minutos, el día después de cobrar. Compara tus sobres con lo que gastaste, mira dónde te pasaste y ajusta el próximo mes. Ojo: si un mes fallas, no abandones. Ajusta la meta, no la tires. Con esto cierras la serie: radiografía, cobros, sobres, págate primero, fondo, deudas y metas. Envíaselo a ese amigo que necesita ordenar su dinero. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tienes una meta con número y fecha?",
  "scenes": [
   {
    "name": "hook",
-   "img": "s_wait",
+   "img": "s_tempt",
    "motion": "in",
    "start": 0,
    "els": [
     {
-     "k": "pill",
-     "txt": "DÍA 7 DE 7",
+     "k": "pop",
+     "txt": "20 MINUTOS AL MES",
      "at": 0.05,
-     "size": 44,
-     "color": "WHITE",
-     "bg": "BLUE",
+     "size": 70,
+     "color": "GREEN",
      "y": 170
     },
     {
      "k": "text",
-     "txt": "“QUIERO AHORRAR”",
-     "at": 0.3,
-     "size": 60,
+     "txt": "ORDENAN SU DINERO",
+     "at": [
+      "ordena"
+     ],
+     "size": 56,
      "color": "INK",
      "y": 280
     },
     {
-     "k": "pop",
-     "txt": "NO ES UNA META",
+     "k": "text",
+     "txt": "mientras otros lo intentan cada enero",
      "at": [
-      "meta,"
+      "intenta"
      ],
-     "size": 64,
-     "color": "RED",
+     "size": 42,
+     "color": "MUTED",
      "y": 390
     }
    ]
@@ -41,49 +42,109 @@
    "img": "s_rule",
    "motion": "pan_r",
    "start": [
-    "Una"
+    "Primero:"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "SERIE ORDENA TU DINERO · DÍA 7/7",
+     "at": "+0",
+     "size": 34,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 190
+    },
+    {
+     "k": "text",
+     "txt": "META = NÚMERO + FECHA",
+     "at": [
+      "número"
+     ],
+     "size": 56,
+     "color": "BLUE",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "ejemplo",
+   "img": "s_example",
+   "motion": "pan_l",
+   "start": [
+    "Ejemplo:"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "NÚMERO + FECHA",
+     "txt": "$1.800 EN 12 MESES",
      "at": "+0",
-     "size": 66,
-     "color": "BLUE",
+     "size": 60,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pop",
+     "txt": "= $150 POR MES",
+     "at": [
+      "ciento"
+     ],
+     "size": 70,
+     "color": "GREEN",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
      "y": 170
     },
     {
-     "k": "pill",
-     "txt": "$1.800 PARA JUNIO",
+     "k": "text",
+     "txt": "REVISIÓN MENSUAL",
      "at": [
-      "ochocientos"
+      "revisión"
      ],
-     "size": 50,
-     "color": "WHITE",
-     "bg": "GREEN",
+     "size": 58,
+     "color": "GREEN",
      "y": 280
     },
     {
      "k": "text",
-     "txt": "ejemplo ilustrativo",
-     "at": "+0.5",
-     "size": 40,
-     "color": "MUTED",
+     "txt": "DE 20 MINUTOS",
+     "at": [
+      "revisión"
+     ],
+     "size": 58,
+     "color": "GREEN",
      "y": 390
     }
    ]
   },
   {
-   "name": "divide",
-   "img": "s_example",
-   "motion": "in",
+   "name": "revision",
+   "img": "s_adjust",
+   "motion": "pan_r",
    "start": [
-    "Divide"
+    "Compara"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "DIVIDE ENTRE LOS MESES",
+     "txt": "COMPARA · MIRA · AJUSTA",
      "at": "+0",
      "size": 56,
      "color": "INK",
@@ -91,10 +152,8 @@
     },
     {
      "k": "text",
-     "txt": "= LO QUE SEPARAS AL COBRAR",
-     "at": [
-      "separar"
-     ],
+     "txt": "el día después de cobrar",
+     "at": "+0.5",
      "size": 46,
      "color": "BLUE",
      "y": 320
@@ -102,116 +161,77 @@
    ]
   },
   {
-   "name": "rev",
-   "img": "s_prompt",
+   "name": "ojo",
+   "img": "s_wait",
    "motion": "in",
    "start": [
-    "Y"
+    "Ojo:"
    ],
    "els": [
-    {
-     "k": "text",
-     "txt": "REVISIÓN MENSUAL",
-     "at": "+0",
-     "size": 60,
-     "color": "BLUE",
-     "y": 170
-    },
     {
      "k": "pill",
-     "txt": "20 MINUTOS",
-     "at": [
-      "veinte"
-     ],
-     "size": 50,
-     "color": "INK",
-     "bg": "AMBER",
-     "y": 280
-    },
-    {
-     "k": "text",
-     "txt": "compara · mira · ajusta",
-     "at": [
-      "compara"
-     ],
-     "size": 46,
-     "color": "MUTED",
-     "y": 390
-    }
-   ]
-  },
-  {
-   "name": "cal",
-   "img": "s_wait",
-   "motion": "pan_l",
-   "start": [
-    "Ponla"
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "EN EL CALENDARIO",
+     "txt": "OJO",
      "at": "+0",
      "size": 56,
-     "color": "INK",
+     "color": "WHITE",
+     "bg": "RED",
      "y": 170
     },
     {
      "k": "text",
-     "txt": "EL DÍA DESPUÉS DE COBRAR",
+     "txt": "¿FALLASTE UN MES?",
      "at": [
-      "después"
+      "fallas,"
      ],
-     "size": 48,
-     "color": "BLUE",
+     "size": 54,
+     "color": "INK",
      "y": 280
     },
     {
-     "k": "pop",
-     "txt": "CELEBRA CADA AVANCE",
+     "k": "text",
+     "txt": "ajusta la meta, no la tires",
      "at": [
-      "Celebra"
+      "Ajusta"
      ],
-     "size": 60,
+     "size": 48,
      "color": "GREEN",
      "y": 390
     }
    ]
   },
   {
-   "name": "resumen",
-   "img": "s_promise",
-   "motion": "out",
+   "name": "cierre",
+   "img": "s_umbrella",
+   "motion": "in",
    "start": [
-    "Ya"
+    "Con"
    ],
    "els": [
     {
-     "k": "pill",
-     "txt": "SERIE COMPLETA",
+     "k": "text",
+     "txt": "LOS 7 PASOS",
      "at": "+0",
-     "size": 46,
-     "color": "WHITE",
-     "bg": "GREEN",
+     "size": 62,
+     "color": "BLUE",
      "y": 170
     },
     {
      "k": "text",
-     "txt": "GASTOS · SUSCRIPCIONES · SOBRES",
+     "txt": "RADIOGRAFÍA · COBROS · SOBRES · PÁGATE",
      "at": [
       "radiografía,"
      ],
-     "size": 40,
+     "size": 38,
      "color": "INK",
      "y": 280
     },
     {
      "k": "text",
-     "txt": "PÁGATE · FONDO · DEUDAS · METAS",
+     "txt": "FONDO · DEUDAS · METAS",
      "at": [
-      "págate"
+      "fondo,"
      ],
-     "size": 40,
+     "size": 44,
      "color": "INK",
      "y": 390
     }
@@ -271,10 +291,7 @@
      "y": 175,
      "size": 60,
      "color": "INK",
-     "at": [
-      "cada",
-      -1
-     ]
+     "at": "+0.3"
     },
     {
      "k": "text",
@@ -282,7 +299,7 @@
      "y": 265,
      "size": 90,
      "color": "AMBER",
-     "at": "+0.6"
+     "at": "+0.9"
     },
     {
      "k": "pill",
@@ -304,6 +321,41 @@
      "color": "INK",
      "bg": "AMBER",
      "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿TIENES UNA META CON FECHA?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "SÍ  o  NO",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   }

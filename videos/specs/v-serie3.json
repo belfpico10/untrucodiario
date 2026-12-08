@@ -1,37 +1,38 @@
 {
- "script": "Tu sueldo no se acaba: se reparte sin plan. Día tres de siete: tu sueldo en cinco sobres. Vivienda, comida, transporte, gustos y ahorro. Cada sobre tiene un trabajo. El día que cobras, primero llenas el ahorro, luego lo fijo, y lo que queda va a gustos. Pueden ser cuentas separadas, una hoja de cálculo o sobres de verdad. La regla: si un sobre se acaba, ese gasto se acaba hasta el próximo mes. No le quites a otro, salvo una emergencia real. Usa lo que anotaste el día uno para decidir cuánto va en cada sobre. Mañana, día cuatro: por qué nunca te sobra para ahorrar. Envíaselo a ese amigo que llega a fin de mes sin un centavo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero.",
+ "script": "Con el mismo sueldo, hay gente que ahorra cien dólares al mes y otra que no llega a fin de mes. La diferencia no es cuánto ganan. Es que reparten el sueldo en cinco sobres: vivienda, comida, transporte, gustos y ahorro. Ejemplo: si ganas mil dólares, apenas cobras separas cien para el ahorro, luego pagas lo fijo, y lo que queda va a gustos. La regla: si un sobre se acaba, ese gasto se acaba hasta el próximo mes. Y el truco extra: no tienen que ser sobres de papel. Usa cuentas separadas en tu banco o una hoja de cálculo, así no ves el dinero del ahorro y no te tienta. Ojo: no le quites a un sobre para darle a otro, salvo una emergencia real. Envíaselo a ese amigo que llega a fin de mes sin un centavo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿a ti te alcanza el sueldo?",
  "scenes": [
   {
    "name": "hook",
-   "img": "s_wait",
+   "img": "s_tempt",
    "motion": "in",
    "start": 0,
    "els": [
     {
-     "k": "pill",
-     "txt": "DÍA 3 DE 7",
+     "k": "pop",
+     "txt": "$100 AL MES",
      "at": 0.05,
-     "size": 44,
-     "color": "WHITE",
-     "bg": "BLUE",
+     "size": 80,
+     "color": "GREEN",
      "y": 170
     },
     {
      "k": "text",
-     "txt": "TU SUELDO NO SE ACABA",
-     "at": 0.3,
-     "size": 60,
+     "txt": "CON EL MISMO SUELDO",
+     "at": [
+      "mismo"
+     ],
+     "size": 56,
      "color": "INK",
      "y": 280
     },
     {
-     "k": "pop",
-     "txt": "SE REPARTE SIN PLAN",
+     "k": "text",
+     "txt": "mientras otros no llegan a fin de mes",
      "at": [
-      "reparte"
+      "otra"
      ],
-     "size": 64,
-     "color": "RED",
+     "size": 42,
+     "color": "MUTED",
      "y": 390
     }
    ]
@@ -41,102 +42,77 @@
    "img": "s_promise",
    "motion": "pan_r",
    "start": [
-    "Vivienda,"
+    "Es"
    ],
    "els": [
     {
-     "k": "text",
-     "txt": "5 SOBRES",
+     "k": "pill",
+     "txt": "SERIE ORDENA TU DINERO · DÍA 3/7",
      "at": "+0",
-     "size": 70,
-     "color": "BLUE",
+     "size": 34,
+     "color": "WHITE",
+     "bg": "BLUE",
      "y": 170
     },
     {
      "k": "text",
-     "txt": "VIVIENDA · COMIDA · TRANSPORTE",
-     "at": "+0.3",
-     "size": 44,
-     "color": "INK",
+     "txt": "5 SOBRES",
+     "at": [
+      "cinco"
+     ],
+     "size": 70,
+     "color": "BLUE",
      "y": 280
     },
     {
      "k": "text",
-     "txt": "GUSTOS · AHORRO",
+     "txt": "VIVIENDA · COMIDA · TRANSPORTE · GUSTOS · AHORRO",
      "at": [
-      "gustos"
+      "vivienda,"
      ],
-     "size": 44,
-     "color": "GREEN",
+     "size": 36,
+     "color": "INK",
      "y": 390
     }
    ]
   },
   {
-   "name": "orden",
-   "img": "s_rule",
-   "motion": "in",
+   "name": "ejemplo",
+   "img": "s_example",
+   "motion": "pan_l",
    "start": [
-    "El"
+    "Ejemplo:"
    ],
    "els": [
     {
      "k": "text",
-     "txt": "EL DÍA QUE COBRAS",
+     "txt": "GANAS $1.000",
      "at": "+0",
-     "size": 56,
+     "size": 62,
      "color": "INK",
      "y": 170
     },
     {
      "k": "pill",
-     "txt": "1. AHORRO  2. LO FIJO",
+     "txt": "1. AHORRO $100",
      "at": [
-      "primero"
+      "separas"
      ],
-     "size": 44,
+     "size": 46,
      "color": "WHITE",
      "bg": "GREEN",
      "y": 280
     },
     {
      "k": "pill",
-     "txt": "3. LO QUE QUEDA → GUSTOS",
+     "txt": "2. LO FIJO  3. GUSTOS",
      "at": [
-      "queda"
+      "fijo,"
      ],
-     "size": 44,
+     "size": 46,
      "color": "INK",
      "bg": "AMBER",
      "y": 390
-    }
-   ]
-  },
-  {
-   "name": "como",
-   "img": "s_prompt",
-   "motion": "pan_l",
-   "start": [
-    "Pueden"
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "¿DÓNDE?",
-     "at": "+0",
-     "size": 56,
-     "color": "INK",
-     "y": 190
-    },
-    {
-     "k": "text",
-     "txt": "CUENTAS · HOJA DE CÁLCULO · SOBRES",
-     "at": [
-      "cuentas"
-     ],
-     "size": 40,
-     "color": "BLUE",
-     "y": 320
     }
    ]
   },
@@ -154,7 +130,7 @@
      "at": "+0",
      "size": 56,
      "color": "INK",
-     "y": 170
+     "y": 190
     },
     {
      "k": "pop",
@@ -162,8 +138,105 @@
      "at": [
       "acaba,"
      ],
-     "size": 70,
+     "size": 66,
      "color": "RED",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0",
+     "size": 54,
+     "color": "INK",
+     "bg": "AMBER",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "CUENTAS SEPARADAS",
+     "at": [
+      "cuentas"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 280
+    },
+    {
+     "k": "text",
+     "txt": "O UNA HOJA DE CÁLCULO",
+     "at": [
+      "cuentas"
+     ],
+     "size": 58,
+     "color": "GREEN",
+     "y": 390
+    }
+   ]
+  },
+  {
+   "name": "tienta",
+   "img": "s_umbrella",
+   "motion": "pan_r",
+   "start": [
+    "así"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "NO VES EL AHORRO",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 190
+    },
+    {
+     "k": "pop",
+     "txt": "Y NO TE TIENTA",
+     "at": [
+      "tienta."
+     ],
+     "size": 66,
+     "color": "GREEN",
+     "y": 320
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "img": "s_hook",
+   "motion": "in",
+   "start": [
+    "Ojo:"
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "OJO",
+     "at": "+0",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "RED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "NO PASES DINERO ENTRE SOBRES",
+     "at": [
+      "quites"
+     ],
+     "size": 48,
+     "color": "INK",
      "y": 280
     },
     {
@@ -175,61 +248,6 @@
      "size": 44,
      "color": "MUTED",
      "y": 390
-    }
-   ]
-  },
-  {
-   "name": "dia1",
-   "img": "s_example",
-   "motion": "out",
-   "start": [
-    "Usa"
-   ],
-   "els": [
-    {
-     "k": "text",
-     "txt": "USA TU RADIOGRAFÍA",
-     "at": "+0",
-     "size": 56,
-     "color": "INK",
-     "y": 190
-    },
-    {
-     "k": "text",
-     "txt": "DEL DÍA 1",
-     "at": "+0.4",
-     "size": 60,
-     "color": "BLUE",
-     "y": 320
-    }
-   ]
-  },
-  {
-   "name": "manana",
-   "img": "s_promise",
-   "motion": "out",
-   "start": [
-    "Mañana,"
-   ],
-   "els": [
-    {
-     "k": "pill",
-     "txt": "MAÑANA · DÍA 4 DE 7",
-     "at": "+0",
-     "size": 46,
-     "color": "WHITE",
-     "bg": "BLUE",
-     "y": 190
-    },
-    {
-     "k": "text",
-     "txt": "POR QUÉ NO TE SOBRA",
-     "at": [
-      "día"
-     ],
-     "size": 58,
-     "color": "INK",
-     "y": 320
     }
    ]
   },
@@ -287,10 +305,7 @@
      "y": 175,
      "size": 60,
      "color": "INK",
-     "at": [
-      "cada",
-      -1
-     ]
+     "at": "+0.3"
     },
     {
      "k": "text",
@@ -298,7 +313,7 @@
      "y": 265,
      "size": 90,
      "color": "AMBER",
-     "at": "+0.6"
+     "at": "+0.9"
     },
     {
      "k": "pill",
@@ -320,6 +335,41 @@
      "color": "INK",
      "bg": "AMBER",
      "at": "+1.5"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "img": "s_promise",
+   "motion": "in",
+   "start": [
+    "cuéntame:"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "at": "+0",
+     "size": 50,
+     "color": "MUTED",
+     "y": 170
+    },
+    {
+     "k": "text",
+     "txt": "¿TE ALCANZA EL SUELDO?",
+     "at": "+0",
+     "size": 60,
+     "color": "INK",
+     "y": 280
+    },
+    {
+     "k": "pill",
+     "txt": "SÍ  o  NO",
+     "at": "+0.8",
+     "size": 56,
+     "color": "WHITE",
+     "bg": "BLUE",
+     "y": 390
     }
    ]
   }

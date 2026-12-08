@@ -1,5 +1,5 @@
 {
- "script": "Que diga sin intereses no significa que sea gratis. Y la tienda no te lo va a explicar. Antes de aceptar cuotas, pregunta dos cosas: la tasa y el total a pagar. Ejemplo: una compra de quinientos dólares en doce cuotas. Sin interés, pagas quinientos. Con un dos por ciento mensual, terminas pagando unos quinientos sesenta y siete. Sesenta y siete dólares más por lo mismo. Y el truco extra: pregunta el precio al contado. Muchas tiendas dan descuento por pago en efectivo, así que compara el total, no la cuota. Ojo con las comisiones, los seguros y los cargos por atraso: pueden convertir un sin intereses en una deuda cara. Regla rápida: si no lo comprarías al contado, probablemente no lo necesitas ahora. Mejor ahorra la cuota cada mes y compra después. Envíaselo a ese amigo que compra todo a cuotas. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tú compras a cuotas?",
+ "script": "Sesenta y siete dólares extra, en una compra que parecía sin intereses. Te puede pasar con las cuotas, y la tienda no te lo va a explicar. Antes de aceptar cuotas, pregunta dos cosas: la tasa y el total a pagar. Ejemplo: una compra de quinientos dólares en doce cuotas. Sin interés, pagas quinientos. Con un dos por ciento mensual, terminas pagando unos quinientos sesenta y siete. Sesenta y siete dólares más por lo mismo. Y el truco extra: pregunta el precio al contado. Muchas tiendas dan descuento por pago en efectivo, así que compara el total, no la cuota. Ojo con las comisiones, los seguros y los cargos por atraso: pueden convertir un sin intereses en una deuda cara. Regla rápida: si no lo comprarías al contado, probablemente no lo necesitas ahora. Mejor ahorra la cuota cada mes y compra después. Envíaselo a ese amigo que compra todo a cuotas. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tú compras a cuotas?",
  "scenes": [
   {
    "name": "hook",
@@ -8,21 +8,21 @@
    "start": 0,
    "els": [
     {
-     "k": "text",
-     "txt": "“SIN INTERESES”",
+     "k": "pop",
+     "txt": "+$67 EXTRA",
      "at": 0.05,
-     "size": 70,
-     "color": "INK",
+     "size": 80,
+     "color": "RED",
      "y": 170
     },
     {
-     "k": "pop",
-     "txt": "NO SIGNIFICA GRATIS",
+     "k": "text",
+     "txt": "EN UNA COMPRA “SIN INTERESES”",
      "at": [
-      "gratis."
+      "compra"
      ],
-     "size": 66,
-     "color": "RED",
+     "size": 48,
+     "color": "INK",
      "y": 280
     },
     {

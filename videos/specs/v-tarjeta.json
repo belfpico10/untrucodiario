@@ -1,5 +1,5 @@
 {
- "script": "Hay gente que usa la tarjeta de crédito todo el mes y no paga ni un centavo de intereses. Y al banco no le conviene que lo sepas. El secreto está en dos fechas. La fecha de corte: ahí se cierra tu mes. La fecha de pago: el último día para pagar. Si pagas el total del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras. Ejemplo: gastaste cuatrocientos dólares. Pagas los cuatrocientos, y cero de interés. Si pagas solo el mínimo, el resto empieza a generar intereses, y esa deuda crece. Y el truco extra: compra justo después de tu fecha de corte. Esa compra entra en el siguiente estado de cuenta, y tienes varias semanas más para pagarla sin intereses. Ojo: los retiros de efectivo con la tarjeta cobran interés desde el primer día. Envíaselo a ese amigo que siempre paga solo el mínimo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tú pagas el total o el mínimo?",
+ "script": "Cero dólares de intereses, usando la tarjeta de crédito todo el mes. Hay gente que lo hace, y al banco no le conviene que lo sepas. El secreto está en dos fechas. La fecha de corte: ahí se cierra tu mes. La fecha de pago: el último día para pagar. Si pagas el total del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras. Ejemplo: gastaste cuatrocientos dólares. Pagas los cuatrocientos, y cero de interés. Si pagas solo el mínimo, el resto empieza a generar intereses, y esa deuda crece. Y el truco extra: compra justo después de tu fecha de corte. Esa compra entra en el siguiente estado de cuenta, y tienes varias semanas más para pagarla sin intereses. Ojo: los retiros de efectivo con la tarjeta cobran interés desde el primer día. Envíaselo a ese amigo que siempre paga solo el mínimo. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿tú pagas el total o el mínimo?",
  "scenes": [
   {
    "name": "hook",
@@ -8,21 +8,21 @@
    "start": 0,
    "els": [
     {
-     "k": "text",
-     "txt": "USAN LA TARJETA TODO EL MES",
+     "k": "pop",
+     "txt": "$0 DE INTERESES",
      "at": 0.05,
-     "size": 52,
-     "color": "INK",
+     "size": 76,
+     "color": "GREEN",
      "y": 170
     },
     {
-     "k": "pop",
-     "txt": "Y PAGAN $0 DE INTERÉS",
+     "k": "text",
+     "txt": "USANDO LA TARJETA TODO EL MES",
      "at": [
-      "centavo"
+      "usando"
      ],
-     "size": 64,
-     "color": "GREEN",
+     "size": 48,
+     "color": "INK",
      "y": 280
     },
     {

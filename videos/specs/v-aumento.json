@@ -1,5 +1,5 @@
 {
- "script": "Hay gente que gana más que tú haciendo el mismo trabajo. La diferencia: pidieron el aumento con datos. Y nadie te lo va a ofrecer. Antes de pedirlo, prepara tres cosas. Uno: tus resultados en números, por ejemplo, reduje el tiempo de entrega en dos días. Dos: cuánto paga el mercado por tu puesto; busca en bolsas de empleo y pregunta a colegas del sector. Tres: lo que haces hoy que antes no hacías. Ejemplo: si ganas mil dólares y consigues un ocho por ciento, son ochenta más al mes: casi mil al año. Y el truco extra: pide un número concreto, no lo que puedan. Ojo: no amenaces con irte si no estás dispuesto a hacerlo. Si te dicen que no, pregunta qué te falta y acuerda una fecha para volver a hablarlo. Envíaselo a ese amigo que lleva años esperando que se den cuenta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿alguna vez has pedido un aumento?",
+ "script": "Ochenta dólares más al mes, sin cambiar de trabajo. Hay gente que lo consigue pidiendo el aumento con datos, y nadie te lo va a ofrecer. Antes de pedirlo, prepara tres cosas. Uno: tus resultados en números, por ejemplo, reduje el tiempo de entrega en dos días. Dos: cuánto paga el mercado por tu puesto; busca en bolsas de empleo y pregunta a colegas del sector. Tres: lo que haces hoy que antes no hacías. Ejemplo: si ganas mil dólares y consigues un ocho por ciento, son ochenta más al mes: casi mil al año. Y el truco extra: pide un número concreto, no lo que puedan. Ojo: no amenaces con irte si no estás dispuesto a hacerlo. Si te dicen que no, pregunta qué te falta y acuerda una fecha para volver a hablarlo. Envíaselo a ese amigo que lleva años esperando que se den cuenta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿alguna vez has pedido un aumento?",
  "scenes": [
   {
    "name": "hook",
@@ -8,31 +8,31 @@
    "start": 0,
    "els": [
     {
-     "k": "text",
-     "txt": "GANAN MÁS QUE TÚ",
+     "k": "pop",
+     "txt": "+$80 AL MES",
      "at": 0.05,
-     "size": 64,
-     "color": "INK",
+     "size": 80,
+     "color": "GREEN",
      "y": 170
     },
     {
      "k": "text",
-     "txt": "HACIENDO EL MISMO TRABAJO",
+     "txt": "SIN CAMBIAR DE TRABAJO",
      "at": [
-      "mismo"
+      "cambiar"
      ],
      "size": 52,
      "color": "INK",
      "y": 280
     },
     {
-     "k": "pop",
-     "txt": "PIDIERON CON DATOS",
+     "k": "text",
+     "txt": "pidiendo el aumento con datos",
      "at": [
-      "datos."
+      "datos,"
      ],
-     "size": 62,
-     "color": "GREEN",
+     "size": 44,
+     "color": "BLUE",
      "y": 390
     }
    ]

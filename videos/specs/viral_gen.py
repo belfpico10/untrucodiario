@@ -48,7 +48,7 @@ def pregunta(q, a, b, anchor):
 
 S = {}
 S["v-tarjeta"] = (
-    "Hay gente que usa la tarjeta de crédito todo el mes y no paga ni un centavo de intereses. Y al banco no le conviene que lo sepas. "
+    "Cero dólares de intereses, usando la tarjeta de crédito todo el mes. Hay gente que lo hace, y al banco no le conviene que lo sepas. "
     "El secreto está en dos fechas. La fecha de corte: ahí se cierra tu mes. La fecha de pago: el último día para pagar. "
     "Si pagas el total del estado de cuenta antes de la fecha de pago, en la mayoría de tarjetas no pagas intereses por tus compras. "
     "Ejemplo: gastaste cuatrocientos dólares. Pagas los cuatrocientos, y cero de interés. Si pagas solo el mínimo, el resto empieza a generar intereses, "
@@ -56,7 +56,7 @@ S["v-tarjeta"] = (
     "y tienes varias semanas más para pagarla sin intereses. Ojo: los retiros de efectivo con la tarjeta cobran interés desde el primer día. "
     "Envíaselo a ese amigo que siempre paga solo el mínimo. "
     + CIERRE + " Y cuéntame: ¿tú pagas el total o el mínimo?",
-    [sc("hook", "s_tempt", "in", 0, el("text", "USAN LA TARJETA TODO EL MES", 0.05, 52), el("pop", "Y PAGAN $0 DE INTERÉS", ["centavo"], 64, "GREEN"),
+    [sc("hook", "s_tempt", "in", 0, el("pop", "$0 DE INTERESES", 0.05, 76, "GREEN"), el("text", "USANDO LA TARJETA TODO EL MES", ["usando"], 48),
         el("text", "al banco no le conviene que lo sepas", ["banco"], 42, "RED")),
      sc("fechas", "s_rule", "pan_r", ["El"], el("text", "EL SECRETO: 2 FECHAS", "+0"), el("pill", "FECHA DE CORTE: SE CIERRA EL MES", ["corte:"], 42, "WHITE", "BLUE"),
         el("pill", "FECHA DE PAGO: ÚLTIMO DÍA", ["pago:"], 42, "WHITE", "GREEN")),
@@ -71,14 +71,14 @@ S["v-tarjeta"] = (
      share("QUE SIEMPRE PAGA EL MÍNIMO", "siempre"), CTA, pregunta("¿TÚ PAGAS…?", "TOTAL", "MÍNIMO", "cuéntame:")])
 
 S["v-tasa"] = (
-    "Hay gente que hace una sola llamada y le bajan la tasa de interés de su tarjeta. Y el banco nunca te lo va a ofrecer. "
+    "Seis puntos menos de interés en tu tarjeta, con una sola llamada. Hay gente que lo consigue, y el banco nunca te lo va a ofrecer. "
     "En una encuesta de LendingTree en Estados Unidos, ochenta y cuatro por ciento de quienes lo pidieron lo consiguió, con una baja promedio de seis puntos. "
     "Ejemplo: si debes dos mil dólares al treinta por ciento anual y te lo bajan al veinticuatro, son unos ciento veinte dólares menos de intereses al año, "
     "si mantienes ese saldo. Cómo pedirlo: llama, di cuántos años llevas como cliente y que pagas a tiempo, y pregunta directo: ¿pueden bajarme la tasa? "
     "Y el truco extra: si te dicen que no, no cuelgues. Pregunta si tienen un plan de pagos o una tasa promocional para pasar tu deuda. "
     "Ojo: tu mejor argumento es estar al día, y cada banco y cada país tiene sus propias reglas. "
     "Envíaselo a ese amigo que tiene deuda en la tarjeta. " + CIERRE + " Y cuéntame: ¿alguna vez lo has pedido?",
-    [sc("hook", "s_tempt", "in", 0, el("text", "UNA SOLA LLAMADA", 0.05, 62), el("pop", "Y LE BAJAN LA TASA", ["bajan"], 66, "GREEN"),
+    [sc("hook", "s_tempt", "in", 0, el("pop", "−6 PUNTOS DE INTERÉS", 0.05, 70, "GREEN"), el("text", "CON UNA SOLA LLAMADA", ["llamada."], 56),
         el("text", "el banco nunca te lo va a ofrecer", ["banco"], 42, "RED")),
      sc("dato", "s_rule", "pan_r", ["En"], el("text", "ENCUESTA LENDINGTREE (EE. UU.)", "+0", 44, "MUTED"), el("pop", "84 % LO CONSIGUIÓ", ["ochenta"], 70, "GREEN"),
         el("text", "baja promedio: 6 puntos", ["promedio"], 48, "BLUE")),
@@ -93,14 +93,14 @@ S["v-tasa"] = (
      share("QUE TIENE DEUDA EN LA TARJETA", "tiene"), CTA, pregunta("¿LO HAS PEDIDO?", "SÍ", "NO", "cuéntame:")])
 
 S["v-cuotas"] = (
-    "Que diga sin intereses no significa que sea gratis. Y la tienda no te lo va a explicar. Antes de aceptar cuotas, pregunta dos cosas: "
+    "Sesenta y siete dólares extra, en una compra que parecía sin intereses. Te puede pasar con las cuotas, y la tienda no te lo va a explicar. Antes de aceptar cuotas, pregunta dos cosas: "
     "la tasa y el total a pagar. Ejemplo: una compra de quinientos dólares en doce cuotas. Sin interés, pagas quinientos. "
     "Con un dos por ciento mensual, terminas pagando unos quinientos sesenta y siete. Sesenta y siete dólares más por lo mismo. "
     "Y el truco extra: pregunta el precio al contado. Muchas tiendas dan descuento por pago en efectivo, así que compara el total, no la cuota. "
     "Ojo con las comisiones, los seguros y los cargos por atraso: pueden convertir un sin intereses en una deuda cara. "
     "Regla rápida: si no lo comprarías al contado, probablemente no lo necesitas ahora. Mejor ahorra la cuota cada mes y compra después. "
     "Envíaselo a ese amigo que compra todo a cuotas. " + CIERRE + " Y cuéntame: ¿tú compras a cuotas?",
-    [sc("hook", "s_tempt", "in", 0, el("text", "“SIN INTERESES”", 0.05, 70), el("pop", "NO SIGNIFICA GRATIS", ["gratis."], 66, "RED"),
+    [sc("hook", "s_tempt", "in", 0, el("pop", "+$67 EXTRA", 0.05, 80, "RED"), el("text", "EN UNA COMPRA “SIN INTERESES”", ["compra"], 48),
         el("text", "y la tienda no te lo va a explicar", ["tienda"], 42, "MUTED")),
      sc("pregunta2", "s_rule", "pan_r", ["Antes"], el("text", "ANTES DE ACEPTAR", "+0"), el("pill", "1. ¿CUÁL ES LA TASA?", ["tasa"], 46, "WHITE", "BLUE"),
         el("pill", "2. ¿CUÁL ES EL TOTAL?", ["total"], 46, "WHITE", "BLUE")),
@@ -115,7 +115,7 @@ S["v-cuotas"] = (
      share("QUE COMPRA TODO A CUOTAS", "compra"), CTA, pregunta("¿COMPRAS A CUOTAS?", "SÍ", "NO", "cuéntame:")])
 
 S["v-avance"] = (
-    "Sacar efectivo del cajero con tu tarjeta de crédito es de las formas más caras de conseguir dinero. Y el cajero no te lo advierte. "
+    "Interés desde el primer día: eso pagas si sacas efectivo del cajero con tu tarjeta de crédito. Es de las formas más caras de conseguir dinero, y el cajero no te lo advierte. "
     "Se llama avance de efectivo, y tiene tres costos. Uno: normalmente una comisión por el retiro. Dos: una tasa de interés que suele ser más alta que la de tus compras. "
     "Tres: el interés corre desde el mismo día del retiro, sin periodo de gracia. "
     "Ejemplo: retiras doscientos dólares y pagas el total en tu fecha de pago. Igual pagaste la comisión y los intereses de esos días. "
@@ -123,7 +123,7 @@ S["v-avance"] = (
     "Si necesitas efectivo, usa tu tarjeta de débito; y si es una emergencia, compara antes el costo con un préstamo personal. "
     "Ojo: aunque salga del mismo plástico, retirar no es una compra normal. "
     "Envíaselo a ese amigo que saca plata del cajero con la tarjeta. " + CIERRE + " Y cuéntame: ¿lo has hecho alguna vez?",
-    [sc("hook", "s_tempt", "in", 0, el("text", "EFECTIVO CON TARJETA DE CRÉDITO", 0.05, 46), el("pop", "DE LO MÁS CARO", ["caras"], 70, "RED"),
+    [sc("hook", "s_tempt", "in", 0, el("pop", "INTERÉS DESDE EL DÍA 1", 0.05, 66, "RED"), el("text", "EFECTIVO CON TARJETA DE CRÉDITO", ["efectivo"], 46),
         el("text", "y el cajero no te lo advierte", ["advierte."], 42, "MUTED")),
      sc("costos", "s_rule", "pan_r", ["Se"], el("text", "AVANCE DE EFECTIVO", "+0", 60, "BLUE"), el("pill", "1. COMISIÓN POR RETIRO", ["comisión"], 46, "WHITE", "RED"),
         el("pill", "2. TASA MÁS ALTA", ["tasa"], 46, "WHITE", "RED")),
@@ -138,15 +138,14 @@ S["v-avance"] = (
      share("QUE SACA PLATA CON LA DE CRÉDITO", "saca"), CTA, pregunta("¿LO HAS HECHO?", "SÍ", "NO", "cuéntame:")])
 
 S["v-unidad"] = (
-    "Hay gente que paga menos en el súper llevando exactamente lo mismo que tú. Y no es por cupones. "
+    "El paquete grande te puede salir más caro. Hay gente que paga menos en el súper llevando exactamente lo mismo que tú, y no es por cupones. "
     "El precio que de verdad importa está en letra pequeña: el precio por unidad. Cuánto pagas por cada cien gramos o por cada litro. "
     "Ejemplo: quinientos gramos a tres cincuenta salen setenta centavos por cada cien gramos. El kilo a siete sesenta sale setenta y seis. "
     "El paquete grande es más caro. La cuenta es fácil: precio dividido para la cantidad, con la calculadora del celular. "
     "Y el truco extra: compara también con la marca propia del súper, y mira arriba y abajo en el estante, no solo a la altura de los ojos. "
     "Ojo: el grande solo conviene si sale más barato por unidad y lo vas a usar antes de que se dañe. "
-    "Hazlo en tus cinco productos más comprados y vas a ver la diferencia en cada compra. "
     "Envíaselo a ese amigo que siempre compra el tamaño familiar. " + CIERRE + " Y cuéntame: ¿tú revisas el precio por unidad?",
-    [sc("hook", "s_tempt", "in", 0, el("text", "PAGAN MENOS EN EL SÚPER", 0.05, 58), el("pop", "LLEVANDO LO MISMO", ["mismo"], 66, "GREEN"),
+    [sc("hook", "s_tempt", "in", 0, el("pop", "EL GRANDE SALE MÁS CARO", 0.05, 62, "RED"), el("text", "PAGAN MENOS LLEVANDO LO MISMO", ["paga"], 48),
         el("text", "y no es por cupones", ["cupones."], 46, "MUTED")),
      sc("unidad", "s_rule", "pan_r", ["El"], el("text", "ESTÁ EN LETRA PEQUEÑA", "+0", 56), el("pop", "PRECIO POR UNIDAD", ["unidad."], 66, "BLUE"),
         el("text", "por 100 g o por litro", ["cien"], 48, "MUTED")),
@@ -157,19 +156,18 @@ S["v-unidad"] = (
      sc("estante", "s_adjust", "pan_r", ["mira"], el("text", "MIRA ARRIBA Y ABAJO", "+0", 58), el("text", "no solo a la altura de los ojos", ["altura"], 46, "MUTED")),
      sc("ojo", "s_hook", "in", ["Ojo:"], el("pill", "OJO", "+0", 56, "WHITE", "RED"), el("text", "¿MÁS BARATO POR UNIDAD?", ["barato"], 50),
         el("text", "¿lo usarás antes de que se dañe?", ["dañe."], 46, "MUTED")),
-     sc("cinco", "s_prompt", "in", ["Hazlo"], el("text", "TUS 5 PRODUCTOS", "+0", 64), el("text", "MÁS COMPRADOS", "+0.3", 56, "BLUE")),
      share("QUE COMPRA EL TAMAÑO FAMILIAR", "tamaño"), CTA, pregunta("¿REVISAS EL PRECIO POR UNIDAD?", "SÍ", "NO", "cuéntame:")])
 
 S["v-aumento"] = (
-    "Hay gente que gana más que tú haciendo el mismo trabajo. La diferencia: pidieron el aumento con datos. Y nadie te lo va a ofrecer. "
+    "Ochenta dólares más al mes, sin cambiar de trabajo. Hay gente que lo consigue pidiendo el aumento con datos, y nadie te lo va a ofrecer. "
     "Antes de pedirlo, prepara tres cosas. Uno: tus resultados en números, por ejemplo, reduje el tiempo de entrega en dos días. "
     "Dos: cuánto paga el mercado por tu puesto; busca en bolsas de empleo y pregunta a colegas del sector. Tres: lo que haces hoy que antes no hacías. "
     "Ejemplo: si ganas mil dólares y consigues un ocho por ciento, son ochenta más al mes: casi mil al año. "
     "Y el truco extra: pide un número concreto, no lo que puedan. "
     "Ojo: no amenaces con irte si no estás dispuesto a hacerlo. Si te dicen que no, pregunta qué te falta y acuerda una fecha para volver a hablarlo. "
     "Envíaselo a ese amigo que lleva años esperando que se den cuenta. " + CIERRE + " Y cuéntame: ¿alguna vez has pedido un aumento?",
-    [sc("hook", "s_tempt", "in", 0, el("text", "GANAN MÁS QUE TÚ", 0.05, 64), el("text", "HACIENDO EL MISMO TRABAJO", ["mismo"], 52),
-        el("pop", "PIDIERON CON DATOS", ["datos."], 62, "GREEN")),
+    [sc("hook", "s_tempt", "in", 0, el("pop", "+$80 AL MES", 0.05, 80, "GREEN"), el("text", "SIN CAMBIAR DE TRABAJO", ["cambiar"], 52),
+        el("text", "pidiendo el aumento con datos", ["datos,"], 44, "BLUE")),
      sc("tres", "s_rule", "pan_r", ["Antes"], el("text", "PREPARA 3 COSAS", "+0", 62, "BLUE"), el("pill", "1. RESULTADOS EN NÚMEROS", ["resultados"], 44, "WHITE", "GREEN"),
         el("text", "“reduje la entrega en 2 días”", ["reduje"], 44, "MUTED")),
      sc("mercado", "s_prompt", "in", ["Dos:"], el("pill", "2. CUÁNTO PAGA EL MERCADO", "+0", 44, "WHITE", "BLUE"),
@@ -181,6 +179,7 @@ S["v-aumento"] = (
         el("text", "si es no: ¿qué me falta? y una fecha", ["falta"], 42, "BLUE")),
      share("QUE ESPERA QUE SE DEN CUENTA", "esperando"), CTA, pregunta("¿HAS PEDIDO UN AUMENTO?", "SÍ", "NO", "cuéntame:")])
 
-for slug, (script, scenes) in S.items():
+if __name__ == "__main__":
+  for slug, (script, scenes) in S.items():
     (OUT / f"{slug}.json").write_text(json.dumps({"script": script, "scenes": scenes}, ensure_ascii=False, indent=1))
     print(slug, len(script.split()), "palabras")

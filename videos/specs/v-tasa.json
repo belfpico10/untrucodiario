@@ -1,5 +1,5 @@
 {
- "script": "Hay gente que hace una sola llamada y le bajan la tasa de interés de su tarjeta. Y el banco nunca te lo va a ofrecer. En una encuesta de LendingTree en Estados Unidos, ochenta y cuatro por ciento de quienes lo pidieron lo consiguió, con una baja promedio de seis puntos. Ejemplo: si debes dos mil dólares al treinta por ciento anual y te lo bajan al veinticuatro, son unos ciento veinte dólares menos de intereses al año, si mantienes ese saldo. Cómo pedirlo: llama, di cuántos años llevas como cliente y que pagas a tiempo, y pregunta directo: ¿pueden bajarme la tasa? Y el truco extra: si te dicen que no, no cuelgues. Pregunta si tienen un plan de pagos o una tasa promocional para pasar tu deuda. Ojo: tu mejor argumento es estar al día, y cada banco y cada país tiene sus propias reglas. Envíaselo a ese amigo que tiene deuda en la tarjeta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿alguna vez lo has pedido?",
+ "script": "Seis puntos menos de interés en tu tarjeta, con una sola llamada. Hay gente que lo consigue, y el banco nunca te lo va a ofrecer. En una encuesta de LendingTree en Estados Unidos, ochenta y cuatro por ciento de quienes lo pidieron lo consiguió, con una baja promedio de seis puntos. Ejemplo: si debes dos mil dólares al treinta por ciento anual y te lo bajan al veinticuatro, son unos ciento veinte dólares menos de intereses al año, si mantienes ese saldo. Cómo pedirlo: llama, di cuántos años llevas como cliente y que pagas a tiempo, y pregunta directo: ¿pueden bajarme la tasa? Y el truco extra: si te dicen que no, no cuelgues. Pregunta si tienen un plan de pagos o una tasa promocional para pasar tu deuda. Ojo: tu mejor argumento es estar al día, y cada banco y cada país tiene sus propias reglas. Envíaselo a ese amigo que tiene deuda en la tarjeta. Sígueme: cada día te dejo un truco nuevo para tu trabajo y tu dinero. Y cuéntame: ¿alguna vez lo has pedido?",
  "scenes": [
   {
    "name": "hook",
@@ -8,21 +8,21 @@
    "start": 0,
    "els": [
     {
-     "k": "text",
-     "txt": "UNA SOLA LLAMADA",
+     "k": "pop",
+     "txt": "−6 PUNTOS DE INTERÉS",
      "at": 0.05,
-     "size": 62,
-     "color": "INK",
+     "size": 70,
+     "color": "GREEN",
      "y": 170
     },
     {
-     "k": "pop",
-     "txt": "Y LE BAJAN LA TASA",
+     "k": "text",
+     "txt": "CON UNA SOLA LLAMADA",
      "at": [
-      "bajan"
+      "llamada."
      ],
-     "size": 66,
-     "color": "GREEN",
+     "size": 56,
+     "color": "INK",
      "y": 280
     },
     {
