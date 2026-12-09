@@ -256,10 +256,23 @@ ANIMS = {"hook": a_hook, "sobres": a_sobres, "ejemplo": a_ejemplo, "regla": a_re
          "tienta": a_tienta, "ojo": a_ojo, "share": a_share, "cta": a_cta, "pregunta": a_pregunta}
 
 
+def _safe(d):
+    """Evita cajas degeneradas (x1<x0) durante el rebote de entrada."""
+    for nm in ("rounded_rectangle", "rectangle", "ellipse", "arc"):
+        orig = getattr(d, nm)
+        def wrap(xy, *a, _o=orig, **k):
+            x0, y0, x1, y1 = xy
+            if x1 - x0 < 1 or y1 - y0 < 1:
+                return
+            return _o(xy, *a, **k)
+        setattr(d, nm, wrap)
+    return d
+
+
 def background(kind, t, t0, t1):
     im = _bg().copy()
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(L)
+    d = _safe(ImageDraw.Draw(L))
     floaters(d, t)
     fn = ANIMS.get(kind)
     if fn:
