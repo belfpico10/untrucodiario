@@ -49,7 +49,12 @@ def floaters(d, t):
         d.ellipse((x - r, y - r, x + r, y + r), fill=rgba(c, 0.10))
 
 
+_TXT = None  # capa aparte para textos (los estilos no deforman la letra)
+
+
 def T(d, xy, s, size, c, a=1.0, anchor="mm"):
+    if _TXT is not None:
+        d = _TXT
     d.text(xy, s, font=font(int(size)), fill=rgba(c, a), anchor=anchor)
 
 
@@ -367,13 +372,103 @@ def _safe(d):
     return d
 
 
-def background(kind, t, t0, t1):
-    im = _bg().copy()
+# --------------------------------------------------------------------------- estilos visuales
+import random
+from PIL import ImageChops, ImageFilter, ImageOps
+
+STYLE = "plano"  # plano | sombra | comic | neon | pizarra | papel
+
+
+@lru_cache(maxsize=8)
+def _bg_style(style):
+    if style == "plano" or style == "sombra":
+        return _bg()
+    im = Image.new("RGBA", (W, H))
+    d = ImageDraw.Draw(im)
+    if style == "comic":
+        d.rectangle((0, 0, W, H), fill=(255, 236, 170, 255))
+        for y in range(0, H, 28):  # trama de puntos tipo cómic
+            for x in range((y // 28) % 2 * 14, W, 28):
+                d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=(245, 214, 140, 255))
+    elif style == "neon":
+        for y in range(0, H, 4):
+            c = tuple(int(a + (b - a) * y / H) for a, b in zip((14, 18, 38), (28, 16, 52)))
+            d.rectangle((0, y, W, y + 4), fill=c + (255,))
+        for x in range(0, W, 80):
+            d.line((x, 0, x, H), fill=(40, 46, 90, 255), width=1)
+        for y in range(0, H, 80):
+            d.line((0, y, W, y), fill=(40, 46, 90, 255), width=1)
+    elif style == "pizarra":
+        d.rectangle((0, 0, W, H), fill=(34, 58, 48, 255))
+        rnd = random.Random(3)
+        for _ in range(9000):
+            x, y = rnd.randrange(W), rnd.randrange(H)
+            d.point((x, y), fill=(60, 88, 76, 255))
+    elif style == "papel":
+        d.rectangle((0, 0, W, H), fill=(236, 228, 212, 255))
+        rnd = random.Random(5)
+        for _ in range(14000):
+            x, y = rnd.randrange(W), rnd.randrange(H)
+            v = rnd.randrange(215, 235)
+            d.point((x, y), fill=(v, v - 6, v - 18, 255))
+    return im
+
+
+def _stylize(L, style):
+    """Transforma la capa de gráficos según el estilo."""
+    a = L.getchannel("A")
+    if style == "sombra":  # sombra suave debajo, look 3D ligero
+        sh = Image.new("RGBA", (W, H), (30, 40, 70, 0)); sh.putalpha(a.point(lambda v: v * 0.35))
+        sh = sh.filter(ImageFilter.GaussianBlur(14))
+        out = Image.new("RGBA", (W, H), (0, 0, 0, 0)); out.alpha_composite(sh, (10, 22)); out.alpha_composite(L)
+        return out
+    if style == "comic":  # contorno negro grueso
+        thick = a.filter(ImageFilter.MaxFilter(11)).point(lambda v: 255 if v > 40 else 0)
+        ol = Image.new("RGBA", (W, H), (20, 20, 30, 255)); ol.putalpha(thick)
+        sh = Image.new("RGBA", (W, H), (20, 20, 30, 255)); sh.putalpha(thick)
+        out = Image.new("RGBA", (W, H), (0, 0, 0, 0)); out.alpha_composite(sh, (9, 9)); out.alpha_composite(ol); out.alpha_composite(L)
+        return out
+    if style == "neon":  # resplandor
+        glow = L.filter(ImageFilter.GaussianBlur(18))
+        out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        for _ in range(2): out.alpha_composite(glow)
+        out.alpha_composite(L)
+        return out
+    if style == "pizarra":  # trazo de tiza: claro y con grano
+        rgb = L.convert("RGB")
+        g = ImageOps.grayscale(rgb).point(lambda v: 200 + v // 5)
+        tint = Image.merge("RGB", (g, g, g))
+        col = Image.blend(rgb, tint, 0.35)
+        noise = Image.effect_noise((W, H), 60).point(lambda v: 255 if v > 70 else 120)
+        alpha = ImageChops.multiply(a, noise)
+        out = col.convert("RGBA"); out.putalpha(alpha)
+        return out
+    if style == "papel":  # recorte de papel: sombra dura desplazada
+        sh = Image.new("RGBA", (W, H), (90, 70, 50, 255)); sh.putalpha(a.point(lambda v: v * 0.45))
+        out = Image.new("RGBA", (W, H), (0, 0, 0, 0)); out.alpha_composite(sh, (8, 10)); out.alpha_composite(L)
+        return out
+    return L
+
+
+DARK = {"neon", "pizarra"}
+
+
+def background(kind, t, t0, t1, style=None):
+    global _TXT, INK, MUTED
+    style = style or STYLE
+    INK, MUTED = ((240, 242, 250), (170, 178, 200)) if style in DARK else ((27, 35, 51), (105, 114, 132))
+    TL = Image.new("RGBA", (W, H), (0, 0, 0, 0)); _TXT = ImageDraw.Draw(TL)
+    im = _bg_style(style).copy()
+    if style in ("plano", "sombra"):
+        F = Image.new("RGBA", (W, H), (0, 0, 0, 0)); floaters(_safe(ImageDraw.Draw(F)), t); im.alpha_composite(F)
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = _safe(ImageDraw.Draw(L))
-    floaters(d, t)
     fn = ANIMS.get(kind)
     if fn:
         fn(d, t, t0, t1)
-    im.alpha_composite(L)
+    _TXT = None
+    im.alpha_composite(_stylize(L, style))
+    if style == "neon":
+        im.alpha_composite(TL.filter(ImageFilter.GaussianBlur(6)))
+    im.alpha_composite(TL)
     return im
