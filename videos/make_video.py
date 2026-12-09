@@ -48,14 +48,14 @@ def voice(slug, script):
     print(f"voz ok · coincidencia {sm.ratio():.2f}")
 
 
-ap = argparse.ArgumentParser(); ap.add_argument("slug"); ap.add_argument("--stills", action="store_true"); ap.add_argument("--no-voice", action="store_true")
+ap = argparse.ArgumentParser(); ap.add_argument("slug"); ap.add_argument("--stills", action="store_true"); ap.add_argument("--no-voice", action="store_true"); ap.add_argument("--anim", action="store_true")
 args = ap.parse_args()
 SPEC = json.loads((BASE / "videos" / "specs" / f"{args.slug}.json").read_text())
 if not args.no_voice:
     voice(args.slug, SPEC["script"])
 AUDIO = BASE / "audio" / f"{args.slug}.mp3"
 WORDS = json.loads((BASE / "audio" / f"{args.slug}.words.json").read_text())["words"]
-OUT = BASE / "videos" / f"{args.slug}.mp4"
+OUT = BASE / "videos" / f"{args.slug}{'_anim' if args.anim else ''}.mp4"
 text, pop, pill, panel, prog = K.text, K.pop, K.pill, K.panel, K.prog
 SAFE_X = K.SAFE_X
 INK, MUTED, BLUE, GREEN, RED, AMBER, TT_RED = K.INK, K.MUTED, K.BLUE, K.GREEN, K.RED, K.AMBER, K.TT_RED
@@ -118,6 +118,7 @@ for i, (sc, st) in enumerate(SCENES):
     K.SCENE_IMG[name] = sc["img"]; K.MOTION[name] = sc.get("motion", "in"); K.YOFF[name] = sc.get("yoff", 0.0 if sc["img"] in ("s_cta", "s_promise") else 0.2)
     TABLE.append((name, sc["img"], sc.get("motion", "in"), max(0.0, st - 0.15) if i else 0.0, draw(sc, st, SCENES[i + 1][1] if i + 1 < len(SCENES) else None)))
 SCENES = TABLE
+ANIM_KIND = [sc.get("anim", sc["name"]) for sc, _ in [(s_, 0) for s_ in SPEC["scenes"]]]
 def blocks(max_words=3):
     out, cur = [], []
     for w in WORDS:
@@ -160,7 +161,11 @@ def frame(t):
     idx = max(i for i, sc in enumerate(SCENES) if sc[3] <= t)
     name, _, _, a, fn = SCENES[idx]
     b_end = SCENES[idx + 1][3] if idx + 1 < len(SCENES) else DURATION
-    base = K.scene_bg(name, t, a, b_end)
+    if args.anim:
+        import anim_bg
+        base = anim_bg.background(ANIM_KIND[idx], t, a, b_end)
+    else:
+        base = K.scene_bg(name, t, a, b_end)
     L = K.Layer()
     fn(base, L, t)
     subtitles(L, t)
@@ -178,7 +183,7 @@ def main():
         s = Image.new("RGB", (6 * 216, 2 * 384))
         for i, im in enumerate(ims):
             s.paste(im, ((i % 6) * 216, (i // 6) * 384))
-        s.save(BASE / "videos" / f"contact_{args.slug}.png"); return 0
+        s.save(BASE / "videos" / f"contact_{args.slug}{'_anim' if args.anim else ''}.png"); return 0
     n = int(DURATION * FPS)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
            "-i", "-", "-i", str(AUDIO), "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
