@@ -64,6 +64,9 @@ def main():
         if not mid:
             continue
         m = get(mid, tok, fields="like_count,comments_count,timestamp,permalink")
+        if "timestamp" not in m:  # publicación borrada o inaccesible
+            print(f"analista: omito {mid} ({m.get('error', {}).get('message', 'sin datos')})")
+            continue
         ins = insights(mid, tok)
         hours = (now - datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))).total_seconds() / 3600
         row = {"topic_id": v["topic_id"], "title": v.get("title"), "hours": round(hours, 1),
