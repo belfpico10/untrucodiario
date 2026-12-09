@@ -3,11 +3,11 @@
 // El HTML expone window.render(t) y usa los marcadores __WORDS__ y __DUR__.
 const fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 const { chromium } = require('playwright');
-const [html, wordsPath, audio, durS, out] = process.argv.slice(2);
+const [html, wordsPath, audio, durS, out, specPath] = process.argv.slice(2);
 const FPS = 30, DUR = parseFloat(durS);
 (async () => {
   const words = JSON.parse(fs.readFileSync(wordsPath)).words.filter(w => w.start < DUR);
-  const src = fs.readFileSync(html, 'utf8').replace('__WORDS__', JSON.stringify(words)).replace('__DUR__', String(DUR));
+  const src = fs.readFileSync(html, 'utf8').replace('__WORDS__', JSON.stringify(words)).replace('__DUR__', String(DUR)).replace('__SPEC__', specPath ? fs.readFileSync(specPath, 'utf8') : 'null');
   const tmp = path.join(path.dirname(html), '.tmp_render.html');
   fs.writeFileSync(tmp, src);
   const browser = await chromium.launch();

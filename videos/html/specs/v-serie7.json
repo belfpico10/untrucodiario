@@ -1,0 +1,397 @@
+{
+ "scenes": [
+  {
+   "name": "hook",
+   "els": [
+    {
+     "k": "counter",
+     "to": 20,
+     "money": false,
+     "suffix": " MIN",
+     "y": 330,
+     "size": 220,
+     "color": "blue",
+     "at": 0.05,
+     "dur": 1.2
+    },
+    {
+     "k": "text",
+     "txt": "AL MES",
+     "y": 610,
+     "size": 76,
+     "at": "mes."
+    },
+    {
+     "k": "chip",
+     "txt": "ORDENAN SU DINERO",
+     "y": 800,
+     "color": "green",
+     "icon": "check",
+     "at": "ordena"
+    },
+    {
+     "k": "text",
+     "txt": "mientras otros lo intentan cada enero",
+     "y": 950,
+     "size": 46,
+     "muted": true,
+     "at": "intenta"
+    }
+   ]
+  },
+  {
+   "name": "meta",
+   "start": "Primero:",
+   "els": [
+    {
+     "k": "pill",
+     "txt": "SERIE ORDENA TU DINERO · DÍA 7/7",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "“Quiero ahorrar”",
+     "y": 400,
+     "size": 96,
+     "at": "quiero",
+     "strike": "no",
+     "strikeW": 760
+    },
+    {
+     "k": "text",
+     "txt": "no es una meta",
+     "y": 540,
+     "size": 56,
+     "muted": true,
+     "at": "no"
+    },
+    {
+     "k": "tiles",
+     "y": 720,
+     "w": 360,
+     "h": 260,
+     "items": [
+      {
+       "label": "NÚMERO",
+       "icon": "coins",
+       "color": "green",
+       "at": "número"
+      },
+      {
+       "label": "FECHA",
+       "icon": "calendar",
+       "color": "blue",
+       "at": "fecha."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ejemplo",
+   "start": "Ejemplo:",
+   "els": [
+    {
+     "k": "pill",
+     "txt": "EJEMPLO",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "$1.800 en 12 meses",
+     "y": 370,
+     "size": 84,
+     "at": "mil"
+    },
+    {
+     "k": "counter",
+     "from": 1800,
+     "to": 150,
+     "y": 560,
+     "size": 220,
+     "color": "blue",
+     "at": "Divide:",
+     "dur": 1.2
+    },
+    {
+     "k": "text",
+     "txt": "POR MES",
+     "y": 820,
+     "size": 76,
+     "at": "mes,"
+    },
+    {
+     "k": "chip",
+     "txt": "YA SABES CUÁNTO SEPARAR",
+     "y": 980,
+     "color": "green",
+     "icon": "check",
+     "at": "sabes"
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "Revisión mensual",
+     "y": 380,
+     "size": 100,
+     "at": "revisión"
+    },
+    {
+     "k": "tiles",
+     "y": 620,
+     "w": 400,
+     "h": 280,
+     "fs": 30,
+     "items": [
+      {
+       "label": "20 MINUTOS",
+       "icon": "clock",
+       "color": "amber",
+       "at": "veinte"
+      },
+      {
+       "label": "EL DÍA DESPUÉS<br>DE COBRAR",
+       "icon": "calendar",
+       "color": "blue",
+       "at": "día"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "revision",
+   "start": "Compara",
+   "els": [
+    {
+     "k": "text",
+     "txt": "En esos 20 minutos",
+     "y": 330,
+     "size": 60,
+     "muted": true,
+     "at": "+0"
+    },
+    {
+     "k": "steps",
+     "y": 500,
+     "gap": 190,
+     "items": [
+      {
+       "txt": "Compara sobres vs. gasto",
+       "at": "Compara"
+      },
+      {
+       "txt": "Mira dónde te pasaste",
+       "at": "mira"
+      },
+      {
+       "txt": "Ajusta el próximo mes",
+       "at": "ajusta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "start": "Ojo:",
+   "els": [
+    {
+     "k": "badge",
+     "icon": "warn",
+     "color": "amber",
+     "y": 330,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "¿Fallaste un mes?",
+     "y": 640,
+     "size": 90,
+     "at": "fallas,"
+    },
+    {
+     "k": "chip",
+     "txt": "NO ABANDONES",
+     "y": 820,
+     "color": "red",
+     "icon": "x",
+     "at": "abandones."
+    },
+    {
+     "k": "chip",
+     "txt": "AJUSTA LA META, NO LA TIRES",
+     "y": 960,
+     "color": "green",
+     "icon": "check",
+     "at": "Ajusta",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "name": "cierre",
+   "start": "Con",
+   "els": [
+    {
+     "k": "text",
+     "txt": "Cierras la serie",
+     "y": 330,
+     "size": 90,
+     "at": "+0"
+    },
+    {
+     "k": "tiles",
+     "y": 520,
+     "cols": 4,
+     "w": 220,
+     "h": 210,
+     "gap": 20,
+     "fs": 22,
+     "isz": 78,
+     "items": [
+      {
+       "label": "RADIOGRAFÍA",
+       "icon": "xray",
+       "color": "blue",
+       "at": "radiografía,"
+      },
+      {
+       "label": "COBROS",
+       "icon": "card",
+       "color": "purple",
+       "at": "cobros,"
+      },
+      {
+       "label": "SOBRES",
+       "icon": "list",
+       "color": "amber",
+       "at": "sobres,"
+      },
+      {
+       "label": "PÁGATE<br>PRIMERO",
+       "icon": "piggy",
+       "color": "green",
+       "at": "págate"
+      },
+      {
+       "label": "FONDO",
+       "icon": "shield",
+       "color": "teal",
+       "at": "fondo,"
+      },
+      {
+       "label": "DEUDAS",
+       "icon": "mountain",
+       "color": "red",
+       "at": "deudas"
+      },
+      {
+       "label": "METAS",
+       "icon": "target",
+       "color": "blue",
+       "at": "metas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "start": "Envíaselo",
+   "els": [
+    {
+     "k": "badge",
+     "icon": "send",
+     "color": "blue",
+     "y": 330,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "ENVÍASELO",
+     "y": 640,
+     "size": 100,
+     "color": "blue",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "a ese amigo que necesita<br>ordenar su dinero",
+     "y": 780,
+     "size": 60,
+     "at": "amigo"
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "start": "Sígueme:",
+   "els": [
+    {
+     "k": "text",
+     "txt": "Un truco nuevo",
+     "y": 340,
+     "size": 84,
+     "at": "+0.2"
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 450,
+     "size": 110,
+     "color": "amber",
+     "at": "día"
+    },
+    {
+     "k": "cta",
+     "y": 720,
+     "at": "+0",
+     "saveAt": "trabajo"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "start": "cuéntame:",
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "y": 330,
+     "size": 60,
+     "color": "blue",
+     "at": "+0"
+    },
+    {
+     "k": "question",
+     "y": 520,
+     "q": "¿Tienes una meta con número y fecha?",
+     "qs": 54,
+     "opts": [
+      "SÍ",
+      "NO"
+     ],
+     "colors": [
+      "green",
+      "red"
+     ],
+     "at": "+0"
+    }
+   ]
+  }
+ ]
+}

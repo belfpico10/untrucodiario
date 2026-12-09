@@ -7,3 +7,4 @@ videos/contact*.png
 .vault_key
 TOKENS_KEY
 carruseles/out/jpg/
+videos/html/.tmp_*.html

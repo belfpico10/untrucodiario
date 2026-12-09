@@ -1,0 +1,369 @@
+{
+ "scenes": [
+  {
+   "name": "hook",
+   "els": [
+    {
+     "k": "text",
+     "txt": "Deben lo mismo",
+     "y": 330,
+     "size": 100,
+     "at": 0.05
+    },
+    {
+     "k": "compare",
+     "y": 520,
+     "h": 380,
+     "a": {
+      "title": "PERSONA A",
+      "value": "MENOS",
+      "cap": "intereses",
+      "ok": true,
+      "at": "menos"
+     },
+     "b": {
+      "title": "PERSONA B",
+      "value": "MÁS",
+      "cap": "intereses",
+      "ok": false,
+      "at": "intereses."
+     }
+    },
+    {
+     "k": "chip",
+     "txt": "LA CLAVE: EL ORDEN",
+     "y": 980,
+     "color": "blue",
+     "icon": "list",
+     "at": "orden"
+    },
+    {
+     "k": "text",
+     "txt": "al banco no le conviene que lo sepas",
+     "y": 1110,
+     "size": 44,
+     "muted": true,
+     "at": "banco"
+    }
+   ]
+  },
+  {
+   "name": "lista",
+   "start": "Haz",
+   "els": [
+    {
+     "k": "pill",
+     "txt": "SERIE ORDENA TU DINERO · DÍA 6/7",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "Haz tu lista",
+     "y": 380,
+     "size": 100,
+     "at": "+0"
+    },
+    {
+     "k": "tiles",
+     "y": 580,
+     "w": 400,
+     "h": 260,
+     "fs": 32,
+     "items": [
+      {
+       "label": "CUÁNTO DEBES",
+       "icon": "coins",
+       "color": "blue",
+       "at": "cuánto"
+      },
+      {
+       "label": "QUÉ INTERÉS",
+       "icon": "tag",
+       "color": "amber",
+       "at": "interés"
+      }
+     ]
+    },
+    {
+     "k": "chip",
+     "txt": "MÍNIMO EN TODAS, SIN ATRASOS",
+     "y": 960,
+     "color": "green",
+     "icon": "check",
+     "at": "mínimo",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "name": "avalancha",
+   "start": "Método",
+   "els": [
+    {
+     "k": "badge",
+     "icon": "mountain",
+     "color": "blue",
+     "y": 250,
+     "size": 170,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "AVALANCHA",
+     "y": 450,
+     "size": 110,
+     "color": "blue",
+     "at": "avalancha:"
+    },
+    {
+     "k": "debts",
+     "y": 620,
+     "at": "avalancha:",
+     "target": 0,
+     "targetAt": "extra",
+     "items": [
+      {
+       "label": "Tarjeta",
+       "sub": "interés ALTO",
+       "w": 60,
+       "color": "red"
+      },
+      {
+       "label": "Préstamo",
+       "sub": "interés MEDIO",
+       "w": 85,
+       "color": "amber"
+      },
+      {
+       "label": "Celular",
+       "sub": "interés BAJO",
+       "w": 35,
+       "color": "blue"
+      }
+     ]
+    },
+    {
+     "k": "chip",
+     "txt": "MENOS INTERESES EN TOTAL",
+     "y": 1220,
+     "color": "green",
+     "icon": "check",
+     "at": "menos"
+    }
+   ]
+  },
+  {
+   "name": "bola",
+   "start": [
+    "Método",
+    1
+   ],
+   "els": [
+    {
+     "k": "badge",
+     "icon": "snow",
+     "color": "teal",
+     "y": 250,
+     "size": 170,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "BOLA DE NIEVE",
+     "y": 450,
+     "size": 110,
+     "color": "teal",
+     "at": "bola"
+    },
+    {
+     "k": "debts",
+     "y": 620,
+     "at": "nieve:",
+     "target": 0,
+     "targetAt": "extra",
+     "doneAt": "cierras",
+     "items": [
+      {
+       "label": "Celular",
+       "sub": "la más PEQUEÑA",
+       "w": 25,
+       "color": "green"
+      },
+      {
+       "label": "Tarjeta",
+       "sub": "MEDIANA",
+       "w": 55,
+       "color": "amber"
+      },
+      {
+       "label": "Préstamo",
+       "sub": "GRANDE",
+       "w": 95,
+       "color": "blue"
+      }
+     ]
+    },
+    {
+     "k": "chip",
+     "txt": "LA CIERRAS RÁPIDO Y MOTIVA",
+     "y": 1220,
+     "color": "green",
+     "icon": "check",
+     "at": "cierras"
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "Terminas una deuda:<br>no gastes esa cuota",
+     "y": 370,
+     "size": 76,
+     "at": "terminas"
+    },
+    {
+     "k": "merge",
+     "y": 700,
+     "a": "$50",
+     "b": "$80",
+     "sum": "$130",
+     "at": "terminas",
+     "mergeAt": "Súmala"
+    },
+    {
+     "k": "chip",
+     "txt": "PAGOS MÁS GRANDES, SALES ANTES",
+     "y": 1060,
+     "color": "green",
+     "icon": "up",
+     "at": "grande,",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "start": "Ojo:",
+   "els": [
+    {
+     "k": "badge",
+     "icon": "warn",
+     "color": "amber",
+     "y": 330,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "Si te atrasas en una",
+     "y": 640,
+     "size": 80,
+     "at": "atrasas"
+    },
+    {
+     "k": "chip",
+     "txt": "LOS CARGOS SE COMEN TU AVANCE",
+     "y": 820,
+     "color": "red",
+     "icon": "x",
+     "at": "cargos",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "start": "Envíaselo",
+   "els": [
+    {
+     "k": "badge",
+     "icon": "send",
+     "color": "blue",
+     "y": 330,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "ENVÍASELO",
+     "y": 640,
+     "size": 100,
+     "color": "blue",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "a ese amigo que no sabe<br>por cuál deuda empezar",
+     "y": 780,
+     "size": 60,
+     "at": "amigo"
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "start": "Sígueme:",
+   "els": [
+    {
+     "k": "text",
+     "txt": "Un truco nuevo",
+     "y": 340,
+     "size": 84,
+     "at": "+0.2"
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 450,
+     "size": 110,
+     "color": "amber",
+     "at": "día"
+    },
+    {
+     "k": "cta",
+     "y": 720,
+     "at": "+0",
+     "saveAt": "trabajo"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "start": "cuéntame:",
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "y": 330,
+     "size": 60,
+     "color": "blue",
+     "at": "+0"
+    },
+    {
+     "k": "question",
+     "y": 520,
+     "q": "¿Tú eres de avalancha o de bola de nieve?",
+     "qs": 50,
+     "opts": [
+      "AVALANCHA",
+      "BOLA DE NIEVE"
+     ],
+     "colors": [
+      "blue",
+      "teal"
+     ],
+     "at": "+0"
+    }
+   ]
+  }
+ ]
+}

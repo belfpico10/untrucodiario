@@ -1,0 +1,350 @@
+{
+ "scenes": [
+  {
+   "name": "hook",
+   "els": [
+    {
+     "k": "counter",
+     "to": 3600,
+     "y": 330,
+     "size": 250,
+     "at": 0.05,
+     "dur": 2.0
+    },
+    {
+     "k": "text",
+     "txt": "para aguantar 6 meses<br>sin sueldo",
+     "y": 640,
+     "size": 66,
+     "at": "aguantar"
+    },
+    {
+     "k": "chip",
+     "txt": "¿TÚ LO TIENES?",
+     "y": 900,
+     "color": "amber",
+     "at": "¿Tú"
+    }
+   ]
+  },
+  {
+   "name": "fondo",
+   "start": "Se",
+   "els": [
+    {
+     "k": "pill",
+     "txt": "SERIE ORDENA TU DINERO · DÍA 5/7",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "FONDO DE<br>EMERGENCIA",
+     "y": 330,
+     "size": 96,
+     "color": "blue",
+     "at": "fondo"
+    },
+    {
+     "k": "text",
+     "txt": "solo para imprevistos",
+     "y": 560,
+     "size": 52,
+     "muted": true,
+     "at": "solo"
+    },
+    {
+     "k": "tiles",
+     "y": 720,
+     "w": 290,
+     "h": 260,
+     "items": [
+      {
+       "label": "SALUD",
+       "icon": "health",
+       "color": "red",
+       "at": "enfermedad,"
+      },
+      {
+       "label": "TRABAJO",
+       "icon": "briefcase",
+       "color": "blue",
+       "at": "trabajo"
+      },
+      {
+       "label": "REPARACIÓN",
+       "icon": "wrench",
+       "color": "amber",
+       "at": "reparación"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "regla",
+   "start": "La",
+   "els": [
+    {
+     "k": "text",
+     "txt": "La recomendación habitual",
+     "y": 330,
+     "size": 56,
+     "muted": true,
+     "at": "+0"
+    },
+    {
+     "k": "badge",
+     "icon": "calendar",
+     "color": "blue",
+     "y": 470,
+     "size": 200,
+     "at": "+0.3"
+    },
+    {
+     "k": "text",
+     "txt": "3 A 6 MESES",
+     "y": 740,
+     "size": 140,
+     "color": "green",
+     "at": "tres"
+    },
+    {
+     "k": "text",
+     "txt": "de tus gastos esenciales",
+     "y": 920,
+     "size": 56,
+     "at": "esenciales."
+    }
+   ]
+  },
+  {
+   "name": "ejemplo",
+   "start": "Ejemplo:",
+   "els": [
+    {
+     "k": "pill",
+     "txt": "EJEMPLO",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "Gastas $600 al mes<br>en lo esencial",
+     "y": 370,
+     "size": 76,
+     "at": "gastas"
+    },
+    {
+     "k": "range",
+     "y": 640,
+     "label": "TU META",
+     "min": 1800,
+     "max": 3600,
+     "minL": "3 meses",
+     "maxL": "6 meses",
+     "at": "meta",
+     "atMax": "tres"
+    },
+    {
+     "k": "chip",
+     "txt": "EN UNA CUENTA APARTE",
+     "y": 1080,
+     "color": "blue",
+     "icon": "card",
+     "at": "aparte"
+    }
+   ]
+  },
+  {
+   "name": "extra",
+   "start": [
+    "truco",
+    0
+   ],
+   "els": [
+    {
+     "k": "pill",
+     "txt": "TRUCO EXTRA",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "Tu primera meta: 1 mes",
+     "y": 370,
+     "size": 80,
+     "at": "primera"
+    },
+    {
+     "k": "stairs",
+     "y": 560,
+     "items": [
+      {
+       "big": "1",
+       "label": "MES",
+       "at": "mes;",
+       "color": "green"
+      },
+      {
+       "big": "3",
+       "label": "MESES",
+       "at": "tres,",
+       "color": "blue"
+      },
+      {
+       "big": "6",
+       "label": "MESES",
+       "at": "seis.",
+       "color": "purple"
+      }
+     ]
+    },
+    {
+     "k": "chip",
+     "txt": "ASÍ LO VES POSIBLE",
+     "y": 1120,
+     "color": "green",
+     "icon": "check",
+     "at": "Así"
+    }
+   ]
+  },
+  {
+   "name": "ojo",
+   "start": "Ojo:",
+   "els": [
+    {
+     "k": "badge",
+     "icon": "warn",
+     "color": "amber",
+     "y": 330,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "No es para",
+     "y": 640,
+     "size": 84,
+     "at": "fondo"
+    },
+    {
+     "k": "tiles",
+     "y": 780,
+     "w": 320,
+     "h": 220,
+     "fs": 30,
+     "isz": 90,
+     "items": [
+      {
+       "label": "VACACIONES",
+       "icon": "beach",
+       "color": "red",
+       "at": "vacaciones"
+      },
+      {
+       "label": "OFERTAS",
+       "icon": "tag",
+       "color": "red",
+       "at": "ofertas."
+      }
+     ]
+    },
+    {
+     "k": "chip",
+     "txt": "SI LO USAS, REPÓNLO PRIMERO",
+     "y": 1080,
+     "color": "green",
+     "icon": "check",
+     "at": "usas,",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "name": "share",
+   "start": "Envíaselo",
+   "els": [
+    {
+     "k": "badge",
+     "icon": "send",
+     "color": "blue",
+     "y": 330,
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "ENVÍASELO",
+     "y": 640,
+     "size": 100,
+     "color": "blue",
+     "at": "+0"
+    },
+    {
+     "k": "text",
+     "txt": "a ese amigo que no tiene<br>colchón para imprevistos",
+     "y": 780,
+     "size": 60,
+     "at": "amigo"
+    }
+   ]
+  },
+  {
+   "name": "cta",
+   "start": "Sígueme:",
+   "els": [
+    {
+     "k": "text",
+     "txt": "Un truco nuevo",
+     "y": 340,
+     "size": 84,
+     "at": "+0.2"
+    },
+    {
+     "k": "text",
+     "txt": "CADA DÍA",
+     "y": 450,
+     "size": 110,
+     "color": "amber",
+     "at": "día"
+    },
+    {
+     "k": "cta",
+     "y": 720,
+     "at": "+0",
+     "saveAt": "trabajo"
+    }
+   ]
+  },
+  {
+   "name": "pregunta",
+   "start": "cuéntame:",
+   "els": [
+    {
+     "k": "text",
+     "txt": "COMENTA",
+     "y": 330,
+     "size": 60,
+     "color": "blue",
+     "at": "+0"
+    },
+    {
+     "k": "question",
+     "y": 520,
+     "q": "¿Cuántos meses aguantarías sin sueldo?",
+     "qs": 52,
+     "opts": [
+      "0",
+      "1",
+      "3",
+      "6+"
+     ],
+     "colors": [
+      "red",
+      "amber",
+      "blue",
+      "green"
+     ],
+     "at": "+0"
+    }
+   ]
+  }
+ ]
+}

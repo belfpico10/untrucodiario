@@ -1,0 +1,43 @@
+{"scenes":[
+{"name":"hook","els":[
+ {"k":"counter","to":1200,"y":330,"size":250,"at":0.05,"dur":2.4},
+ {"k":"text","txt":"AL AÑO","y":620,"size":76,"at":"año,"},
+ {"k":"text","txt":"sin pensarlo","y":720,"size":50,"muted":true,"at":"pensarlo."},
+ {"k":"chip","txt":"QUIEN SE PAGA PRIMERO","y":900,"color":"green","icon":"piggy","at":"paga"}]},
+{"name":"sobra","start":"Si","els":[
+ {"k":"pill","txt":"SERIE ORDENA TU DINERO · DÍA 4/7","at":"+0"},
+ {"k":"text","txt":"¿Ahorras lo que te sobra?","y":380,"size":84,"at":"+0.2"},
+ {"k":"drain","label":"LO QUE SOBRA A FIN DE MES","from":300,"y":700,"at":"sobra,","end":"nada,"},
+ {"k":"chip","txt":"NO QUEDA NADA","y":1150,"color":"red","icon":"x","at":"nada,"}]},
+{"name":"primero","start":"El","els":[
+ {"k":"text","txt":"El secreto","y":330,"size":56,"muted":true,"at":"+0"},
+ {"k":"text","txt":"PÁGATE PRIMERO","y":420,"size":110,"color":"green","at":"ahorro"},
+ {"k":"flow","y":760,"items":[{"txt":"AHORRO","color":"green","at":"Apenas"},{"txt":"GASTOS","color":"blue","at":"separas,"},{"txt":"EL RESTO","color":"amber","at":"vives"}]}]},
+{"name":"ejemplo","start":"Ejemplo:","els":[
+ {"k":"pill","txt":"EJEMPLO","at":"+0"},
+ {"k":"text","txt":"$50 cada quincena","y":370,"size":84,"at":"cincuenta"},
+ {"k":"accum","y":560,"n":24,"each":50,"cols":6,"label":"24 QUINCENAS = 1 AÑO","at":"quincena","end":"año."}]},
+{"name":"pasos","start":"Tres","els":[
+ {"k":"text","txt":"3 PASOS","y":300,"size":110,"color":"blue","at":"+0"},
+ {"k":"steps","y":560,"gap":190,"items":[{"txt":"Monto fijo, aunque sea pequeño","at":"Uno:"},{"txt":"Automático el día de cobro","at":"Dos:"},{"txt":"A otra cuenta que no veas","at":"Tres:"}]}]},
+{"name":"extra","start":["truco",0],"els":[
+ {"k":"pill","txt":"TRUCO EXTRA","at":"+0"},
+ {"k":"text","txt":"Te suben el sueldo,<br>sube tu ahorro","y":370,"size":76,"at":"cada"},
+ {"k":"rise","y":720,"h":440,"bars":[{"label":"SUELDO","color":"blue","at":"suban"},{"label":"AHORRO","color":"green","at":"sube"}]}]},
+{"name":"ojo","start":"Ojo:","els":[
+ {"k":"badge","icon":"warn","color":"amber","y":330,"at":"+0"},
+ {"k":"text","txt":"Primero lo esencial","y":640,"size":84,"at":"esencial,"},
+ {"k":"text","txt":"si no te alcanza, bájalo","y":760,"size":50,"muted":true,"at":"bájalo."},
+ {"k":"chip","txt":"MEJOR POCO Y CONSTANTE","y":920,"color":"green","icon":"check","at":"Mejor"}]},
+{"name":"share","start":"Envíaselo","els":[
+ {"k":"badge","icon":"send","color":"blue","y":330,"at":"+0"},
+ {"k":"text","txt":"ENVÍASELO","y":640,"size":100,"color":"blue","at":"+0"},
+ {"k":"text","txt":"a ese amigo que ahorra<br>“lo que le sobra”","y":780,"size":60,"at":"amigo"}]},
+{"name":"cta","start":"Sígueme:","els":[
+ {"k":"text","txt":"Un truco nuevo","y":340,"size":84,"at":"+0.2"},
+ {"k":"text","txt":"CADA DÍA","y":450,"size":110,"color":"amber","at":"día"},
+ {"k":"cta","y":720,"at":"+0","saveAt":"trabajo"}]},
+{"name":"pregunta","start":"cuéntame:","els":[
+ {"k":"text","txt":"COMENTA","y":330,"size":60,"color":"blue","at":"+0"},
+ {"k":"question","y":520,"q":"¿Ahorras primero o lo que sobra?","qs":56,"opts":["PRIMERO","SOBRA"],"colors":["green","amber"],"at":"+0"}]}
+]}
