@@ -1,0 +1,132 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:"Inter Display","Inter",sans-serif;background:#0b1020}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 0%,#1a2350 0%,#0b1020 60%)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+#grain{position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+#prog{position:absolute;top:0;left:0;height:10px;background:linear-gradient(90deg,#ffb800,#ff6a3d);box-shadow:0 0 20px #ffb800}
+.layer{position:absolute;inset:0}
+.pill{position:absolute;left:50%;top:260px;transform:translateX(-50%);padding:16px 34px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(12px);color:#cfd6ff;font:600 30px "Inter";letter-spacing:.08em;white-space:nowrap}
+.big{position:absolute;left:0;right:0;text-align:center;font-weight:900;letter-spacing:-.03em}
+.grad{background:linear-gradient(180deg,#7dffb2 0%,#19c27a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 10px 40px rgba(25,194,122,.45))}
+.glass{position:absolute;border-radius:36px;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(18px);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.card-t{font:700 34px "Inter";color:#aab3d6;letter-spacing:.06em}
+.card-v{font:900 92px "Inter Display";letter-spacing:-.03em}
+.word{display:inline-block;margin:0 12px}
+#subs{position:absolute;left:0;right:0;top:1560px;text-align:center;font:900 76px "Inter Display";color:#fff;text-shadow:0 6px 0 #000,0 0 30px rgba(0,0,0,.6);letter-spacing:-.01em}
+#subs .on{color:#ffb800}
+.env{position:absolute;width:300px;height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.env svg{width:110px;height:110px}
+.env span{font:800 32px "Inter";color:#fff;letter-spacing:.04em}
+.strike{position:absolute;height:12px;background:#ff4d6d;border-radius:6px;box-shadow:0 0 24px #ff4d6d}
+</style></head>
+<body>
+<div id="bg"></div>
+<div class="blob" id="b1" style="width:700px;height:700px;background:#3b5bff"></div>
+<div class="blob" id="b2" style="width:600px;height:600px;background:#19c27a"></div>
+<div class="blob" id="b3" style="width:500px;height:500px;background:#ff6a3d"></div>
+<div id="grain"></div>
+
+<!-- ESCENA 1 -->
+<div class="layer" id="s1">
+  <div class="big" id="h_num" style="top:300px;font-size:250px"><span class="grad" id="num">$0</span></div>
+  <div class="big" id="h_lab" style="top:580px;font-size:72px;color:#fff">AL MES</div>
+  <div class="big" id="h_sub" style="top:680px;font-size:48px;color:#aab3d6;font-weight:700">con el mismo sueldo</div>
+  <div class="glass" id="cA" style="left:90px;top:870px;width:420px;height:420px;padding:44px">
+    <div class="card-t">PERSONA A</div>
+    <div class="card-v" style="color:#19c27a;margin-top:30px">+$100</div>
+    <div style="font:700 36px Inter;color:#e8ecff;margin-top:20px">ahorra cada mes</div>
+    <svg id="chk" viewBox="0 0 100 100" style="position:absolute;right:40px;top:36px;width:80px;height:80px"><circle cx="50" cy="50" r="46" fill="#19c27a"/><path id="chkp" d="M28 52 L44 67 L73 35" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="70" stroke-dashoffset="70"/></svg>
+  </div>
+  <div class="glass" id="cB" style="left:570px;top:870px;width:420px;height:420px;padding:44px">
+    <div class="card-t">PERSONA B</div>
+    <div class="card-v" style="color:#ff4d6d;margin-top:30px">$0</div>
+    <div style="font:700 36px Inter;color:#e8ecff;margin-top:20px">no llega a fin de mes</div>
+    <svg viewBox="0 0 100 100" style="position:absolute;right:40px;top:36px;width:80px;height:80px"><circle cx="50" cy="50" r="46" fill="#ff4d6d"/><path d="M33 33 L67 67 M67 33 L33 67" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>
+  </div>
+</div>
+
+<!-- ESCENA 2 -->
+<div class="layer" id="s2">
+  <div class="big" id="d1" style="top:520px;font-size:84px;color:#fff;line-height:1.1">La diferencia<br>no es</div>
+  <div class="big" id="d2" style="top:740px;font-size:120px;color:#fff">cuánto ganan</div>
+  <div class="strike" id="strk" style="top:812px;left:150px;width:0"></div>
+</div>
+
+<!-- ESCENA 3 -->
+<div class="layer" id="s3">
+  <div class="pill" id="pill">SERIE ORDENA TU DINERO · DÍA 3/7</div>
+  <div class="big" id="t5" style="top:400px;font-size:170px"><span class="grad" style="background:linear-gradient(180deg,#9fb2ff,#3b5bff);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 10px 40px rgba(59,91,255,.5))">5 SOBRES</span></div>
+  <div id="envs"></div>
+</div>
+
+<div id="subs"></div>
+<div id="prog"></div>
+
+<script>
+const WORDS = __WORDS__;
+const DUR = __DUR__;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+// resorte críticamente amortiguado con rebote (estilo Remotion spring)
+function spring(t,{damping=12,stiffness=170,mass=1}={}){
+  if(t<=0)return 0;
+  const w0=Math.sqrt(stiffness/mass), z=damping/(2*Math.sqrt(stiffness*mass));
+  if(z<1){const wd=w0*Math.sqrt(1-z*z);return 1-Math.exp(-z*w0*t)*(Math.cos(wd*t)+z*w0/wd*Math.sin(wd*t));}
+  return 1-Math.exp(-w0*t)*(1+w0*t);
+}
+const ease=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const $=id=>document.getElementById(id);
+function show(el,t,t0,{dy=60,blur=16,scale=.9,out=null}={}){
+  const s=spring(t-t0);let o=clamp((t-t0)*4);
+  if(out!==null){const k=clamp((t-out)/0.25);o*=1-k;}
+  el.style.opacity=o;
+  el.style.transform=`translateY(${(1-s)*dy}px) scale(${scale+(1-scale)*s})`+(el.classList.contains('pill')?' translateX(-50%)':'');
+  el.style.filter=el.dataset.keepf?el.style.filter:`blur(${(1-clamp((t-t0)*3))*blur}px)`;
+}
+// sobres
+const ENV=[["VIVIENDA","#3b5bff",11.3,'<path d="M10 48 L50 14 L90 48 V88 H10 Z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><rect x="40" y="60" width="20" height="28" fill="#fff"/>'],
+["COMIDA","#19c27a",12.3,'<path d="M30 12 V88 M20 12 V36 Q30 46 40 36 V12 M68 12 Q82 30 68 52 V88" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>'],
+["TRANSPORTE","#ffb800",13.0,'<rect x="14" y="16" width="72" height="56" rx="12" fill="none" stroke="#fff" stroke-width="7"/><path d="M14 46 H86" stroke="#fff" stroke-width="7"/><circle cx="30" cy="84" r="8" fill="#fff"/><circle cx="70" cy="84" r="8" fill="#fff"/>'],
+["GUSTOS","#ff4d6d",14.0,'<path d="M50 86 L16 50 Q4 30 22 18 Q40 8 50 28 Q60 8 78 18 Q96 30 84 50 Z" fill="#fff"/>'],
+["AHORRO","#19c27a",15.2,'<ellipse cx="50" cy="56" rx="38" ry="28" fill="none" stroke="#fff" stroke-width="7"/><rect x="38" y="22" width="24" height="8" rx="4" fill="#fff"/><circle cx="50" cy="12" r="9" fill="#ffb800"/>']];
+const POS=[[75,720],[390,720],[705,720],[232,1030],[548,1030]];
+ENV.forEach(([lab,c,t0,ic],i)=>{const d=document.createElement('div');d.className='env glass';d.id='e'+i;
+ d.style.left=POS[i][0]+'px';d.style.top=POS[i][1]+'px';
+ d.style.background=`linear-gradient(160deg,${c}55,${c}18)`;d.style.borderColor=c+'aa';
+ d.innerHTML=`<svg viewBox="0 0 100 100">${ic}</svg><span>${lab}</span>`;$('envs').appendChild(d);});
+// subtítulos en bloques de hasta 3 palabras
+const BL=[];let cur=[];WORDS.forEach(w=>{cur.push(w);if(cur.length>=3||/[.,:;?!]$/.test(w.text)){BL.push(cur);cur=[]}});if(cur.length)BL.push(cur);
+
+window.render=function(t){
+  $('prog').style.width=(1080*clamp(t/DUR))+'px';
+  $('b1').style.left=(-200+120*Math.sin(t*.35))+'px';$('b1').style.top=(-150+90*Math.cos(t*.3))+'px';
+  $('b2').style.left=(600+100*Math.cos(t*.4))+'px';$('b2').style.top=(1100+120*Math.sin(t*.33))+'px';
+  $('b3').style.left=(-100+80*Math.sin(t*.5+1))+'px';$('b3').style.top=(1400+70*Math.cos(t*.45))+'px';
+  // escena 1 (0-5.7)
+  const s1=t<5.9; $('s1').style.display=s1?'block':'none';
+  if(s1){
+    show($('h_num'),t,0.05,{dy:80,scale:.6,out:5.6});
+    const n=Math.round(100*ease(clamp((t-0.1)/2.8)));$('num').textContent='$'+n;
+    show($('h_lab'),t,0.6,{out:5.6});show($('h_sub'),t,0.9,{out:5.6});
+    show($('cA'),t,2.3,{dy:200,scale:.8,out:5.6});show($('cB'),t,4.3,{dy:200,scale:.8,out:5.6});
+    $('chkp').style.strokeDashoffset=70*(1-ease(clamp((t-2.7)/0.4)));
+    $('cA').style.boxShadow=`0 30px 80px rgba(0,0,0,.45), 0 0 ${60*clamp((t-2.8)*2)}px rgba(25,194,122,.45)`;
+  }
+  // escena 2 (5.7-8.0)
+  const s2=t>=5.6&&t<8.2; $('s2').style.display=s2?'block':'none';
+  if(s2){show($('d1'),t,5.7,{out:8.0});show($('d2'),t,6.8,{out:8.0});
+    $('strk').style.width=(780*ease(clamp((t-7.9)/0.25)))+'px';$('strk').style.opacity=t<8.0?1:1-clamp((t-8)/0.2);}
+  // escena 3 (8.0-)
+  const s3=t>=8.0; $('s3').style.display=s3?'block':'none';
+  if(s3){show($('pill'),t,8.1,{dy:30});show($('t5'),t,10.8,{dy:90,scale:.5});
+    ENV.forEach((e,i)=>{const el=$('e'+i);show(el,t,e[2],{dy:140,scale:.5});
+      el.style.transform+=` translateY(${6*Math.sin(t*2+i)}px)`;});
+    const k=clamp((t-15.2)*3);$('e4').style.boxShadow=`0 30px 80px rgba(0,0,0,.45),0 0 ${90*k}px rgba(25,194,122,.8)`;}
+  // subtítulos
+  let html='';for(const b of BL){const s=b[0].start,e=b[b.length-1].end+0.4;if(t>=s&&t<e){
+    const k=spring(t-s,{damping:14});html=`<div style="transform:translateY(${(1-k)*20}px) scale(${.9+.1*k})">`+b.map(w=>`<span class="word ${t>=w.start&&t<w.end+0.05?'on':''}">${w.text.replace(/[.,:;]$/,'').toUpperCase()}</span>`).join('')+'</div>';break;}}
+  $('subs').innerHTML=html;
+};
+</script></body></html>
