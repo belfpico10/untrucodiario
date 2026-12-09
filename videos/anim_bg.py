@@ -14,7 +14,8 @@ W, H = K.W, K.H
 INK, MUTED, BLUE, GREEN, RED, AMBER = K.INK, K.MUTED, K.BLUE, K.GREEN, K.RED, K.AMBER
 WHITE = (255, 255, 255)
 CREAM = (248, 245, 238)
-clamp, ease, back, font = K.clamp, K.ease, K.back, K.font
+clamp, ease, font = K.clamp, K.ease, K.font
+back = lambda x: max(0.0, K.back(x))
 CX, CY = W / 2, 990  # centro de la zona gráfica
 
 
