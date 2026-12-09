@@ -255,10 +255,108 @@ def a_pregunta(d, t, t0, t1):
 ANIMS = {"hook": a_hook, "sobres": a_sobres, "ejemplo": a_ejemplo, "regla": a_regla, "extra": a_extra,
          "tienta": a_tienta, "ojo": a_ojo, "share": a_share, "cta": a_cta, "pregunta": a_pregunta}
 
+# --------------------------------------------------------------------------- tipos genéricos
+def a_dona(d, t, t0, t1):
+    """Gráfico de dona que se reparte (p. ej. 50/30/20)."""
+    parts = [(0.5, BLUE, "50%"), (0.3, AMBER, "30%"), (0.2, GREEN, "20%")]
+    r, cx, cy = 260, CX, CY - 40
+    acc = -90
+    for i, (f, c, lab) in enumerate(parts):
+        k = ease(kk(t, t0 + 0.2 + i * 0.6, 0.6))
+        if k <= 0:
+            continue
+        d.pieslice((cx - r, cy - r, cx + r, cy + r), acc, acc + 360 * f * k, fill=rgba(c))
+        mid = math.radians(acc + 180 * f)
+        if k > 0.8:
+            T(d, (cx + (r + 70) * math.cos(mid), cy + (r + 70) * math.sin(mid)), lab, 44, c)
+        acc += 360 * f
+    d.ellipse((cx - 140, cy - 140, cx + 140, cy + 140), fill=rgba(CREAM))
+    T(d, (cx, cy), "SUELDO", 40, INK, kk(t, t0))
+
+
+def a_curva(d, t, t0, t1):
+    """Curva de crecimiento (interés compuesto) que se dibuja sola."""
+    x0, y0, w, h = 140, CY + 220, 800, 520
+    d.line((x0, y0, x0 + w, y0), fill=rgba(INK, 0.5), width=4)
+    d.line((x0, y0, x0, y0 - h), fill=rgba(INK, 0.5), width=4)
+    f = ease(clamp((t - t0 - 0.2) / 2.5))
+    n = max(2, int(60 * f))
+    pts = [(x0 + w * i / 59, y0 - h * (math.exp(2.4 * i / 59) - 1) / (math.exp(2.4) - 1)) for i in range(n)]
+    lin = [(x0 + w * i / 59, y0 - h * 0.45 * i / 59) for i in range(n)]
+    d.line(lin, fill=rgba(MUTED, 0.7), width=6)
+    d.line(pts, fill=rgba(GREEN), width=10)
+    px, py = pts[-1]
+    d.ellipse((px - 16, py - 16, px + 16, py + 16), fill=rgba(GREEN))
+    T(d, (px - 20, py - 50), f"${int(10000 * (math.exp(2.4 * f) - 1) / (math.exp(2.4) - 1) + 1000):,}".replace(",", "."), 44, GREEN, f * 3, anchor="rm")
+    T(d, (x0 + w, y0 + 50), "AÑOS", 32, MUTED, kk(t, t0), anchor="rm")
+
+
+def a_checklist(d, t, t0, t1):
+    """Pasos que se marcan uno a uno."""
+    items = ["MONTO FIJO", "AUTOMÁTICO", "OTRA CUENTA"]
+    for i, it in enumerate(items):
+        y = CY - 220 + i * 190
+        k = kk(t, t0 + 0.2 + i * 0.5)
+        x = 160 + (1 - ease(k)) * -80
+        d.rounded_rectangle((x, y - 70, x + 760, y + 70), 30, fill=rgba(WHITE, k), outline=rgba(INK, 0.15 * k), width=3)
+        d.rounded_rectangle((x + 30, y - 40, x + 110, y + 40), 16, outline=rgba(GREEN, k), width=6)
+        kc = kk(t, t0 + 0.6 + i * 0.5, 0.25)
+        if kc > 0:
+            d.line((x + 45, y, x + 65, y + 22), fill=rgba(GREEN, kc), width=10)
+            d.line((x + 65, y + 22, x + 100, y - 28), fill=rgba(GREEN, kc), width=10)
+        T(d, (x + 150, y), f"{i + 1}. {it}", 48, INK, k, anchor="lm")
+
+
+def a_versus(d, t, t0, t1):
+    """Comparación de dos barras: opción A vs opción B."""
+    for i, (lab, val, c) in enumerate([("CONTADO", 500, GREEN), ("12 CUOTAS", 567, RED)]):
+        x = CX - 190 + i * 380
+        f = ease(kk(t, t0 + 0.3 + i * 0.5, 0.9))
+        hgt = 560 * val / 600 * f
+        base = CY + 300
+        d.rounded_rectangle((x - 110, base - hgt, x + 110, base), 24, fill=rgba(c))
+        T(d, (x, base - hgt - 50), f"${int(val * f)}", 56, c, f)
+        T(d, (x, base + 50), lab, 36, INK, kk(t, t0))
+    k = kk(t, t0 + 1.6, 0.3)
+    if k > 0:
+        s = back(k)
+        d.rounded_rectangle((CX + 60 - 90 * s, CY - 330 - 40 * s, CX + 60 + 90 * s, CY - 330 + 40 * s), 30, fill=rgba(AMBER, k))
+        T(d, (CX + 60, CY - 330), "+$67", 44 * max(s, 0.1), WHITE, k)
+
+
+def a_pila(d, t, t0, t1):
+    """Monedas que se apilan y un contador que sube (ahorro acumulado)."""
+    n = int(clamp((t - t0 - 0.2) / 2.4) * 24)
+    for j in range(n):
+        col, row = divmod(j, 6)
+        x = CX - 300 + col * 200
+        y = CY + 260 - row * 46
+        d.ellipse((x - 70, y - 22, x + 70, y + 22), fill=rgba(AMBER), outline=rgba((200, 130, 0)), width=4)
+    T(d, (CX, CY - 280), f"${n * 50:,}".replace(",", "."), 100, GREEN, kk(t, t0))
+    T(d, (CX, CY - 180), f"{n} QUINCENAS × $50", 36, MUTED, kk(t, t0))
+
+
+def a_linea(d, t, t0, t1):
+    """Línea de tiempo con hitos (días o meses)."""
+    y = CY
+    f = ease(clamp((t - t0 - 0.1) / 1.8))
+    d.line((120, y, 120 + 840 * f, y), fill=rgba(BLUE), width=12)
+    for i, lab in enumerate(["DÍA 1", "SEMANA 1", "MES 1", "MES 6"]):
+        x = 150 + i * 260
+        k = kk(t, t0 + 0.2 + i * 0.45, 0.35)
+        if k <= 0:
+            continue
+        r = 34 * back(k)
+        d.ellipse((x - r, y - r, x + r, y + r), fill=rgba(WHITE), outline=rgba(BLUE), width=8)
+        T(d, (x, y + (-90 if i % 2 else 90)), lab, 34, INK, k)
+
+
+ANIMS.update({"dona": a_dona, "curva": a_curva, "checklist": a_checklist, "versus": a_versus, "pila": a_pila, "linea": a_linea})
+
 
 def _safe(d):
     """Evita cajas degeneradas (x1<x0) durante el rebote de entrada."""
-    for nm in ("rounded_rectangle", "rectangle", "ellipse", "arc"):
+    for nm in ("rounded_rectangle", "rectangle", "ellipse", "arc", "pieslice"):
         orig = getattr(d, nm)
         def wrap(xy, *a, _o=orig, **k):
             x0, y0, x1, y1 = xy
