@@ -248,7 +248,10 @@
       },
       "version": "viral v3 (2026-12-08)",
       "permalink": "https://www.instagram.com/reel/DgtAtErpAwr/",
-      "publicado": "2026-12-08T21:51:55+0000 (subida manual; API falla con 2207085)"
+      "publicado": "2026-12-08T21:51:55+0000 (subida manual; API falla con 2207085)",
+      "media_id": "18477216529190332",
+      "at": "2026-12-08T21:51:55+0000",
+      "subida": "manual"
     },
     {
       "slug": "v-serie3",
@@ -263,7 +266,10 @@
       "aprobado_por": "dueño 2026-12-08 (viral v3)",
       "version": "viral v3 (2026-12-08: cifra en el primer segundo)",
       "permalink": "https://www.instagram.com/reel/DgvBjVlJ2z2/",
-      "publicado": "2026-12-09T16:37:40+0000 (subida manual)"
+      "publicado": "2026-12-09T16:37:40+0000 (subida manual)",
+      "media_id": "17960992194269399",
+      "at": "2026-12-09T16:37:40+0000",
+      "subida": "manual"
     },
     {
       "slug": "v-serie4",
@@ -271,12 +277,16 @@
       "formato": "reel",
       "fecha": "2026-12-10",
       "approved": true,
-      "status": "listo",
+      "status": "publicado",
       "video": "videos/ig/v-serie4_html.mp4",
       "voz": "Google Chirp3 HD Orus",
       "caption": "$1.200 al año sin pensarlo 👇\nPágate primero: apenas cobras, separas el ahorro y vives con el resto.\nEjemplo: $50 cada quincena = $1.200 al año.\n1️⃣ Monto fijo 2️⃣ Automático el día de cobro 3️⃣ A otra cuenta que no veas.\n➕ Truco extra: cada vez que te suban el sueldo, sube también tu ahorro.\n⚠️ Si no te deja pagar lo esencial, bájalo: mejor poco y constante.\n📲 Envíaselo a ese amigo que ahorra \"lo que sobra\".\n💬 ¿Ahorras PRIMERO o lo que SOBRA?\n🗓 Serie Ordena tu dinero · día 4 de 7. Mañana: tu fondo de emergencia.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
       "aprobado_por": "dueño 2026-12-08 (viral v3)",
-      "version": "html claro (2026-12-10, subida pedida por el dueño)"
+      "version": "html claro (2026-12-10, subida pedida por el dueño)",
+      "media_id": "18129332855486752",
+      "permalink": "https://www.instagram.com/reel/DgyRQAohkob/",
+      "at": "2026-12-10T22:53:14+0000",
+      "subida": "manual"
     },
     {
       "slug": "v-serie5",
@@ -284,12 +294,16 @@
       "formato": "reel",
       "fecha": "2026-12-11",
       "approved": true,
-      "status": "listo",
+      "status": "publicado",
       "video": "videos/ig/v-serie5_html.mp4",
       "voz": "Google Chirp3 HD Orus",
       "caption": "$3.600 para aguantar 6 meses sin sueldo. ¿Tú lo tienes? 👇\nFondo de emergencia: la recomendación habitual es de 3 a 6 meses de gastos esenciales.\nEjemplo: esenciales de $600 al mes → meta de $1.800 a $3.600, en una cuenta aparte.\n➕ Truco extra: tu primera meta es 1 mes; luego 3, luego 6.\n⚠️ No es para vacaciones ni ofertas. Si lo usas, repónlo primero.\n📲 Envíaselo a ese amigo que no tiene colchón para imprevistos.\n💬 ¿Cuántos meses aguantarías? Responde con un número.\n🗓 Serie Ordena tu dinero · día 5 de 7. Mañana: qué deuda pagar primero.\n\n#finanzaspersonales #ahorro #presupuesto #educacionfinanciera #dinero",
       "aprobado_por": "dueño 2026-12-08 (viral v3)",
-      "version": "html claro (2026-12-11, subida manual)"
+      "version": "html claro (2026-12-11, subida manual)",
+      "media_id": "18417381553089056",
+      "permalink": "https://www.instagram.com/reel/DgzrPIPt_P-/",
+      "at": "2026-12-11T11:59:13+0000",
+      "subida": "manual"
     },
     {
       "slug": "v-serie6",

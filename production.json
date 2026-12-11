@@ -353,6 +353,74 @@
           "at": "2026-12-08T17:30:22+0000"
         }
       }
+    },
+    {
+      "topic_id": "r-v-serie2",
+      "title": "Reel: v-serie2",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-serie2.mp4",
+      "caption": "$144 al año por algo que ni usas 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18477216529190332",
+          "permalink": "https://www.instagram.com/reel/DgtAtErpAwr/",
+          "at": "2026-12-08T21:51:55+0000"
+        }
+      }
+    },
+    {
+      "topic_id": "r-v-serie3",
+      "title": "Reel: v-serie3",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-serie3.mp4",
+      "caption": "$100 al mes con el mismo sueldo 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "17960992194269399",
+          "permalink": "https://www.instagram.com/reel/DgvBjVlJ2z2/",
+          "at": "2026-12-09T16:37:40+0000"
+        }
+      }
+    },
+    {
+      "topic_id": "r-v-serie4",
+      "title": "Reel: v-serie4",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-serie4_html.mp4",
+      "caption": "$1.200 al año sin pensarlo 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18129332855486752",
+          "permalink": "https://www.instagram.com/reel/DgyRQAohkob/",
+          "at": "2026-12-10T22:53:14+0000"
+        }
+      }
+    },
+    {
+      "topic_id": "r-v-serie5",
+      "title": "Reel: v-serie5",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-serie5_html.mp4",
+      "caption": "$3.600 para aguantar 6 meses sin sueldo. ¿Tú lo tienes? 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18417381553089056",
+          "permalink": "https://www.instagram.com/reel/DgzrPIPt_P-/",
+          "at": "2026-12-11T11:59:13+0000"
+        }
+      }
     }
   ]
 }
