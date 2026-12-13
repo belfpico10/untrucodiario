@@ -421,6 +421,23 @@
           "at": "2026-12-11T11:59:13+0000"
         }
       }
+    },
+    {
+      "topic_id": "r-v-serie6",
+      "title": "Reel: v-serie6",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-serie6_html.mp4",
+      "caption": "Deben lo mismo, y uno paga menos intereses 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "17962028229268303",
+          "permalink": "https://www.instagram.com/reel/Dg27QZtB2hX/",
+          "at": "2026-12-12T18:16:47+0000"
+        }
+      }
     }
   ]
 }
