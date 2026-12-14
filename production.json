@@ -438,6 +438,23 @@
           "at": "2026-12-12T18:16:47+0000"
         }
       }
+    },
+    {
+      "topic_id": "r-v-serie7",
+      "title": "Reel: v-serie7",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-serie7_html.mp4",
+      "caption": "20 minutos al mes para ordenar tu dinero 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18500931340109346",
+          "permalink": "https://www.instagram.com/reel/Dg6LcAZuTsz/",
+          "at": "2026-12-14T00:35:37+0000"
+        }
+      }
     }
   ]
 }
