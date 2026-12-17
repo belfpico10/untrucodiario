@@ -455,6 +455,23 @@
           "at": "2026-12-14T00:35:37+0000"
         }
       }
+    },
+    {
+      "topic_id": "r-v-tarjeta",
+      "title": "Reel: v-tarjeta",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-tarjeta.mp4",
+      "caption": "Usan la tarjeta todo el mes y pagan $0 de interés 👇",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18403648729206823",
+          "permalink": "https://www.instagram.com/reel/Dg8QSTzh7SO/",
+          "at": "2026-12-14T19:56:43+0000"
+        }
+      }
     }
   ]
 }
