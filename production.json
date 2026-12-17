@@ -472,6 +472,23 @@
           "at": "2026-12-14T19:56:43+0000"
         }
       }
+    },
+    {
+      "topic_id": "r-v-tasa",
+      "title": "Reel: v-tasa",
+      "format": "reel",
+      "status": "published",
+      "approved": true,
+      "video_file": "videos/ig/v-tasa.mp4",
+      "caption": "Una sola llamada y le bajan la tasa de su tarjeta 📞",
+      "publish": {
+        "instagram": {
+          "status": "PUBLISHED",
+          "media_id": "18042820328892428",
+          "permalink": "https://www.instagram.com/reel/DhDf6f0sVbc/",
+          "at": "2026-12-17T15:28:26+0000"
+        }
+      }
     }
   ]
 }
